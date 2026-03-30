@@ -1,0 +1,1659 @@
+﻿--Pokemon Base Stats & Types--
+NUM|NAME      |TYPE             |  HP| ATK| DEF| SPE|SATK|SDEF|ABILITY1    |ABILITY2    |ABILITY3    |ITEM
+  1|Bisasam   |GRASS/POISON     |  45|  49|  49|  45|  65|  65|Saumselig   |Edelmut     |Farbwechsel |Flinkfeder (dark grass only)
+  2|Bisaknosp |GRASS/POISON     |  60|  62|  63|  60|  80|  80|Saumselig   |Edelmut     |Farbwechsel |Grarzbeere (rare), Knolle (dark grass only)
+  3|Bisaflor  |GRASS/POISON     |  80|  82|  83|  80| 100| 100|Saumselig   |Edelmut     |Farbwechsel |Käferjuwel (100%)
+  4|Glumanda  |FIRE             |  39|  52|  43|  65|  60|  50|H2O-Absorber|Völlerei    |Aufwertung  |Platinum-Orb (dark grass only)
+  5|Glutexo   |FIRE             |  58|  64|  58|  80|  80|  65|H2O-Absorber|Völlerei    |Aufwertung  |Kiroyabeere (common), Großwurzel (rare)
+  6|Glurak    |FIRE/FLYING      |  78|  84|  78| 100| 109|  85|H2O-Absorber|Völlerei    |Aufwertung  |Eisheiler (dark grass only)
+  7|Schiggy   |WATER            |  44|  48|  65|  43|  50|  64|Erleuchtung | -          |Minus       |Glattbrocken (common)
+  8|Schillok  |WATER            |  59|  63|  80|  58|  65|  80|Erleuchtung | -          |Minus       |Gelbe Flöte (common), X-Treffer (dark grass only)
+  9|Turtok    |WATER            |  79|  83| 100|  78|  85| 105|Erleuchtung | -          |Minus       |Wundersaat (rare), Dubiosdisc (dark grass only)
+ 10|Raupy     |BUG              |  45|  30|  35|  45|  20|  20|Sturmsog    | -          |Steinhaupt  |Flinkfeder (common), Top-Äther (rare)
+ 11|Safcon    |BUG              |  50|  20|  55|  30|  25|  25|Sturmsog    | -          |Steinhaupt  |Blaue Flöte (common), Feuerheiler (rare)
+ 12|Smettbo   |BUG/FLYING       |  60|  45|  50|  70|  80|  80|Sturmsog    | -          |Steinhaupt  |
+ 13|Hornliu   |BUG/POISON       |  40|  35|  30|  50|  20|  20|Plus        | -          |Rauflust    |Rauchball (dark grass only)
+ 14|Kokuna    |BUG/POISON       |  45|  25|  50|  35|  25|  25|Plus        | -          |Rauflust    |Scharfklaue (dark grass only)
+ 15|Bibor     |BUG/POISON       |  65|  80|  40|  75|  45|  80|Plus        | -          |Rauflust    |Griffklaue (dark grass only)
+ 16|Taubsi    |NORMAL/FLYING    |  40|  45|  40|  56|  35|  35|Kurzschluss | -          |Anpassung   |Carbon (dark grass only)
+ 17|Tauboga   |NORMAL/FLYING    |  63|  60|  55|  71|  50|  50|Kurzschluss | -          |Anpassung   |Stahljuwel (common), Furchttafel (rare)
+ 18|Tauboss   |NORMAL/FLYING    |  83|  80|  75|  91|  70|  70|Kurzschluss | -          |Anpassung   |Nanabbeere (dark grass only)
+ 19|Rattfratz |NORMAL           |  30|  56|  35|  72|  25|  35|Sandschleier|Plus        |Konzentrator|Grarzbeere (common), Magmaisierer (rare)
+ 20|Rattikarl |NORMAL           |  55|  81|  60|  97|  50|  70|Sandschleier|Plus        |Konzentrator|Granitstein (dark grass only)
+ 21|Habitak   |NORMAL/FLYING    |  40|  60|  30|  70|  31|  31|Kampfpanzer | -          |Felsenfest  |Granitstein (rare)
+ 22|Ibitak    |NORMAL/FLYING    |  65|  90|  65| 100|  61|  61|Kampfpanzer | -          |Felsenfest  |Rückbrief (common), Heilfeder (rare), Perle (dark grass only)
+ 23|Rettan    |POISON           |  35|  60|  44|  55|  40|  54|Tempomacher | -          |Feuerfänger |Pirsifbeere (common), Roselbeere (dark grass only)
+ 24|Arbok     |POISON           |  60|  85|  69|  80|  65|  79|Tempomacher | -          |Feuerfänger |Yapabeere (rare)
+ 25|Pikachu   |ELECTRIC         |  35|  55|  30|  90|  50|  40|Glückspilz  | -          |Variabilität|Prachtfeder (rare)
+ 26|Raichu    |ELECTRIC         |  60|  90|  55| 100|  90|  80|Glückspilz  | -          |Variabilität|Kobabeere (rare)
+ 27|Sandan    |GROUND           |  50|  75|  85|  40|  20|  30|Schwebe     | -          |Rauflust    |
+ 28|Sandamer  |GROUND           |  75| 100| 110|  65|  45|  55|Schwebe     | -          |Rauflust    |Koakobeere (rare)
+ 29|Nidoran♀  |POISON           |  55|  47|  52|  41|  40|  40|Hitzeschutz | -          |Prognose    |Herzschuppe (100%)
+ 30|Nidorina  |POISON           |  70|  62|  67|  56|  55|  55|Hitzeschutz | -          |Prognose    |Frosttafel (dark grass only)
+ 31|Nidoqueen |POISON/GROUND    |  90|  82|  87|  76|  75|  85|Hitzeschutz | -          |Prognose    |Magostbeere (common)
+ 32|Nidoran♂  |POISON           |  46|  57|  40|  50|  40|  40|Regengenuss | -          |Klimaschutz |Stahljuwel (dark grass only)
+ 33|Nidorino  |POISON           |  61|  72|  57|  65|  55|  55|Regengenuss | -          |Klimaschutz |
+ 34|Nidoking  |POISON/GROUND    |  81|  92|  77|  85|  85|  75|Regengenuss | -          |Klimaschutz |Nestball (dark grass only)
+ 35|Piepi     |NORMAL           |  70|  45|  48|  35|  60|  65|Speckschicht|Adlerauge   |Felskern    |Sanftglocke (dark grass only)
+ 36|Pixi      |NORMAL           |  95|  70|  73|  60|  85|  90|Speckschicht|Adlerauge   |Felskern    |
+ 37|Vulpix    |FIRE             |  38|  41|  40|  65|  50|  65|Überbrückung| -          |Neutraltorso|Roselbeere (common), Alte Statue (rare)
+ 38|Vulnona   |FIRE             |  73|  76|  75| 100|  81| 100|Überbrückung| -          |Neutraltorso|Schlohkraut (100%)
+ 39|Pummeluff |NORMAL           | 115|  45|  20|  20|  45|  25|Prognose    |Eishaut     |Tollpatsch  |
+ 40|Knuddeluff|NORMAL           | 140|  70|  45|  45|  75|  50|Prognose    |Eishaut     |Tollpatsch  |
+ 41|Zubat     |POISON/FLYING    |  40|  45|  35|  55|  30|  40|Giftdorn    | -          |Felskern    |Lucky Punch (dark grass only)
+ 42|Golbat    |POISON/FLYING    |  75|  80|  70|  90|  65|  75|Giftdorn    | -          |Felskern    |Elixier (100%)
+ 43|Myrapla   |GRASS/POISON     |  45|  50|  55|  30|  75|  65|Rivalität   |Download    |Niesel      |Toxik-Orb (common), Schukebeere (rare)
+ 44|Duflor    |GRASS/POISON     |  60|  65|  70|  40|  85|  75|Rivalität   |Download    |Niesel      |Lauchstange (common), Altbernstein (rare), Faiblebrief (dark grass only)
+ 45|Giflor    |GRASS/POISON     |  75|  80|  85|  50| 100|  90|Aquahülle   |Filter      |Übereifer   |
+ 46|Paras     |BUG/GRASS        |  35|  70|  55|  25|  45|  55|Wertelink   | -          |Zeitspiel   |
+ 47|Parasek   |BUG/GRASS        |  60|  95|  80|  30|  60|  80|Wertelink   | -          |Zeitspiel   |Eisen (common), X-Angriff (rare)
+ 48|Bluzuk    |BUG/POISON       |  60|  55|  50|  45|  40|  55|Felskern    | -          |Zeitspiel   |Blitztafel (common), Fokusgurt (dark grass only)
+ 49|Omot      |BUG/POISON       |  70|  65|  60|  90|  90|  75|Felskern    | -          |Zeitspiel   |Großwurzel (dark grass only)
+ 50|Digda     |GROUND           |  10|  55|  25|  95|  35|  45|Insomnia    |Wankelmut   |Flexibilität|
+ 51|Digdri    |GROUND           |  35|  80|  50| 120|  50|  70|Insomnia    |Wankelmut   |Flexibilität|Abysszahn (dark grass only)
+ 52|Mauzi     |NORMAL           |  40|  45|  35|  90|  40|  40|Plus        | -          |Überbrückung|King-Stein (rare), Geistjuwel (dark grass only)
+ 53|Snobilikat|NORMAL           |  65|  70|  60| 115|  65|  65|Plus        | -          |Überbrückung|Himmihbeere (dark grass only)
+ 54|Enton     |WATER            |  50|  52|  48|  55|  65|  50|Eisenfaust  | -          |Rivalität   |Nanabbeere (common)
+ 55|Entoron   |WATER            |  80|  82|  78|  85|  95|  80|Eisenfaust  | -          |Rivalität   |
+ 56|Menki     |FIGHTING         |  40|  80|  35|  70|  35|  45|Solarkraft  | -          |Achtlos     |
+ 57|Rasaff    |FIGHTING         |  65| 105|  60|  95|  60|  70|Solarkraft  | -          |Achtlos     |Gegengift (common), Beleber (rare)
+ 58|Fukano    |FIRE             |  55|  70|  45|  60|  70|  50|Synchro     | -          |Temposchub  |Äther (100%)
+ 59|Arkani    |FIRE             |  90| 110|  80|  95| 100|  80|Synchro     | -          |Temposchub  |Kraftfeder (100%)
+ 60|Quapsel   |WATER            |  40|  50|  40|  90|  40|  40|Dürre       | -          |Wankelmut   |Wolkentafel (dark grass only)
+ 61|Quaputzi  |WATER            |  65|  65|  65|  90|  50|  50|Dürre       | -          |Wankelmut   |Kerzalbeere (100%)
+ 62|Quappo    |WATER/FIGHTING   |  90|  85|  95|  70|  70|  90|Zeitspiel   | -          |H2O-Absorber|
+ 63|Abra      |PSYCHIC          |  25|  20|  15|  90| 105|  55|Giftdorn    | -          |Temposchub  |Jabocabeere (100%)
+ 64|Kadabra   |PSYCHIC          |  40|  35|  30| 105| 120|  70|Giftdorn    | -          |Temposchub  |Sternenstaub (common), Eisbrocken (rare), Unlichtjuwel (dark grass only)
+ 65|Simsala   |PSYCHIC          |  55|  50|  45| 120| 135|  85|Giftdorn    | -          |Temposchub  |
+ 66|Machollo  |FIGHTING         |  70|  80|  50|  35|  35|  35|Munterkeit  | -          |Eishaut     |
+ 67|Maschock  |FIGHTING         |  80| 100|  70|  45|  50|  60|Munterkeit  | -          |Eishaut     |Federfossil (common)
+ 68|Machomei  |FIGHTING         |  90| 130|  80|  55|  65|  85|Munterkeit  | -          |Eishaut     |Rosenrauch (dark grass only)
+ 69|Knofensa  |GRASS/POISON     |  50|  75|  35|  40|  70|  30|Völlerei    |Angsthase   |Überbrückung|Riesenperle (rare)
+ 70|Ultrigaria|GRASS/POISON     |  65|  90|  50|  55|  85|  45|Völlerei    |Angsthase   |Überbrückung|
+ 71|Sarzenia  |GRASS/POISON     |  80| 105|  65|  70| 100|  60|Völlerei    |Angsthase   |Überbrückung|Feuerheiler (common), Dracotafel (dark grass only)
+ 72|Tentacha  |WATER/POISON     |  40|  40|  35|  70|  50| 100|Rauhaut     | -          |Schnarchnase|Linganbeere (dark grass only)
+ 73|Tentoxa   |WATER/POISON     |  80|  70|  65| 100|  80| 120|Rauhaut     | -          |Schnarchnase|
+ 74|Kleinstein|ROCK/GROUND      |  40|  80| 100|  20|  30|  30|Überbrückung| -          |Dösigkeit   |Aufwecker (dark grass only)
+ 75|Georok    |ROCK/GROUND      |  55|  95| 115|  35|  45|  45|Überbrückung| -          |Dösigkeit   |Wundersaat (common), Dracotafel (dark grass only)
+ 76|Geowaz    |ROCK/GROUND      |  80| 110| 130|  45|  55|  65|Überbrückung| -          |Dösigkeit   |Lauchstange (common), Traumball (rare)
+ 77|Ponita    |FIRE             |  50|  85|  55|  90|  65|  65|Neutraltorso| -          |Flexibilität|Schrägrauch (common), Persimbeere (rare)
+ 78|Gallopa   |FIRE             |  65| 100|  70| 105|  80|  80|Neutraltorso| -          |Flexibilität|Saimbeere (common), Heiß-Orb (rare), Schlauglas (dark grass only)
+ 79|Flegmon   |WATER/PSYCHIC    |  90|  65|  65|  15|  40|  40|Flexibilität|Zeitspiel   |Chlorophyll |Frosttafel (common), Scharfklaue (rare)
+ 80|Lahmus    |WATER/PSYCHIC    |  95|  75| 110|  30| 100|  80|Sturzbach   |Magieschild |Minus       |Spezialität (dark grass only)
+ 81|Magnetilo |ELECTRIC/STEEL   |  25|  35|  70|  45|  95|  55|Vorahnung   | -          |Überbrückung|Pokéwedel (rare), Schukebeere (dark grass only)
+ 82|Magneton  |ELECTRIC/STEEL   |  50|  60|  95|  70| 120|  70|Vorahnung   | -          |Überbrückung|
+ 83|Porenta   |NORMAL/FLYING    |  52|  65|  55|  60|  58|  62|Farbwechsel | -          |Aufwertung  |Altbernstein (dark grass only)
+ 84|Dodu      |NORMAL/FLYING    |  35|  85|  45|  75|  35|  35|Saumselig   |Konzentrator|Mentalkraft |Lansatbeere (dark grass only)
+ 85|Dodri     |NORMAL/FLYING    |  60| 110|  70| 100|  60|  60|Saumselig   |Konzentrator|Mentalkraft |Giefebeere (dark grass only)
+ 86|Jurob     |WATER            |  65|  45|  55|  45|  45|  70|Schwebe     | -          |Robustheit  |Para-Heiler (rare)
+ 87|Jugong    |WATER/ICE        |  90|  70|  80|  70|  70|  95|Schwebe     | -          |Robustheit  |Grüner Schal (dark grass only)
+ 88|Sleima    |POISON           |  80|  80|  50|  25|  40|  50|Aquahülle   | -          |Regulierung |Kobabeere (dark grass only)
+ 89|Sleimok   |POISON           | 105| 105|  75|  50|  65| 100|Aquahülle   | -          |Regulierung |Blauer Schal (dark grass only)
+ 90|Muschas   |WATER            |  30|  65| 100|  40|  45|  25|Kloakensoße | -          |Scherenmacht|Blendpuder (common)
+ 91|Austos    |WATER/ICE        |  50|  95| 180|  70|  85|  45|Kloakensoße | -          |Scherenmacht|Flugjuwel (dark grass only)
+ 92|Nebulak   |GHOST/POISON     |  30|  35|  30|  80| 100|  35|Scherenmacht| -          |Dürre       |Wahlschal (common), Beleber (rare)
+ 93|Alpollo   |GHOST/POISON     |  45|  50|  45|  95| 115|  55|Scherenmacht| -          |Dürre       |Steinknochen (common)
+ 94|Gengar    |GHOST/POISON     |  60|  65|  60| 110| 130|  75|Scherenmacht| -          |Dürre       |Traumball (common)
+ 95|Onix      |ROCK/GROUND      |  35|  45| 160|  70|  30|  45|Notschutz   |Konzentrator|Filter      |Feuerheiler (100%)
+ 96|Traumato  |PSYCHIC          |  60|  48|  45|  42|  43|  90|Trockenheit |Adlerauge   |Übereifer   |Hyperheiler (common)
+ 97|Hypno     |PSYCHIC          |  85|  73|  70|  67|  73| 115|Trockenheit |Adlerauge   |Übereifer   |Akku (common)
+ 98|Krabby    |WATER            |  30| 105|  90|  50|  25|  25|Finalschlag | -          |Klimaschutz |
+ 99|Kingler   |WATER            |  55| 130| 115|  75|  50|  50|Finalschlag | -          |Klimaschutz |Fragiabeere (dark grass only)
+100|Voltobal  |ELECTRIC         |  40|  30|  50| 100|  55|  55|Chlorophyll |Kurzschluss |Finalschlag |Kugelblitz (common), Beerensaft (rare)
+101|Lektrobal |ELECTRIC         |  60|  50|  70| 140|  80|  80|Chlorophyll |Kurzschluss |Finalschlag |Schrägrauch (common), Furchttafel (dark grass only)
+102|Owei      |GRASS/PSYCHIC    |  60|  40|  80|  40|  60|  45|Vorwarnung  |Erzwinger   |Sturzbach   |
+103|Kokowei   |GRASS/PSYCHIC    |  95|  95|  85|  55| 125|  65|Vorwarnung  |Erzwinger   |Sturzbach   |Metronom (rare)
+104|Tragosso  |GROUND           |  50|  50|  95|  35|  40|  50|Hitzeschutz |Finalschlag |Robustheit  |
+105|Knogga    |GROUND           |  60|  80| 110|  45|  50|  80|Hitzeschutz |Finalschlag |Robustheit  |
+106|Kicklee   |FIGHTING         |  50| 120|  53|  87|  35| 110|Expidermis  | -          |Tollpatsch  |
+107|Nockchan  |FIGHTING         |  50| 105|  79|  76|  35| 110|Fährte      |Sporenwirt  |Ausweglos   |Klammerband (dark grass only)
+108|Schlurp   |NORMAL           |  90|  55|  75|  30|  60|  75|Erleuchtung |Aquahülle   |Großbrand   |Tauchball (common), Hackattack (rare), Donnerstein (dark grass only)
+109|Smogon    |POISON           |  40|  65|  95|  35|  60|  45|Giftdorn    | -          |Unkenntnis  |Trank (dark grass only)
+110|Smogmog   |POISON           |  65|  90| 120|  60|  85|  70|Giftdorn    | -          |Unkenntnis  |Wachsmulch (dark grass only)
+111|Rihorn    |GROUND/ROCK      |  80|  85|  95|  25|  30|  30|Adrenalin   |Notschutz   |Regulierung |
+112|Rizeros   |GROUND/ROCK      | 105| 130| 120|  40|  45|  45|Adrenalin   |Notschutz   |Regulierung |Feuerjuwel (common), Brückbrief H (rare), Kugelblitz (dark grass only)
+113|Chaneira  |NORMAL           | 250|   5|   5|  50|  35| 105|Finalschlag | -          |Wegsperre   |
+114|Tangela   |GRASS            |  65|  55| 115|  60| 100|  40|Hitzeschutz | -          |Hydration   |X-Spezial (dark grass only)
+115|Kangama   |NORMAL           | 105|  95|  80|  90|  40|  80|Saumselig   |Download    |Alptraum    |
+116|Seeper    |WATER            |  30|  40|  70|  60|  70|  25|Eisenfaust  |Munterkeit  |Tempomacher |
+117|Seemon    |WATER            |  55|  65|  95|  85|  95|  45|Eisenfaust  |Munterkeit  |Tempomacher |
+118|Goldini   |WATER            |  45|  67|  60|  63|  35|  50|Temposchub  |Chlorophyll |Tollpatsch  |Wassertafel (dark grass only)
+119|Golking   |WATER            |  80|  92|  65|  68|  65|  80|Temposchub  |Chlorophyll |Tollpatsch  |
+120|Sterndu   |WATER            |  30|  45|  55|  85|  70|  55|Variabilität|Puderabwehr |Prognose    |Faiblebrief (dark grass only)
+121|Starmie   |WATER/PSYCHIC    |  60|  75|  85| 115| 100|  85|Variabilität|Puderabwehr |Prognose    |Flugjuwel (100%)
+122|Pantimos  |PSYCHIC          |  40|  45|  65|  90| 100| 120|Rauhaut     | -          |Feuchtigkeit|Eisbrocken (dark grass only)
+123|Sichlor   |BUG/FLYING       |  70| 110|  80| 105|  55|  80|Variabilität| -          |Wertelink   |Fragiabeere (dark grass only)
+124|Rossana   |ICE/PSYCHIC      |  65|  50|  35|  95| 115|  95|Felsenfest  |Voltabsorber|Expidermis  |King-Stein (100%)
+125|Elektek   |ELECTRIC         |  65|  83|  57| 105|  95|  85|Neutraltorso| -          |Feuerfänger |Leichtstein (common), Stabilmulch (rare)
+126|Magmar    |FIRE             |  65|  95|  57|  93| 100|  85|Vorwarnung  |Filter      |Temposchub  |Laxrauch (dark grass only)
+127|Pinsir    |BUG              |  65| 125| 100|  85|  55|  70|Speckschicht| -          |Felskern    |
+128|Tauros    |NORMAL           |  75| 100|  95| 110|  40|  70|Dürre       | -          |Tempomacher |Feuchtmulch (rare), Feuerjuwel (dark grass only)
+129|Karpador  |WATER            |  20|  10|  55|  80|  15|  20|Schneemantel| -          |Frühwecker  |
+130|Garados   |WATER/FLYING     |  95| 125|  79|  81|  60| 100|Schneemantel| -          |Frühwecker  |Frosttafel (common), Rosa Schal (rare), Seelentau (dark grass only)
+131|Lapras    |WATER/ICE        | 130|  85|  80|  60|  85|  95|Kraftkoloss |Solarkraft  |Lärmschutz  |Angriffplus (common)
+132|Ditto     |NORMAL           |  48|  48|  48|  48|  48|  48|Pflanzengabe|Variabilität|Saumselig   |
+133|Evoli     |NORMAL           |  55|  55|  50|  55|  45|  65|Rivalität   |Entlastung  |Hexaplaga   |Faiblebrief (common)
+134|Aquana    |WATER            | 130|  65|  60|  65| 110|  95|Ausweglos   |Kampfpanzer |Entlastung  |Alte Krone (100%)
+135|Blitza    |ELECTRIC         |  65|  65|  60| 130| 110|  95|Hitzeschutz | -          |Eisenfaust  |Heilball (rare), Top-Genesung (dark grass only)
+136|Flamara   |FIRE             |  65| 130|  60|  65|  95| 110|Anpassung   |Regulierung |Überbrückung|Schwerschwf. (dark grass only)
+137|Porygon   |NORMAL           |  65|  60|  70|  40|  85|  75|Munterkeit  | -          |Wolke Sieben|
+138|Amonitas  |ROCK/WATER       |  35|  40| 100|  35|  90|  55|Giftdorn    | -          |Regulierung |
+139|Amoroso   |ROCK/WATER       |  70|  60| 125|  55| 115|  70|Giftdorn    | -          |Regulierung |
+140|Kabuto    |ROCK/WATER       |  30|  80|  90|  55|  55|  45|Kampfpanzer |Felskern    |Rasanz      |
+141|Kabutops  |ROCK/WATER       |  60| 115| 105|  80|  65|  70|Kampfpanzer |Felskern    |Rasanz      |Wikibeere (dark grass only)
+142|Aerodactyl|ROCK/FLYING      |  80| 105|  65| 130|  60|  75|Magnetfalle |Flammkörper |Notschutz   |Zauberwasser (rare)
+143|Relaxo    |NORMAL           | 160| 110|  65|  30|  65| 110|Kampfpanzer |Filter      |Klimaschutz |Domfossil (100%)
+144|Arktos    |ICE/FLYING       |  90|  85| 100|  85|  95| 125|Völlerei    |Vorahnung   |Konzentrator|Steintafel (dark grass only)
+145|Zapdos    |ELECTRIC/FLYING  |  90|  90|  85| 100| 125|  90|Rivalität   |Trockenheit |Pflanzengabe|
+146|Lavados   |FIRE/FLYING      |  90| 100|  90|  90| 125|  85|Hitzeschutz | -          |Kurzschluss |Up-Grade (dark grass only)
+147|Dratini   |DRAGON           |  41|  64|  45|  50|  50|  50|Starthilfe  |Entlastung  |Schnarchnase|Grindobeere (rare), Rosa Schal (dark grass only)
+148|Dragonir  |DRAGON           |  61|  84|  65|  70|  70|  70|Starthilfe  |Entlastung  |Schnarchnase|Spuktafel (common), Donnerstein (dark grass only)
+149|Dragoran  |DRAGON/FLYING    |  91| 134|  95|  80| 100| 100|Starthilfe  |Entlastung  |Schnarchnase|Flottball (common), Federfossil (dark grass only)
+150|Mewtu     |PSYCHIC          | 106| 110|  90| 130| 154|  90|Superschütze| -          |Sturzbach   |Kerzalbeere (common), Hackattack (dark grass only)
+151|Mew       |PSYCHIC          | 100| 100| 100| 100| 100| 100|Adlerauge   | -          |Plus        |Lydzibeere (100%)
+152|Endivie   |GRASS            |  45|  49|  65|  45|  49|  65|Sturzbach   |Trockenheit |Rivalität   |
+153|Lorblatt  |GRASS            |  60|  62|  80|  60|  63|  80|Sturzbach   |Trockenheit |Rivalität   |
+154|Meganie   |GRASS            |  80|  82| 100|  80|  83| 100|Sturzbach   |Trockenheit |Rivalität   |Funkelstein (rare)
+155|Feurigel  |FIRE             |  39|  52|  43|  65|  60|  50|Wertelink   |Flammkörper |Erzwinger   |Up-Grade (100%)
+156|Igelavar  |FIRE             |  58|  64|  58|  80|  80|  65|Wertelink   |Flammkörper |Erzwinger   |Apikobeere (common), Überreste (rare), Foepasbeere (dark grass only)
+157|Tornupto  |FIRE             |  78|  84|  78| 100| 109|  85|Wertelink   |Flammkörper |Erzwinger   |Dubiosdisc (common), Wahlglas (rare)
+158|Karnimani |WATER            |  50|  65|  64|  43|  44|  48|Großbrand   |Unkenntnis  |Munterkeit  |X-Spezial (dark grass only)
+159|Tyracroc  |WATER            |  65|  80|  80|  58|  59|  63|Großbrand   |Unkenntnis  |Munterkeit  |Sanftglocke (common), Foepasbeere (rare), Morbbeere (dark grass only)
+160|Impergator|WATER            |  85| 105| 100|  78|  79|  83|Großbrand   |Unkenntnis  |Munterkeit  |Riesennugget (dark grass only)
+161|Wiesor    |NORMAL           |  35|  46|  34|  20|  35|  45|Farbwechsel | -          |Ausweglos   |Großlinse (common)
+162|Wiesenior |NORMAL           |  85|  76|  64|  90|  45|  55|Farbwechsel | -          |Ausweglos   |Stabilmulch (dark grass only)
+163|Hoothoot  |NORMAL/FLYING    |  60|  30|  30|  50|  36|  56|Temposchub  | -          |Übereifer   |Gegengift (dark grass only)
+164|Noctuh    |NORMAL/FLYING    | 100|  50|  50|  70|  76|  96|Temposchub  | -          |Übereifer   |
+165|Ledyba    |BUG/FLYING       |  40|  20|  30|  55|  40|  80|Facettenauge|Starthilfe  |Tempomacher |
+166|Ledian    |BUG/FLYING       |  55|  35|  50|  85|  55| 110|Facettenauge|Starthilfe  |Tempomacher |Eisjuwel (common)
+167|Webarak   |BUG/POISON       |  40|  60|  40|  30|  40|  40|Notdünger   | -          |Voltabsorber|Gauvebeere (dark grass only)
+168|Ariados   |BUG/POISON       |  70|  90|  70|  40|  60|  60|Notdünger   | -          |Voltabsorber|Brückbrief D (common), Nanabbeere (rare), Fatumknoten (dark grass only)
+169|Iksbat    |POISON/FLYING    |  85|  90|  80| 130|  70|  80|Giftdorn    | -          |Felskern    |Wasserstein (common), Bodenjuwel (dark grass only)
+170|Lampi     |WATER/ELECTRIC   |  75|  38|  38|  67|  56|  56|Schnarchnase| -          |Duftnote    |Grußbrief (rare)
+171|Lanturn   |WATER/ELECTRIC   | 125|  58|  58|  67|  76|  76|Schnarchnase| -          |Duftnote    |
+172|Pichu     |ELECTRIC         |  20|  40|  15|  60|  35|  35|Glückspilz  | -          |Variabilität|
+173|Pii       |NORMAL           |  50|  25|  28|  15|  45|  55|Speckschicht|Adlerauge   |Felskern    |
+174|Fluffeluff|NORMAL           |  90|  30|  15|  15|  40|  20|Prognose    |Eishaut     |Tollpatsch  |Top-Beleber (100%)
+175|Togepi    |NORMAL           |  35|  20|  65|  20|  40|  65|Achtlos     | -          |Glückspilz  |Kraftwurzel (rare)
+176|Togetic   |NORMAL/FLYING    |  55|  40|  85|  40|  80| 105|Achtlos     | -          |Glückspilz  |Schw. Flöte (rare), Funkelstein (dark grass only)
+177|Natu      |PSYCHIC/FLYING   |  40|  50|  45|  70|  70|  45|Lärmschutz  | -          |Vorahnung   |Eisenkugel (dark grass only)
+178|Xatu      |PSYCHIC/FLYING   |  65|  75|  70|  95|  95|  70|Lärmschutz  | -          |Vorahnung   |Sternenstück (common), Abwehrfeder (rare)
+179|Voltilamm |ELECTRIC         |  55|  40|  40|  35|  65|  45|Völlerei    |Adlerauge   |Puderabwehr |X-Tempo (dark grass only)
+180|Waaty     |ELECTRIC         |  70|  55|  55|  45|  80|  60|Völlerei    |Adlerauge   |Puderabwehr |Krambobeere (dark grass only)
+181|Ampharos  |ELECTRIC         |  90|  75|  75|  55| 115|  90|Völlerei    |Adlerauge   |Puderabwehr |Rospelbeere (rare)
+182|Blubella  |GRASS            |  75|  80|  85|  50|  90| 100|Magnetfalle |Felsenfest  |Zeitspiel   |Kraftwurzel (100%)
+183|Marill    |WATER            |  70|  20|  50|  40|  20|  50|Felskern    |Mentalkraft |Wassertempo |Megablock (dark grass only)
+184|Azumarill |WATER            | 100|  50|  80|  50|  50|  80|Felskern    |Mentalkraft |Wassertempo |Machtreif (common), Normaljuwel (rare)
+185|Mogelbaum |ROCK             |  70| 100| 115|  30|  30|  65|Sturmsog    | -          |Minus       |
+186|Quaxo     |WATER            |  90|  75|  75|  70|  90| 100|Großbrand   |Sandschleier|Voltabsorber|Finsterball (100%)
+187|Hoppspross|GRASS/FLYING     |  35|  35|  40|  50|  35|  55|Download    |Finalschlag |Wolke Sieben|Brückbrief W (dark grass only)
+188|Hubelupf  |GRASS/FLYING     |  55|  45|  50|  80|  45|  65|Download    |Finalschlag |Wolke Sieben|Leichtstein (dark grass only)
+189|Papungha  |GRASS/FLYING     |  75|  55|  70| 110|  55|  85|Download    |Finalschlag |Wolke Sieben|Scharfzahn (rare), Klauenfossil (dark grass only)
+190|Griffel   |NORMAL           |  55|  70|  55|  85|  40|  55|Ausweglos   | -          |Dürre       |Normaljuwel (common)
+191|Sonnkern  |GRASS            |  30|  30|  30|  30|  30|  30|Techniker   |Wertehalter |Schnüffler  |Grindobeere (common), Glattbrocken (rare), Salkabeere (dark grass only)
+192|Sonnflora |GRASS            |  75|  75|  55|  30| 105|  85|Techniker   |Wertehalter |Schnüffler  |Drakojuwel (dark grass only)
+193|Yanma     |BUG/FLYING       |  65|  65|  45|  95|  75|  45|Rivalität   | -          |Floraschild |
+194|Felino    |WATER/GROUND     |  55|  45|  45|  15|  25|  25|Notdünger   |Download    |Temposchub  |Setangbeere (dark grass only)
+195|Morlord   |WATER/GROUND     |  95|  85|  85|  35|  65|  65|Notdünger   |Download    |Temposchub  |Kuhmuh-Milch (common), X-Spezial (rare), Hackattack (dark grass only)
+196|Psiana    |PSYCHIC          |  65|  65|  60| 110| 130|  95|Solarkraft  | -          |Großbrand   |Mentalkraut (common), Poképuppe (rare), Pallmbeere (dark grass only)
+197|Nachtara  |DARK             |  95|  65| 110|  65|  60| 130|Wassertempo |Robustheit  |Expidermis  |
+198|Kramurx   |DARK/FLYING      |  60|  85|  42|  91|  85|  42|Kurzschluss | -          |Hexaplaga   |Kiroyabeere (common), Gifttafel (rare)
+199|Laschoking|WATER/PSYCHIC    |  95|  75|  80|  30| 100| 110|Prognose    | -          |Schildlos   |Faiblebrief (rare), Mentalkraut (dark grass only)
+200|Traunfugil|GHOST            |  60|  60|  60|  85|  85|  85|Entlastung  |Zeitspiel   |Duftnote    |Metronom (common)
+201|Icognito  |PSYCHIC          |  48|  72|  48|  48|  72|  48|Anpassung   |Entlastung  |Rauflust    |Grarzbeere (rare)
+202|Woingenau |PSYCHIC          | 190|  33|  58|  33|  33|  58|Anpassung   | -          |Lärmschutz  |
+203|Girafarig |NORMAL/PSYCHIC   |  70|  80|  65|  85|  90|  65|Schildlos   | -          |Flammkörper |Gauvebeere (common)
+204|Tannza    |BUG              |  50|  65|  90|  15|  35|  35|Rauhaut     |Großbrand   |Bedroher    |Heiß-Orb (dark grass only)
+205|Forstellka|BUG/STEEL        |  75|  90| 140|  40|  60|  60|Rauhaut     |Großbrand   |Bedroher    |Roselbeere (rare)
+206|Dummisel  |NORMAL           | 100|  70|  70|  45|  65|  65|Magmapanzer |Notdünger   |Ausweglos   |Elektrojuwel (dark grass only)
+207|Skorgla   |GROUND/FLYING    |  65|  75| 105|  85|  35|  65|Felskern    |Giftdorn    |Scherenmacht|Lansatbeere (100%)
+208|Stahlos   |STEEL/GROUND     |  75|  85| 200|  30|  55|  65|Notschutz   |Konzentrator|Filter      |Flugjuwel (rare)
+209|Snubbull  |NORMAL           |  60|  80|  50|  30|  40|  40|Voltabsorber| -          |Achtlos     |Netzball (common)
+210|Granbull  |NORMAL           |  90| 120|  75|  45|  60|  60|Voltabsorber| -          |Achtlos     |Tahaybeere (dark grass only)
+211|Baldorfish|WATER/POISON     |  65|  95|  75|  85|  55|  55|Großbrand   |Konzentrator|Farbwechsel |
+212|Scherox   |BUG/STEEL        |  70| 130| 100|  65|  55|  80|Variabilität| -          |Wertelink   |
+213|Pottrott  |BUG/ROCK         |  20|  10| 230|   5|  10| 230|Kampfpanzer |Rasanz      |Sturmsog    |Zauberwasser (100%)
+214|Skaraborn |BUG/FIGHTING     |  80| 125|  75|  85|  40|  95|Notdünger   |Alptraum    |Sandschleier|Lansatbeere (common), Riesenperle (rare)
+215|Sniebel   |DARK/ICE         |  55|  95|  55| 115|  35|  75|Saugnapf    | -          |Fußangel    |Küstensalz (100%)
+216|Teddiursa |NORMAL           |  60|  80|  50|  40|  50|  50|Finalschlag |Wankelmut   |Überbrückung|Glattbrocken (common)
+217|Ursaring  |NORMAL           |  90| 130|  75|  55|  75|  75|Finalschlag |Wankelmut   |Überbrückung|Pudersand (dark grass only)
+218|Schneckmag|FIRE             |  40|  40|  40|  20|  70|  40|Zeitspiel   |Variabilität|Insomnia    |
+219|Magcargo  |FIRE/ROCK        |  50|  50| 120|  30|  80|  80|Zeitspiel   |Variabilität|Insomnia    |Apikobeere (dark grass only)
+220|Quiekel   |ICE/GROUND       |  50|  50|  40|  50|  30|  30|Speckschicht| -          |Magmapanzer |Blitztafel (common), Machtgewicht (rare), Giftjuwel (dark grass only)
+221|Keifel    |ICE/GROUND       | 100| 100|  80|  50|  60|  60|Speckschicht| -          |Magmapanzer |
+222|Corasonn  |WATER/ROCK       |  55|  55|  85|  35|  65|  85|Wertehalter |Chlorophyll |Mentalkraft |Wolkentafel (common)
+223|Remoraid  |WATER            |  35|  65|  35|  65|  65|  35|Rivalität   | -          |Honigmaul   |
+224|Octillery |WATER            |  75| 105|  75|  45| 105|  75|Rivalität   | -          |Honigmaul   |Fluchtknopf (rare)
+225|Botogel   |ICE/FLYING       |  45|  55|  45|  75|  65|  45|Innere Kraft|Sporenwirt  |Saumselig   |Minipilz (dark grass only)
+226|Mantax    |WATER/FLYING     |  65|  40|  70|  70|  80| 140|Honigmaul   | -          |Entlastung  |Eisheiler (dark grass only)
+227|Panzaeron |STEEL/FLYING     |  65|  80| 140|  70|  40|  70|Kurzschluss |Kloakensoße |Anpassung   |Hypertrank (common), Eisentafel (rare), Hackattack (dark grass only)
+228|Hunduster |DARK/FIRE        |  45|  60|  30|  65|  80|  50|Floraschild | -          |Angsthase   |Nanabbeere (common), Granabeere (dark grass only)
+229|Hundemon  |DARK/FIRE        |  75|  90|  50|  95| 110|  80|Floraschild | -          |Angsthase   |Neumulch (rare), Granabeere (dark grass only)
+230|Seedraking|WATER/DRAGON     |  75|  95|  95|  85|  95|  95|Eisenfaust  |Munterkeit  |Tempomacher |Himmihbeere (dark grass only)
+231|Phanpy    |GROUND           |  90|  60|  60|  40|  40|  40|Entlastung  | -          |Facettenauge|Apikobeere (dark grass only)
+232|Donphan   |GROUND           |  90| 120| 120|  50|  60|  60|Entlastung  | -          |Facettenauge|Wundersaat (rare), Wunfrubeere (dark grass only)
+233|Porygon2  |NORMAL           |  85|  80|  90|  60| 105|  95|Munterkeit  | -          |Wolke Sieben|Tsitrubeere (common), Koakobeere (dark grass only)
+234|Damhirplex|NORMAL           |  73|  95|  62|  85|  85|  65|Rauflust    | -          |Immunität   |Wiesentafel (rare), Neumulch (dark grass only)
+235|Farbeagle |NORMAL           |  55|  20|  35|  75|  20|  45|Duftnote    | -          |Alptraum    |Fatumknoten (dark grass only)
+236|Rabauz    |FIGHTING         |  35|  35|  35|  35|  35|  35|Achtlos     |Hexaplaga   |Unkenntnis  |Lahmrauch (dark grass only)
+237|Kapoera   |FIGHTING         |  50|  95|  95|  70|  35| 110|Wolke Sieben|Adrenalin   |Achtlos     |Steintafel (dark grass only)
+238|Kussilla  |ICE/PSYCHIC      |  45|  30|  15|  65|  85|  65|Felsenfest  |Voltabsorber|Expidermis  |Wundersaat (100%)
+239|Elekid    |ELECTRIC         |  45|  63|  37|  95|  65|  55|Neutraltorso| -          |Feuerfänger |
+240|Magby     |FIRE             |  45|  75|  37|  83|  70|  55|Vorwarnung  |Filter      |Temposchub  |
+241|Miltank   |NORMAL           |  95|  80| 105| 100|  40|  70|Filter      | -          |Ausweglos   |Wachsmulch (100%)
+242|Heiteira  |NORMAL           | 255|  10|  10|  55|  75| 135|Finalschlag | -          |Wegsperre   |Alter Taler (100%)
+243|Raikou    |ELECTRIC         |  90|  85|  75| 115| 115| 100|Kampfpanzer |Filter      |Charmebolzen|Netzball (dark grass only)
+244|Entei     |FIRE             | 115| 115|  85| 100|  90|  75|Hagelalarm  |Magnetfalle |Steinhaupt  |Duftpilz (dark grass only)
+245|Suicune   |WATER            | 100|  75| 115|  85|  90| 115|Angsthase   | -          |Variabilität|Schw. Flöte (common)
+246|Larvitar  |ROCK/GROUND      |  50|  64|  50|  41|  45|  50|Adrenalin   | -          |Magmapanzer |
+247|Pupitar   |ROCK/GROUND      |  70|  84|  70|  51|  65|  70|Adrenalin   | -          |Magmapanzer |AP-Plus (dark grass only)
+248|Despotar  |ROCK/DARK        | 100| 134| 110|  61|  95| 100|Adrenalin   | -          |Magmapanzer |Gefriermodul (dark grass only)
+249|Lugia     |PSYCHIC/FLYING   | 106|  90| 130| 110|  90| 154|Pulverrauch |Download    |Statik      |Stratos-Eis (common)
+250|Ho-Oh     |FIRE/FLYING      | 106| 130|  90|  90| 110| 154|Kurzschluss | -          |Erleuchtung |Glattbrocken (100%)
+251|Celebi    |PSYCHIC/GRASS    | 100| 100| 100| 100| 100| 100|Sturzbach   | -          |Immunität   |Top-Genesung (100%)
+252|Geckarbor |GRASS            |  40|  45|  35|  70|  65|  55|Notschutz   | -          |Steinhaupt  |Lauchstange (common), Pudersand (rare)
+253|Reptain   |GRASS            |  50|  65|  45|  95|  85|  65|Notschutz   | -          |Steinhaupt  |Schlohkraut (dark grass only)
+254|Gewaldro  |GRASS            |  70|  85|  65| 120| 105|  85|Notschutz   | -          |Steinhaupt  |Yapabeere (common), Alter Dukat (dark grass only)
+255|Flemmli   |FIRE             |  45|  60|  40|  45|  70|  50|Erzwinger   | -          |Magnetfalle |Pyapabeere (dark grass only)
+256|Jungglut  |FIRE/FIGHTING    |  60|  85|  60|  55|  85|  60|Erzwinger   | -          |Magnetfalle |Riesenperle (common), Megablock (dark grass only)
+257|Lohgock   |FIRE/FIGHTING    |  80| 120|  70|  80| 110|  70|Erzwinger   | -          |Magnetfalle |Durinbeere (common), Zielscheibe (rare), Spiritkern (dark grass only)
+258|Hydropi   |WATER            |  50|  70|  50|  40|  50|  50|Puderabwehr | -          |Schwebe     |Top-Elixier (dark grass only)
+259|Moorabbel |WATER/GROUND     |  70|  85|  70|  50|  60|  70|Puderabwehr | -          |Schwebe     |Jubelball (dark grass only)
+260|Sumpex    |WATER/GROUND     | 100| 110|  90|  60|  85|  90|Puderabwehr | -          |Schwebe     |
+261|Fiffyen   |DARK             |  35|  55|  35|  35|  30|  30|Kurzschluss |Alptraum    |Rivalität   |Giftstich (rare)
+262|Magnayen  |DARK             |  70|  90|  70|  70|  60|  60|Kurzschluss |Alptraum    |Rivalität   |Bodenjuwel (rare)
+263|Zigzachs  |NORMAL           |  38|  30|  41|  60|  30|  41|Dürre       |Sporenwirt  |Plus        |Lahmrauch (dark grass only)
+264|Geradaks  |NORMAL           |  78|  70|  61| 100|  50|  61|Dürre       |Sporenwirt  |Plus        |Flinkklaue (common), Prunusbeere (rare)
+265|Waumpel   |BUG              |  45|  45|  35|  20|  20|  30|Chlorophyll | -          |Niesel      |Akku (rare), Linganbeere (dark grass only)
+266|Schaloko  |BUG              |  50|  35|  55|  15|  25|  25|Sandschleier|Feuerfänger |Prognose    |Bannsticker (dark grass only)
+267|Papinella |BUG/FLYING       |  60|  70|  50|  65|  90|  50|Sandschleier|Feuerfänger |Prognose    |Pflanzjuwel (dark grass only)
+268|Panekon   |BUG              |  50|  35|  55|  15|  25|  25|Kraftkoloss | -          |Starthilfe  |Alte Statue (common), Eisentafel (rare), Netzball (dark grass only)
+269|Pudox     |BUG/POISON       |  60|  50|  70|  65|  50|  90|Kraftkoloss | -          |Starthilfe  |Wundersaat (100%)
+270|Loturzel  |WATER/GRASS      |  40|  30|  30|  30|  40|  50|Insomnia    | -          |Mitnahme    |Wellenrauch (dark grass only)
+271|Lombrero  |WATER/GRASS      |  60|  50|  50|  50|  60|  70|Insomnia    | -          |Mitnahme    |Timerball (common), Kuhmuh-Milch (dark grass only)
+272|Kappalores|WATER/GRASS      |  80|  70|  70|  70|  90| 100|Insomnia    | -          |Mitnahme    |
+273|Samurzel  |GRASS            |  40|  40|  50|  30|  30|  30|Zeitspiel   |Flammkörper |Panzerhaut  |
+274|Blanas    |GRASS/DARK       |  70|  70|  40|  60|  60|  40|Zeitspiel   |Flammkörper |Panzerhaut  |
+275|Tengulist |GRASS/DARK       |  90| 100|  60|  80|  90|  60|Zeitspiel   |Flammkörper |Panzerhaut  |Salkabeere (dark grass only)
+276|Schwalbini|NORMAL/FLYING    |  40|  55|  30|  85|  30|  30|Eishaut     | -          |Schneemantel|Megablock (common), Scharfklaue (rare), Gesteinjuwel (dark grass only)
+277|Schwalboss|NORMAL/FLYING    |  60|  85|  60| 125|  50|  50|Eishaut     | -          |Schneemantel|
+278|Wingull   |WATER/FLYING     |  40|  30|  30|  85|  55|  30|Adlerauge   |Schwebe     |Klimaschutz |Saimbeere (common), Kiroyabeere (rare), Transferorb (dark grass only)
+279|Pelipper  |WATER/FLYING     |  60|  50| 100|  65|  85|  70|Adlerauge   |Schwebe     |Klimaschutz |
+280|Trasla    |PSYCHIC          |  28|  25|  25|  40|  45|  35|Überbrückung| -          |Wassertempo |Alter Heller (rare)
+281|Kirlia    |PSYCHIC          |  38|  35|  35|  50|  65|  55|Überbrückung| -          |Wassertempo |
+282|Guardevoir|PSYCHIC          |  68|  65|  65|  80| 125| 115|Robustheit  | -          |Flexibilität|
+283|Gehweiher |BUG/WATER        |  40|  30|  32|  65|  50|  52|Aquahülle   |Techniker   |Facettenauge|Sternenstaub (100%)
+284|Maskeregen|BUG/FLYING       |  70|  60|  62|  60|  80|  82|Aquahülle   |Techniker   |Facettenauge|Sprudel (common)
+285|Knilz     |GRASS            |  60|  40|  60|  35|  40|  60|Filter      | -          |Wegsperre   |AP-Plus (common), Setangbeere (rare), Flammenmodul (dark grass only)
+286|Kapilz    |GRASS/FIGHTING   |  60| 130|  80|  70|  60|  60|Filter      | -          |Wegsperre   |Küstenschale (common), X-Angriff (rare), Seegesang (dark grass only)
+287|Bummelz   |NORMAL           |  60|  60|  60|  30|  35|  35|Munterkeit  |Flammkörper |Schildlos   |Blauer Schal (common), Schw. Flöte (rare), Wasserstein (dark grass only)
+288|Muntier   |NORMAL           |  80|  80|  80|  90|  55|  55|Munterkeit  |Flammkörper |Schildlos   |
+289|Letarking |NORMAL           | 150| 160| 100| 100|  95|  65|Munterkeit  |Flammkörper |Schildlos   |Bannsticker (common), Giftschleim (dark grass only)
+290|Nincada   |BUG/GROUND       |  31|  45|  90|  40|  30|  30|Wassertempo |Speckschicht|Download    |Wasserjuwel (rare), Perle (dark grass only)
+291|Ninjask   |BUG/FLYING       |  61|  90|  45| 160|  50|  50|Felsenfest  | -          |Rasanz      |Eipfelbeere (rare)
+292|Ninjatom  |BUG/GHOST        |   1|  90|  45|  40|  30|  30|Wunderwache | -          |Wunderwache |Zoomlinse (rare)
+293|Flurmel   |NORMAL           |  64|  51|  23|  28|  51|  23|Sporenwirt  |Wegsperre   |Alptraum    |Glücksrauch (dark grass only)
+294|Krakeelo  |NORMAL           |  84|  71|  43|  48|  71|  43|Sporenwirt  |Wegsperre   |Alptraum    |Brückbrief H (dark grass only)
+295|Krawumms  |NORMAL           | 104|  91|  63|  68|  91|  63|Sporenwirt  |Wegsperre   |Alptraum    |Normaljuwel (common), Heilball (rare), X-SpezialVer (dark grass only)
+296|Makuhita  |FIGHTING         |  72|  60|  30|  25|  20|  30|Kurzschluss | -          |Adlerauge   |Grarzbeere (dark grass only)
+297|Hariyama  |FIGHTING         | 144| 120|  60|  50|  40|  60|Kurzschluss | -          |Adlerauge   |Fatumknoten (rare), Alter Heller (dark grass only)
+298|Azurill   |NORMAL           |  50|  20|  40|  20|  20|  40|Felskern    |Mentalkraft |Wassertempo |Küstenschale (dark grass only)
+299|Nasgnet   |ROCK             |  30|  45| 135|  30|  45|  90|Großbrand   |Expidermis  |Sturmsog    |Lucky Punch (dark grass only)
+300|Eneco     |NORMAL           |  50|  45|  45|  50|  35|  35|Charmebolzen| -          |Floraschild |Stratos-Eis (common), Pallmbeere (rare), Geniefeder (dark grass only)
+301|Enekoro   |NORMAL           |  70|  65|  65|  70|  55|  55|Charmebolzen| -          |Floraschild |Brückbrief H (common), Protein (dark grass only)
+302|Zobiris   |DARK/GHOST       |  50|  75|  75|  50|  65|  65|Glückspilz  | -          |Wassertempo |
+303|Flunkifer |STEEL            |  50|  85|  85|  50|  55|  55|Felsenfest  | -          |Erleuchtung |Großlinse (common)
+304|Stollunior|STEEL/ROCK       |  50|  70| 100|  30|  40|  40|Puderabwehr | -          |Notdünger   |Linganbeere (rare)
+305|Stollrak  |STEEL/ROCK       |  60|  90| 140|  40|  50|  50|Puderabwehr | -          |Notdünger   |
+306|Stolloss  |STEEL/ROCK       |  70| 110| 180|  50|  60|  60|Puderabwehr | -          |Notdünger   |Altbernstein (dark grass only)
+307|Meditie   |FIGHTING/PSYCHIC |  30|  40|  55|  60|  40|  55|Wassertempo |Erleuchtung |Temposchub  |Alte Krone (common), Vitalkraut (rare)
+308|Meditalis |FIGHTING/PSYCHIC |  60|  60|  75|  80|  60|  75|Wassertempo |Erleuchtung |Temposchub  |
+309|Frizelbliz|ELECTRIC         |  40|  45|  40|  65|  65|  40|Wassertempo |Frühwecker  |Wegsperre   |Psychojuwel (dark grass only)
+310|Voltenso  |ELECTRIC         |  70|  75|  60| 105| 105|  60|Wassertempo |Frühwecker  |Wegsperre   |Kampfjuwel (common), Wellenrauch (rare)
+311|Plusle    |ELECTRIC         |  60|  50|  40|  95|  85|  75|Magieschild |Giftdorn    |Anpassung   |
+312|Minun     |ELECTRIC         |  60|  40|  50|  95|  75|  85|Aufwertung  | -          |Aquahülle   |Grünstück (common)
+313|Volbeat   |BUG              |  65|  73|  55|  85|  47|  75|Wertehalter | -          |Wolke Sieben|
+314|Illumise  |BUG              |  65|  47|  55|  85|  73|  75|Übereifer   | -          |Völlerei    |
+315|Roselia   |GRASS/POISON     |  50|  60|  45|  65| 100|  80|Duftnote    |Schwebe     |Hagelalarm  |
+316|Schluppuck|POISON           |  70|  43|  53|  40|  43|  53|Scherenmacht|Notschutz   |Solarkraft  |Indigostück (common), Rauchball (rare)
+317|Schlukwech|POISON           | 100|  73|  83|  55|  73|  83|Scherenmacht|Notschutz   |Solarkraft  |Lavakeks (dark grass only)
+318|Kanivanha |WATER/DARK       |  45|  90|  20|  65|  65|  20|Tollpatsch  |Neutraltorso|Entlastung  |Überreste (dark grass only)
+319|Tohaido   |WATER/DARK       |  70| 120|  40|  95|  95|  40|Tollpatsch  |Neutraltorso|Entlastung  |Nassbrocken (dark grass only)
+320|Wailmer   |WATER            | 130|  70|  35|  60|  70|  35|Rauhaut     | -          |Lärmschutz  |Schutzband (common), Latchibeere (rare), Bodenjuwel (dark grass only)
+321|Wailord   |WATER            | 170|  90|  45|  60|  90|  45|Rauhaut     | -          |Lärmschutz  |
+322|Camaub    |FIRE/GROUND      |  60|  60|  40|  35|  65|  45|Saugnapf    | -          |Superschütze|Gelbstück (100%)
+323|Camerupt  |FIRE/GROUND      |  70| 100|  70|  40| 105|  75|Saugnapf    | -          |Superschütze|Meisterball (100%)
+324|Qurtel    |FIRE             |  70|  85| 140|  20|  85|  70|Steinhaupt  | -          |Giftdorn    |Eipfelbeere (dark grass only)
+325|Spoink    |PSYCHIC          |  60|  25|  35|  60|  70|  80|Voltabsorber| -          |Völlerei    |
+326|Groink    |PSYCHIC          |  80|  45|  65|  80|  90| 110|Voltabsorber| -          |Völlerei    |X-SpezialVer (rare)
+327|Pandir    |NORMAL           |  60|  60|  60|  60|  60|  60|Neutraltorso|Großbrand   |Schnüffler  |
+328|Knacklion |GROUND           |  45| 100|  45|  10|  45|  45|Temposchub  | -          |Schneemantel|Sprudel (dark grass only)
+329|Vibrava   |GROUND/DRAGON    |  50|  70|  50|  70|  50|  50|Temposchub  | -          |Schneemantel|Schwerschwf. (dark grass only)
+330|Libelldra |GROUND/DRAGON    |  80| 100|  80| 100|  80|  80|Temposchub  | -          |Schneemantel|Protein (common), Riesennugget (dark grass only)
+331|Tuska     |GRASS            |  50|  85|  40|  35|  85|  40|Völlerei    |Download    |Finalschlag |
+332|Noktuska  |GRASS/DARK       |  70| 115|  60|  55| 115|  60|Völlerei    |Download    |Finalschlag |Helixfossil (rare)
+333|Wablu     |NORMAL/FLYING    |  45|  40|  60|  50|  40|  75|Tempomacher |Dösigkeit   |Kraftkoloss |Furchttafel (common), Akku (rare), Wasserjuwel (dark grass only)
+334|Altaria   |DRAGON/FLYING    |  75|  70|  90|  80|  70| 105|Tempomacher |Dösigkeit   |Kraftkoloss |
+335|Sengo     |NORMAL           |  73| 115|  60|  90|  60|  60|Puderabwehr | -          |Variabilität|Wasserjuwel (100%)
+336|Vipitis   |POISON           |  73| 100|  60|  65| 100|  60|Dösigkeit   | -          |Superschütze|Schildfossil (dark grass only)
+337|Lunastein |ROCK/PSYCHIC     |  70|  55|  65|  70|  95|  85|Übereifer   |Aufwertung  |Saumselig   |Schutzband (common), Babiribeere (dark grass only)
+338|Sonnfel   |ROCK/PSYCHIC     |  70|  95|  85|  70|  55|  65|Edelmut     |Tollpatsch  |Feuerfänger |
+339|Schmerbe  |WATER/GROUND     |  50|  48|  43|  60|  46|  41|Starthilfe  | -          |H2O-Absorber|Krummlöffel (dark grass only)
+340|Welsar    |WATER/GROUND     | 110|  78|  73|  60|  76|  71|Starthilfe  | -          |H2O-Absorber|Heilball (dark grass only)
+341|Krebscorps|WATER            |  43|  80|  65|  35|  50|  35|Pulverrauch |Alptraum    |Niesel      |Grüner Schal (common), Jonagobeere (rare), Schutzband (dark grass only)
+342|Krebutack |WATER/DARK       |  63| 120|  85|  55|  90|  55|Pulverrauch |Alptraum    |Niesel      |
+343|Puppance  |GROUND/PSYCHIC   |  40|  40|  55|  55|  40|  70|Hitzeschutz |Charmebolzen|Notdünger   |Spezialität (100%)
+344|Lepumentas|GROUND/PSYCHIC   |  60|  70| 105|  75|  70| 120|Hitzeschutz |Charmebolzen|Notdünger   |Wurzelfossil (dark grass only)
+345|Liliep    |ROCK/GRASS       |  66|  41|  77|  23|  61|  87|Notschutz   |Munterkeit  |Adrenalin   |
+346|Wielie    |ROCK/GRASS       |  86|  81|  97|  43|  81| 107|Notschutz   |Munterkeit  |Adrenalin   |Drachenzahn (common), Zielscheibe (dark grass only)
+347|Anorith   |ROCK/BUG         |  45|  95|  50|  75|  40|  50|Völlerei    |Regulierung |Duftnote    |Panzerfossil (dark grass only)
+348|Armaldo   |ROCK/BUG         |  75| 125| 100|  45|  70|  80|Völlerei    |Regulierung |Duftnote    |Elixier (dark grass only)
+349|Barschwa  |WATER            |  20|  15|  20|  80|  10|  55|Vorwarnung  |Charmebolzen|Saugnapf    |Beerensaft (common)
+350|Milotic   |WATER            |  95|  60|  79|  81| 100| 125|Pulverrauch |Regengenuss |Finalschlag |Protein (rare), Evolith (dark grass only)
+351|Formeo    |NORMAL           |  70|  70|  70|  70|  70|  70|Tempomacher | -          |Innere Kraft|Espritfeder (100%)
+352|Kecleon   |NORMAL           |  60|  90|  70|  40|  60| 120|Munterkeit  | -          |Adlerauge   |
+353|Shuppet   |GHOST            |  44|  75|  35|  45|  63|  33|Floraschild | -          |Neutraltorso|Qualotbeere (rare)
+354|Banette   |GHOST            |  64| 115|  65|  65|  83|  63|Floraschild | -          |Neutraltorso|Wassertafel (dark grass only)
+355|Zwirrlicht|GHOST            |  20|  40|  90|  25|  30|  90|Mitnahme    | -          |Saugnapf    |
+356|Zwirrklop |GHOST            |  40|  70| 130|  25|  60| 130|Mitnahme    | -          |Saugnapf    |Gegengift (rare)
+357|Tropius   |GRASS/FLYING     |  99|  68|  83|  51|  72|  87|Immunität   | -          |Giftdorn    |
+358|Palimpalim|PSYCHIC          |  65|  50|  70|  65|  95|  80|Konzentrator|Trockenheit |Feuchtigkeit|Para-Heiler (rare), Gesteinjuwel (dark grass only)
+359|Absol     |DARK             |  65| 130|  60|  75|  75|  60|Solarkraft  | -          |Vorwarnung  |Sonderbonbon (common), Metronom (rare), Überreste (dark grass only)
+360|Isso      |PSYCHIC          |  95|  23|  48|  23|  23|  48|Anpassung   | -          |Lärmschutz  |Premierball (common), Pudersand (rare), Spezialität (dark grass only)
+361|Schneppke |ICE              |  50|  50|  50|  50|  50|  50|Hitzeschutz |Sturmsog    |Saugnapf    |Stabilmulch (common), Kampfjuwel (rare)
+362|Firnontor |ICE              |  80|  80|  80|  80|  80|  80|Mitnahme    | -          |Sturmsog    |Magmaisierer (rare)
+363|Seemops   |ICE/WATER        |  70|  40|  50|  25|  55|  50|Hydration   |Innere Kraft|Steinhaupt  |
+364|Seejong   |ICE/WATER        |  90|  60|  70|  45|  75|  70|Hydration   |Innere Kraft|Steinhaupt  |Nassbrocken (100%)
+365|Walraisa  |ICE/WATER        | 110|  80|  90|  65|  95|  90|Hydration   |Innere Kraft|Steinhaupt  |Grindobeere (rare)
+366|Perlu     |WATER            |  35|  64|  85|  32|  74|  55|Farbwechsel |Voltabsorber|Völlerei    |Amrenabeere (dark grass only)
+367|Aalabyss  |WATER            |  55| 104| 105|  52|  94|  75|Ausweglos   | -          |Sturzbach   |Eipfelbeere (dark grass only)
+368|Saganabyss|WATER            |  55|  84| 105|  52| 114|  75|Feuchtigkeit| -          |Tollpatsch  |Amrenabeere (dark grass only)
+369|Relicanth |WATER/ROCK       | 100|  90| 130|  55|  45|  65|Saugnapf    |Kurzschluss |Adrenalin   |Giftstich (rare)
+370|Liebiskus |WATER            |  43|  30|  55|  97|  40|  65|Zeitspiel   |Prognose    |Charmebolzen|Wunfrubeere (rare)
+371|Kindwurm  |DRAGON           |  45|  75|  60|  50|  40|  30|Aquahülle   | -          |Adrenalin   |Hypertrank (common)
+372|Draschel  |DRAGON           |  65|  95| 100|  50|  60|  50|Aquahülle   | -          |Adrenalin   |
+373|Brutalanda|DRAGON/FLYING    |  95| 135|  80| 100| 110|  80|Aquahülle   | -          |Adrenalin   |Kerzalbeere (common)
+374|Tanhel    |STEEL/PSYCHIC    |  40|  55|  80|  30|  35|  60|Download    |Charmebolzen|Bedroher    |Flottstaub (rare)
+375|Metang    |STEEL/PSYCHIC    |  60|  75| 100|  50|  55|  80|Download    |Charmebolzen|Bedroher    |Lucky Punch (dark grass only)
+376|Metagross |STEEL/PSYCHIC    |  80| 135| 130|  70|  95|  90|Download    |Charmebolzen|Bedroher    |Alter Dukat (rare)
+377|Regirock  |ROCK             |  80| 100| 200|  50|  50| 100|Honigmaul   |Solarkraft  |Eishaut     |Pokéwedel (rare)
+378|Regice    |ICE              |  80|  50| 100|  50| 100| 200|Download    |Übereifer   |Eishaut     |
+379|Registeel |STEEL            |  80|  75| 150|  50|  75| 150|Feuerfänger |Wertelink   |Adrenalin   |Drakojuwel (dark grass only)
+380|Latias    |DRAGON/PSYCHIC   |  80|  80|  90| 110| 110| 130|Fährte      |Mentalkraft |Speckschicht|Wellenrauch (common)
+381|Latios    |DRAGON/PSYCHIC   |  80|  90|  80| 110| 130| 110|H2O-Absorber| -          |Flammkörper |Glücksrauch (dark grass only)
+382|Kyogre    |WATER            | 100| 100|  90|  90| 150| 140|Innere Kraft|Überbrückung|Magnetfalle |Flottstaub (common), Dankesbrief (dark grass only)
+383|Groudon   |GROUND           | 100| 150| 140|  90| 100|  90|Unkenntnis  | -          |Völlerei    |Donnerstein (dark grass only)
+384|Rayquaza  |DRAGON/FLYING    | 105| 150|  90|  95| 150|  90|Immunität   |Giftdorn    |Temposchub  |Helixfossil (common), Sternenstück (rare), AP-Plus (dark grass only)
+385|Jirachi   |STEEL/PSYCHIC    | 100| 100| 100| 100| 100| 100|Sturmsog    | -          |Feuchtigkeit|Riesenpilz (100%)
+386|Deoxys    |PSYCHIC          |  50| 150|  50| 150| 150|  50|Ausweglos   | -          |Rauflust    |
+387|Chelast   |GRASS            |  55|  68|  64|  31|  45|  55|Schnarchnase| -          |Farbwechsel |
+388|Chelcarain|GRASS            |  75|  89|  85|  36|  55|  65|Schnarchnase| -          |Farbwechsel |Abysszahn (common), Transferorb (dark grass only)
+389|Chelterrar|GRASS/GROUND     |  95| 109| 105|  56|  75|  85|Schnarchnase| -          |Farbwechsel |Großwurzel (dark grass only)
+390|Panflam   |FIRE             |  44|  58|  44|  61|  58|  44|Rauhaut     |Synchro     |Entlastung  |Käfertafel (common), Gauvebeere (rare), Metallmantel (dark grass only)
+391|Panpyro   |FIRE/FIGHTING    |  64|  78|  52|  81|  78|  52|Rauhaut     |Synchro     |Entlastung  |Myrtilbeere (dark grass only)
+392|Panferno  |FIRE/FIGHTING    |  76| 104|  71| 108| 104|  71|Rauhaut     |Synchro     |Entlastung  |King-Stein (dark grass only)
+393|Plinfa    |WATER            |  53|  51|  53|  40|  61|  56|Völlerei    |Vorahnung   |Temposchub  |Mondstein (common), Frosttafel (dark grass only)
+394|Pliprin   |WATER            |  64|  66|  68|  50|  81|  76|Völlerei    |Vorahnung   |Temposchub  |Steintafel (common), Glücks-Ei (dark grass only)
+395|Impoleon  |WATER/STEEL      |  84|  86|  88|  60| 111| 101|Völlerei    |Vorahnung   |Temposchub  |Machtreif (100%)
+396|Staralili |NORMAL/FLYING    |  40|  55|  30|  60|  30|  30|Synchro     | -          |Erleuchtung |Großwurzel (rare)
+397|Staravia  |NORMAL/FLYING    |  55|  75|  50|  80|  40|  40|Synchro     | -          |Erleuchtung |Donnerstein (common), Wahlglas (rare)
+398|Staraptor |NORMAL/FLYING    |  85| 120|  70| 100|  50|  50|Synchro     | -          |Erleuchtung |Klauenfossil (rare)
+399|Bidiza    |NORMAL           |  59|  45|  40|  31|  35|  40|Rauhaut     | -          |Starthilfe  |
+400|Bidifas   |NORMAL/WATER     |  79|  85|  60|  71|  55|  60|Rauhaut     | -          |Starthilfe  |
+401|Zirpurze  |BUG              |  37|  25|  41|  25|  25|  41|Aufwertung  |Sturzbach   |Völlerei    |Wasmelbeere (common), Enigmabeere (dark grass only)
+402|Zirpeise  |BUG              |  77|  85|  51|  65|  55|  51|Aufwertung  |Sturzbach   |Völlerei    |
+403|Sheinux   |ELECTRIC         |  45|  65|  34|  45|  40|  34|Wegsperre   | -          |Rasanz      |
+404|Luxio     |ELECTRIC         |  60|  85|  49|  60|  60|  49|Wegsperre   | -          |Rasanz      |Adamant-Orb (100%)
+405|Luxtra    |ELECTRIC         |  80| 120|  79|  70|  95|  79|Wegsperre   | -          |Rasanz      |Klettdorn (common), Finsterball (dark grass only)
+406|Knospi    |GRASS/POISON     |  40|  30|  35|  55|  50|  70|Duftnote    |Schwebe     |Hagelalarm  |Altbernstein (dark grass only)
+407|Roserade  |GRASS/POISON     |  60|  70|  55|  90| 125| 105|Duftnote    |Schwebe     |Hagelalarm  |
+408|Koknodon  |ROCK             |  67| 125|  40|  58|  30|  30|Kurzschluss | -          |Erzwinger   |
+409|Rameidon  |ROCK             |  97| 165|  60|  58|  65|  50|Kurzschluss | -          |Erzwinger   |Top-Elixier (dark grass only)
+410|Schilterus|ROCK/STEEL       |  30|  42| 118|  30|  42|  88|Speckschicht|Aufheber    |Variabilität|Toxik-Orb (rare)
+411|Bollterus |ROCK/STEEL       |  60|  52| 168|  30|  47| 138|Speckschicht|Aufheber    |Variabilität|Blauer Schal (dark grass only)
+412|Burmy     |BUG              |  40|  29|  45|  36|  29|  45|Überbrückung|Voltabsorber|Tollpatsch  |
+413|Burmadame |BUG/GRASS        |  60|  59|  85|  36|  79| 105|Kloakensoße |Schwebe     |Fährte      |Tauchball (dark grass only)
+414|Moterpel  |BUG/FLYING       |  70|  94|  50|  66|  94|  50|Tempomacher |Sandsturm   |Ausweglos   |Glücksrauch (common), Normaljuwel (rare)
+415|Wadribie  |BUG/FLYING       |  30|  30|  42|  70|  30|  42|Edelmut     |Superschütze|Wassertempo |Stratos-Eis (100%)
+416|Honweisel |BUG/FLYING       |  70|  80| 102|  40|  80| 102|Edelmut     |Superschütze|Wassertempo |Kobabeere (rare), Glattbrocken (dark grass only)
+417|Pachirisu |ELECTRIC         |  60|  45|  70|  95|  45|  90|Lärmschutz  |Magnetfalle |Notdünger   |Zielscheibe (rare)
+418|Bamelin   |WATER            |  55|  65|  35|  85|  60|  30|Vorwarnung  |Schwebe     |Wolke Sieben|Babiribeere (dark grass only)
+419|Bojelin   |WATER            |  85| 105|  55| 115|  85|  50|Vorwarnung  |Schwebe     |Wolke Sieben|Meisterball (common), Furchttafel (rare), Pudersand (dark grass only)
+420|Kikugi    |GRASS            |  45|  35|  45|  35|  62|  53|Zeitspiel   | -          |Konzentrator|Eisjuwel (rare)
+421|Kinoso    |GRASS            |  70|  60|  70|  85|  87|  78|Zeitspiel   | -          |Konzentrator|
+422|Schalellos|WATER            |  76|  48|  48|  34|  57|  62|Hydration   | -          |Achtlos     |Nugget (common), Dracotafel (dark grass only)
+423|Gastrodon |WATER/GROUND     | 111|  83|  68|  39|  92|  82|Hydration   | -          |Achtlos     |Sanftglocke (dark grass only)
+424|Ambidiffel|NORMAL           |  75| 100|  66| 115|  60|  66|Ausweglos   | -          |Dürre       |Zauberwasser (common), Schutzband (dark grass only)
+425|Driftlon  |GHOST/FLYING     |  90|  50|  34|  70|  60|  44|Übereifer   |Charmebolzen|Alptraum    |Giftstich (dark grass only)
+426|Drifzepeli|GHOST/FLYING     | 150|  80|  44|  80|  90|  54|Übereifer   |Charmebolzen|Alptraum    |Gelber Schal (common), Flugjuwel (rare)
+427|Haspiror  |NORMAL           |  55|  66|  44|  85|  44|  56|Schneemantel|Eishaut     |Erleuchtung |Flammenmodul (dark grass only)
+428|Schlapor  |NORMAL           |  65|  76|  84| 105|  54|  96|Schneemantel|Eishaut     |Erleuchtung |Wiederball (rare), Apikobeere (dark grass only)
+429|Traunmagil|GHOST            |  60|  60|  60| 105| 105| 105|Entlastung  |Zeitspiel   |Duftnote    |
+430|Kramshef  |DARK/FLYING      | 100| 125|  52|  71| 105|  52|Kurzschluss | -          |Hexaplaga   |Wasserstein (common)
+431|Charmian  |NORMAL           |  49|  55|  42|  85|  42|  37|Hitzeschutz | -          |Kloakensoße |Zauberasche (dark grass only)
+432|Shnurgarst|NORMAL           |  71|  82|  64| 112|  64|  59|Hitzeschutz | -          |Kloakensoße |
+433|Klingplim |PSYCHIC          |  45|  30|  50|  45|  65|  50|Konzentrator|Trockenheit |Feuchtigkeit|Lansatbeere (dark grass only)
+434|Skunkapuh |POISON/DARK      |  63|  63|  47|  74|  41|  41|Adrenalin   | -          |Sandschleier|Laxrauch (common), Gauvebeere (dark grass only)
+435|Skuntank  |POISON/DARK      | 103|  93|  67|  84|  71|  61|Adrenalin   | -          |Sandschleier|Wundersaat (rare), Perle (dark grass only)
+436|Bronzel   |STEEL/PSYCHIC    |  57|  24|  86|  23|  24|  86|Finalschlag |Kloakensoße |Kampfpanzer |Tamotbeere (rare)
+437|Bronzong  |STEEL/PSYCHIC    |  67|  89| 116|  33|  79| 116|Finalschlag |Kloakensoße |Kampfpanzer |
+438|Mobai     |ROCK             |  50|  80|  95|  10|  10|  45|Sturmsog    | -          |Minus       |Metronom (dark grass only)
+439|Pantimimi |PSYCHIC          |  20|  25|  45|  60|  70|  90|Rauhaut     | -          |Feuchtigkeit|
+440|Wonneira  |NORMAL           | 100|   5|   5|  30|  15|  65|Finalschlag | -          |Wegsperre   |
+441|Plaudagei |NORMAL/FLYING    |  76|  65|  45|  91|  92|  42|Wolke Sieben| -          |Starthilfe  |Duftpilz (dark grass only)
+442|Kryppuk   |GHOST/DARK       |  50|  92| 108|  35|  92| 108|Alptraum    | -          |Großbrand   |Grüner Schal (100%)
+443|Kaumalat  |DRAGON/GROUND    |  58|  70|  45|  42|  40|  45|Neutraltorso|Aquahülle   |Entlastung  |
+444|Knarksel  |DRAGON/GROUND    |  68|  90|  65|  82|  50|  55|Neutraltorso|Aquahülle   |Entlastung  |Heiß-Orb (dark grass only)
+445|Knakrack  |DRAGON/GROUND    | 108| 130|  95| 102|  80|  85|Neutraltorso|Aquahülle   |Entlastung  |Timerball (dark grass only)
+446|Mampfaxo  |NORMAL           | 135|  85|  40|   5|  40|  85|Kampfpanzer |Filter      |Klimaschutz |Eisenkugel (100%)
+447|Riolu     |FIGHTING         |  40|  70|  40|  60|  35|  40|Fußangel    | -          |Schneemantel|Aufwecker (dark grass only)
+448|Lucario   |FIGHTING/STEEL   |  70| 110|  70|  90| 115|  70|Fußangel    | -          |Schneemantel|
+449|Hippopotas|GROUND           |  68|  72|  78|  32|  38|  42|Adlerauge   | -          |Tollpatsch  |Metronom (common), Altbernstein (rare), Nugget (dark grass only)
+450|Hippoterus|GROUND           | 108| 112| 118|  47|  68|  72|Adlerauge   | -          |Tollpatsch  |
+451|Pionskora |POISON/BUG       |  40|  50|  90|  65|  30|  55|Eishaut     |Giftdorn    |Überbrückung|Funkelstein (rare), Eisheiler (dark grass only)
+452|Piondragi |POISON/DARK      |  70|  90| 110|  95|  60|  75|Eishaut     |Giftdorn    |Überbrückung|Purpurstück (common), Metronom (dark grass only)
+453|Glibunkel |POISON/FIGHTING  |  48|  61|  40|  50|  61|  40|Superschütze| -          |Chlorophyll |Linganbeere (common), Brückbrief W (rare), KP-Plus (dark grass only)
+454|Toxiquak  |POISON/FIGHTING  |  83| 106|  65|  85|  86|  65|Superschütze| -          |Chlorophyll |Up-Grade (dark grass only)
+455|Venuflibis|GRASS            |  74| 100|  72|  46|  90|  72|Flammkörper |Solarkraft  |Rauhaut     |Minipilz (common)
+456|Finneon   |WATER            |  49|  49|  56|  66|  49|  61|Sturmsog    | -          |Vorwarnung  |Schönschuppe (rare), Amrenabeere (dark grass only)
+457|Lumineon  |WATER            |  69|  69|  76|  91|  69|  86|Sturmsog    | -          |Vorwarnung  |
+458|Mantirps  |WATER/FLYING     |  45|  20|  50|  50|  60| 120|Honigmaul   | -          |Entlastung  |Nirbebeere (common), Alte Statue (rare)
+459|Shnebedeck|GRASS/ICE        |  60|  62|  50|  40|  62|  60|Tempomacher |Neutraltorso|Vorwarnung  |
+460|Rexblisar |GRASS/ICE        |  90|  92|  75|  60|  92|  85|Tempomacher |Neutraltorso|Vorwarnung  |Safariball (dark grass only)
+461|Snibunna  |DARK/ICE         |  70| 120|  65| 125|  45|  85|Saugnapf    | -          |Fußangel    |Abysszahn (common)
+462|Magnezone |ELECTRIC/STEEL   |  70|  70| 115|  60| 130|  90|Vorahnung   | -          |Überbrückung|
+463|Schlurplek|NORMAL           | 110|  85|  95|  50|  80|  95|Erleuchtung |Aquahülle   |Großbrand   |Evolith (rare)
+464|Rihornior |GROUND/ROCK      | 115| 140| 130|  40|  55|  55|Adrenalin   |Notschutz   |Regulierung |Psychojuwel (100%)
+465|Tangoloss |GRASS            | 100| 100| 125|  50| 110|  50|Hitzeschutz | -          |Hydration   |Unlichtjuwel (common)
+466|Elevoltek |ELECTRIC         |  75| 123|  67|  95|  95|  85|Neutraltorso| -          |Feuerfänger |Spuktafel (common), AP-Plus (rare)
+467|Magbrant  |FIRE             |  75|  95|  67|  83| 125|  95|Vorwarnung  |Filter      |Temposchub  |Zitarzbeere (common), Gelbe Flöte (rare), Rosa Schal (dark grass only)
+468|Togekiss  |NORMAL/FLYING    |  85|  50|  95|  80| 120| 115|Achtlos     | -          |Glückspilz  |
+469|Yanmega   |BUG/FLYING       |  86|  76|  86|  95| 116|  56|Rivalität   | -          |Floraschild |Superball (dark grass only)
+470|Folipurba |GRASS            |  65| 110| 130|  95|  60|  65|Pflanzengabe| -          |Feuchtigkeit|Sinelbeere (rare), KP-Plus (dark grass only)
+471|Glaziola  |ICE              |  65|  60| 110|  65| 130|  95|Anpassung   |Chlorophyll |Duftnote    |Spuktafel (dark grass only)
+472|Skorgro   |GROUND/FLYING    |  75|  95| 125|  95|  45|  75|Felskern    |Giftdorn    |Scherenmacht|Alter Reif (common)
+473|Mamutel   |ICE/GROUND       | 110| 130|  80|  80|  70|  60|Speckschicht| -          |Magmapanzer |
+474|Porygon-Z |NORMAL           |  85|  80|  70|  90| 135|  75|Munterkeit  | -          |Wolke Sieben|Brückbrief M (dark grass only)
+475|Galagladi |PSYCHIC/FIGHTING |  68| 125|  65|  80|  65| 115|Finalschlag | -          |Felskern    |
+476|Voluminas |ROCK/STEEL       |  60|  55| 145|  40|  75| 150|Großbrand   |Expidermis  |Sturmsog    |Gelbe Flöte (rare)
+477|Zwirrfinst|GHOST            |  45| 100| 135|  45|  65| 135|Mitnahme    | -          |Saugnapf    |
+478|Frosdedje |ICE/GHOST        |  70|  80|  70| 110|  80|  70|Panzerhaut  | -          |Variabilität|
+479|Rotom     |ELECTRIC/GHOST   |  50|  50|  77|  91|  95|  77|Innere Kraft| -          |Großbrand   |Top-Genesung (common), Gegengift (rare)
+480|Selfe     |PSYCHIC          |  75|  75| 130|  95|  75| 130|Plus        |Hagelalarm  |Alptraum    |Donnerstein (dark grass only)
+481|Vesprit   |PSYCHIC          |  80| 105| 105|  80| 105| 105|Lärmschutz  | -          |Alptraum    |Top-Beleber (dark grass only)
+482|Tobutz    |PSYCHIC          |  75| 125|  70| 115| 125|  70|Vorwarnung  | -          |Tempomacher |
+483|Dialga    |STEEL/DRAGON     | 100| 120| 120|  90| 150| 100|Plus        | -          |Kampfpanzer |
+484|Palkia    |WATER/DRAGON     |  90| 120| 100| 100| 150| 120|Erleuchtung |Giftdorn    |Lärmschutz  |Grüner Schal (common), Münzamulett (rare)
+485|Heatran   |FIRE/STEEL       |  91|  90| 106|  77| 130| 106|Puderabwehr |Trockenheit |Fußangel    |
+486|Regigigas |NORMAL           | 110| 160| 110| 100|  80| 110|Bedroher    | -          |Innere Kraft|Käferjuwel (common), Limonade (dark grass only)
+487|Giratina  |GHOST/DRAGON     | 150| 100| 120|  90| 100| 120|Glückspilz  | -          |Hagelalarm  |Up-Grade (dark grass only)
+488|Cresselia |PSYCHIC          | 120|  70| 120|  85|  75| 130|Kloakensoße |Wankelmut   |Achtlos     |
+489|Phione    |WATER            |  80|  80|  80|  80|  80|  80|Frühwecker  |Synchro     |Neutraltorso|Überreste (common), Apikobeere (dark grass only)
+490|Manaphy   |WATER            | 100| 100| 100| 100| 100| 100|Dösigkeit   |Wegsperre   |Übereifer   |Alter Dukat (common)
+491|Darkrai   |DARK             |  70|  90|  90| 125| 135|  90|Variabilität|Vorahnung   |Magmapanzer |Setangbeere (dark grass only)
+492|Shaymin   |GRASS            | 100| 100| 100| 100| 100| 100|Übereifer   |Vorahnung   |Aquahülle   |Magnet (100%)
+493|Arceus    |NORMAL           | 120| 120| 120| 120| 120| 120|Rauhaut     | -          |Robustheit  |Top-Elixier (100%)
+494|Victini   |PSYCHIC/FIRE     | 100| 100| 100| 100| 100| 100|Facettenauge|Speckschicht|Aquahülle   |
+495|Serpifeu  |GRASS            |  45|  45|  55|  63|  45|  55|Hitzeschutz | -          |Duftnote    |Ewigstein (rare)
+496|Efoserp   |GRASS            |  60|  60|  75|  83|  60|  75|Hitzeschutz | -          |Duftnote    |Wechselhülle (rare), Kampfjuwel (dark grass only)
+497|Serpiroyal|GRASS            |  75|  75|  95| 113|  75|  95|Hitzeschutz | -          |Duftnote    |
+498|Floink    |FIRE             |  65|  63|  45|  45|  45|  45|Zeitspiel   | -          |Dürre       |
+499|Ferkokel  |FIRE/FIGHTING    |  90|  93|  55|  55|  70|  55|Zeitspiel   | -          |Dürre       |
+500|Flambirex |FIRE/FIGHTING    | 110| 123|  65|  65| 100|  65|Zeitspiel   | -          |Dürre       |Gelber Schal (common), Angriffplus (rare)
+501|Ottaro    |WATER            |  55|  55|  45|  45|  63|  45|Achtlos     |Fußangel    |Blitzfänger |Rosa Schal (dark grass only)
+502|Zwottronin|WATER            |  75|  75|  60|  60|  83|  60|Achtlos     |Fußangel    |Blitzfänger |
+503|Admurai   |WATER            |  95| 100|  85|  70| 108|  70|Achtlos     |Fußangel    |Blitzfänger |Seidenschal (100%)
+504|Nagelotz  |NORMAL           |  45|  55|  39|  42|  35|  39|Flexibilität|Kurzschluss |Kampfpanzer |
+505|Kukmarda  |NORMAL           |  60|  85|  69|  77|  60|  69|Flexibilität|Kurzschluss |Kampfpanzer |Mondstein (100%)
+506|Yorkleff  |NORMAL           |  45|  60|  45|  55|  25|  45|Aufwertung  | -          |Magnetfalle |Bannsticker (dark grass only)
+507|Terribark |NORMAL           |  65|  80|  65|  60|  35|  65|Aufwertung  | -          |Magnetfalle |Kampfjuwel (common)
+508|Bissbark  |NORMAL           |  85| 100|  90|  80|  45|  90|Aufwertung  | -          |Magnetfalle |Roter Schal (rare), Dubiosdisc (dark grass only)
+509|Felilou   |DARK             |  41|  50|  37|  66|  50|  37|Voltabsorber| -          |Speckschicht|Eisheiler (100%)
+510|Kleoparda |DARK             |  64|  88|  50| 106|  88|  50|Voltabsorber| -          |Speckschicht|Energiestaub (common), Seelentau (rare)
+511|Vegimak   |GRASS            |  50|  53|  48|  64|  53|  48|Tempomacher |Regulierung |Schwebe     |
+512|Vegichita |GRASS            |  75|  98|  63| 101|  98|  63|Tempomacher |Regulierung |Schwebe     |
+513|Grillmak  |FIRE             |  50|  53|  48|  64|  53|  48|Erleuchtung | -          |Hydration   |Elixier (rare)
+514|Grillchita|FIRE             |  75|  98|  63| 101|  98|  63|Erleuchtung | -          |Hydration   |
+515|Sodamak   |WATER            |  50|  53|  48|  64|  53|  48|Großbrand   | -          |Insomnia    |Sternenstück (dark grass only)
+516|Sodachita |WATER            |  75|  98|  63| 101|  98|  63|Großbrand   | -          |Insomnia    |
+517|Somniam   |PSYCHIC          |  76|  25|  45|  24|  67|  55|Lärmschutz  |Alptraum    |Duftnote    |Minipilz (common), Psychojuwel (dark grass only)
+518|Somnivora |PSYCHIC          | 116|  55|  85|  29| 107|  95|Lärmschutz  |Alptraum    |Duftnote    |Gegengift (common), Top-Beleber (dark grass only)
+519|Dusselgurr|NORMAL/FLYING    |  50|  55|  50|  43|  36|  30|Munterkeit  |Tollpatsch  |Aquahülle   |Meisterball (common), Sprudel (rare), Yapabeere (dark grass only)
+520|Navitaub  |NORMAL/FLYING    |  62|  77|  62|  65|  50|  42|Munterkeit  |Tollpatsch  |Aquahülle   |Sananabeere (100%)
+521|Fasasnob  |NORMAL/FLYING    |  80| 105|  80|  93|  65|  55|Munterkeit  |Tollpatsch  |Aquahülle   |
+522|Elezeba   |ELECTRIC         |  45|  60|  32|  76|  50|  32|Felsenfest  |Sporenwirt  |Insomnia    |
+523|Zebritz   |ELECTRIC         |  75| 100|  63| 116|  80|  63|Felsenfest  |Sporenwirt  |Insomnia    |Honmelbeere (dark grass only)
+524|Kiesling  |ROCK             |  55|  75|  85|  15|  25|  25|Chlorophyll |Entlastung  |Wolke Sieben|
+525|Sedimantur|ROCK             |  70| 105| 105|  20|  50|  40|Chlorophyll |Entlastung  |Wolke Sieben|
+526|Brockoloss|ROCK             |  85| 135| 130|  25|  60|  70|Chlorophyll |Entlastung  |Wolke Sieben|Silberstaub (dark grass only)
+527|Fleknoil  |PSYCHIC/FLYING   |  55|  45|  43|  72|  55|  43|Übereifer   |Wolke Sieben|Sturzbach   |Alter Heller (dark grass only)
+528|Fletiamo  |PSYCHIC/FLYING   |  67|  57|  55| 114|  77|  55|Übereifer   |Wolke Sieben|Sturzbach   |Persimbeere (common), Flinkklaue (rare)
+529|Rotomurf  |GROUND           |  60|  85|  40|  68|  30|  45|Mentalkraft |Charmebolzen|Aufheber    |Timerball (common), Käfertafel (dark grass only)
+530|Stalobor  |GROUND/STEEL     | 110| 135|  60|  88|  50|  65|Mentalkraft |Charmebolzen|Aufheber    |
+531|Ohrdoch   |NORMAL           | 103|  60|  86|  50|  60|  86|Felskern    |Kurzschluss |Wertehalter |Schukebeere (rare), Griffklaue (dark grass only)
+532|Praktibalk|FIGHTING         |  75|  80|  55|  35|  25|  35|Starthilfe  | -          |Steinhaupt  |
+533|Strepoli  |FIGHTING         |  85| 105|  85|  40|  40|  50|Starthilfe  | -          |Steinhaupt  |
+534|Meistagrif|FIGHTING         | 105| 140|  95|  45|  55|  65|Starthilfe  | -          |Steinhaupt  |Mentalkraut (dark grass only)
+535|Schallquap|WATER            |  50|  50|  40|  64|  50|  40|Immunität   |Schnüffler  |Filter      |Riesenperle (common)
+536|Mebrana   |WATER/GROUND     |  75|  65|  55|  69|  65|  55|Immunität   |Schnüffler  |Filter      |Aufwecker (common), Wasserjuwel (dark grass only)
+537|Branawarz |WATER/GROUND     | 105|  85|  75|  74|  85|  75|Immunität   |Schnüffler  |Filter      |Psychojuwel (common)
+538|Jiutesto  |FIGHTING         | 120| 100|  85|  45|  30|  85|Adlerauge   |Saugnapf    |Aquahülle   |Myrtilbeere (dark grass only)
+539|Karadonis |FIGHTING         |  75| 125|  75|  85|  30|  75|Rivalität   | -          |Felsenfest  |Alter Reif (common)
+540|Strawickl |BUG/GRASS        |  45|  53|  70|  42|  40|  60|Duftnote    |Sandsturm   |Starthilfe  |Finsterball (dark grass only)
+541|Folikon   |BUG/GRASS        |  55|  63|  90|  42|  50|  80|Duftnote    |Sandsturm   |Starthilfe  |Wiederball (common)
+542|Matrifol  |BUG/GRASS        |  75| 103|  80|  92|  70|  70|Duftnote    |Sandsturm   |Starthilfe  |Apikobeere (dark grass only)
+543|Toxiped   |BUG/POISON       |  30|  45|  59|  57|  30|  39|Frühwecker  | -          |Speckschicht|Fragebrief (common), Silberstaub (rare), Küstensalz (dark grass only)
+544|Rollum    |BUG/POISON       |  40|  55|  99|  47|  40|  79|Frühwecker  | -          |Speckschicht|
+545|Cerapendra|BUG/POISON       |  60|  90|  89| 112|  55|  69|Frühwecker  | -          |Speckschicht|Foepasbeere (rare), Gegengift (dark grass only)
+546|Waumboll  |GRASS            |  40|  27|  60|  66|  37|  50|Aufwertung  | -          |Neutraltorso|Glattbrocken (dark grass only)
+547|Elfun     |GRASS            |  60|  67|  85| 116|  77|  75|Aufwertung  | -          |Neutraltorso|Granitstein (dark grass only)
+548|Lilminip  |GRASS            |  45|  35|  50|  30|  70|  50|Schnüffler  | -          |Aufheber    |Wunfrubeere (rare), Kampfknochen (dark grass only)
+549|Dressella |GRASS            |  70|  60|  75|  90| 110|  75|Schnüffler  | -          |Aufheber    |Sinelbeere (common), Megablock (rare), Drakojuwel (dark grass only)
+550|Barschuft |WATER            |  70|  92|  65|  98|  80|  55|Floraschild | -          |Bedroher    |Laxrauch (common), Saimbeere (rare)
+551|Ganovil   |GROUND/DARK      |  50|  72|  35|  65|  35|  35|Angsthase   |Aquahülle   |Frühwecker  |
+552|Rokkaiman |GROUND/DARK      |  60|  82|  45|  74|  45|  45|Angsthase   |Aquahülle   |Frühwecker  |
+553|Rabigator |GROUND/DARK      |  95| 117|  70|  92|  65|  70|Angsthase   |Aquahülle   |Frühwecker  |Energiekraut (common), Luftballon (dark grass only)
+554|Flampion  |FIRE             |  70|  90|  45|  50|  15|  45|Dösigkeit   | -          |Temposchub  |Pokéball (100%)
+555|Flampivian|FIRE             | 105| 140|  55|  95|  30|  55|Dösigkeit   | -          |Temposchub  |
+556|Maracamba |GRASS            |  75|  86|  67|  60| 106|  67|Filter      | -          |Sandsturm   |Gifttafel (dark grass only)
+557|Lithomith |BUG/ROCK         |  50|  65|  85|  55|  35|  35|Achtlos     | -          |Aquahülle   |Myrtilbeere (dark grass only)
+558|Castellith|BUG/ROCK         |  70|  95| 125|  45|  65|  75|Achtlos     | -          |Aquahülle   |Insiderbrief (dark grass only)
+559|Zurrokex  |DARK/FIGHTING    |  50|  75|  70|  48|  35|  70|Großbrand   |Achtlos     |Finalschlag |Feuerstein (dark grass only)
+560|Irokex    |DARK/FIGHTING    |  65|  90| 115|  58|  45| 115|Großbrand   |Achtlos     |Finalschlag |Kuhmuh-Milch (common), Hypertrank (rare)
+561|Symvolara |PSYCHIC/FLYING   |  72|  58|  80|  97| 103|  80|Bedroher    | -          |Völlerei    |
+562|Makabaja  |GHOST            |  38|  30|  85|  30|  55|  65|Glückspilz  | -          |Solarkraft  |
+563|Echnatoll |GHOST            |  58|  50| 145|  30|  95| 105|Glückspilz  | -          |Solarkraft  |Alte Vase (rare)
+564|Galapaflos|WATER/ROCK       |  54|  78| 103|  22|  53|  45|Innere Kraft| -          |Download    |Kerzalbeere (common), Top-Schutz (rare), Weiße Flöte (dark grass only)
+565|Karippas  |WATER/ROCK       |  74| 108| 133|  32|  83|  65|Innere Kraft| -          |Download    |Terirobeere (dark grass only)
+566|Flapteryx |ROCK/FLYING      |  55| 112|  45|  70|  74|  45|Minus       | -          |Rauhaut     |Kampfjuwel (common), Perle (dark grass only)
+567|Aeropteryx|ROCK/FLYING      |  75| 140|  65| 110| 112|  65|Minus       | -          |Rauhaut     |Steinrauch (dark grass only)
+568|Unratütox |POISON           |  50|  50|  62|  65|  40|  62|Chlorophyll |Blitzfänger |Techniker   |Abwehrfeder (common)
+569|Deponitox |POISON           |  80|  95|  82|  75|  60|  82|Chlorophyll |Blitzfänger |Techniker   |Top-Äther (dark grass only)
+570|Zorua     |DARK             |  40|  65|  40|  65|  80|  40|Sandsturm   | -          |Expidermis  |Sonderbonbon (common), Abyssplatte (rare), Alte Statue (dark grass only)
+571|Zoroark   |DARK             |  60| 105|  60| 105| 120|  60|Sandsturm   | -          |Expidermis  |Sananabeere (common), Metallstaub (dark grass only)
+572|Picochilla|NORMAL           |  55|  50|  40|  75|  40|  40|Honigmaul   |Regulierung |Hagelalarm  |
+573|Chillabell|NORMAL           |  75|  95|  60| 115|  65|  60|Honigmaul   |Regulierung |Hagelalarm  |Leben-Orb (common), Psychojuwel (rare), Düsterumhang (dark grass only)
+574|Mollimorba|PSYCHIC          |  45|  30|  50|  45|  55|  65|Adrenalin   | -          |Rauflust    |X-SpezialVer (dark grass only)
+575|Hypnomorba|PSYCHIC          |  60|  45|  70|  55|  75|  85|Adrenalin   | -          |Rauflust    |
+576|Morbitesse|PSYCHIC          |  70|  55|  95|  65|  95| 110|Adrenalin   | -          |Rauflust    |Fragiabeere (common), Weiß-Orb (dark grass only)
+577|Monozyto  |PSYCHIC          |  45|  30|  40|  20| 105|  50|Plus        | -          |Immunität   |Griffklaue (rare)
+578|Mitodos   |PSYCHIC          |  65|  40|  50|  30| 125|  60|Plus        | -          |Immunität   |
+579|Zytomega  |PSYCHIC          | 110|  65|  75|  30| 125|  85|Plus        | -          |Immunität   |Glattbrocken (common)
+580|Piccolente|WATER/FLYING     |  62|  44|  50|  55|  44|  50|Blitzfänger | -          |Feuerfänger |Stahljuwel (common), Federfossil (rare)
+581|Swaroness |WATER/FLYING     |  75|  87|  63|  98|  87|  63|Blitzfänger | -          |Feuerfänger |Wasserjuwel (dark grass only)
+582|Gelatini  |ICE              |  36|  50|  50|  44|  65|  60|Finalschlag | -          |Download    |
+583|Gelatroppo|ICE              |  51|  65|  65|  59|  80|  75|Finalschlag | -          |Download    |
+584|Gelatwino |ICE              |  71|  95|  85|  79| 110|  95|Finalschlag | -          |Download    |Labrusbeere (dark grass only)
+585|Sesokitz  |NORMAL/GRASS     |  60|  60|  50|  75|  40|  50|Voltabsorber| -          |Innere Kraft|
+586|Kronjuwild|NORMAL/GRASS     |  80| 100|  70|  95|  60|  70|Voltabsorber| -          |Innere Kraft|Eisjuwel (100%)
+587|Emolga    |ELECTRIC/FLYING  |  55|  75|  60| 103|  75|  60|Erzwinger   |Chlorophyll |Magmapanzer |Machtband (100%)
+588|Laukaps   |BUG              |  50|  75|  45|  60|  40|  45|Kampfpanzer |H2O-Absorber|Panzerhaut  |Kraftwurzel (common), Wunfrubeere (rare), Blitzmodul (dark grass only)
+589|Cavalanzas|BUG/STEEL        |  70| 135| 105|  20|  60| 105|Kampfpanzer |H2O-Absorber|Panzerhaut  |
+590|Tarnpignon|GRASS/POISON     |  69|  55|  45|  15|  55|  55|Eishaut     |Fährte      |Facettenauge|Kampfknochen (common)
+591|Hutsassa  |GRASS/POISON     | 114|  85|  70|  30|  85|  80|Eishaut     |Fährte      |Facettenauge|Wachsmulch (dark grass only)
+592|Quabbel   |WATER/GHOST      |  55|  40|  50|  40|  65|  85|Lärmschutz  |H2O-Absorber|Farbwechsel |Heilfeder (rare), Gifttafel (dark grass only)
+593|Apoquallyp|WATER/GHOST      | 100|  60|  70|  60|  85| 105|Lärmschutz  |H2O-Absorber|Farbwechsel |Zitarzbeere (common), Wilbirbeere (rare), Ovaler Stein (dark grass only)
+594|Mamolida  |WATER            | 165|  75|  80|  65|  40|  45|Unkenntnis  |Zeitspiel   |Anpassung   |
+595|Wattzapf  |BUG/ELECTRIC     |  50|  47|  50|  65|  57|  50|Vorwarnung  | -          |Kraftkoloss |Wasserjuwel (common), Domfossil (dark grass only)
+596|Voltula   |BUG/ELECTRIC     |  70|  77|  60| 108|  97|  60|Vorwarnung  | -          |Kraftkoloss |AP-Top (common)
+597|Kastadur  |GRASS/STEEL      |  44|  50|  91|  10|  24|  86|Kurzschluss |Charmebolzen|Solarkraft  |Donnerstein (rare), Gesteinjuwel (dark grass only)
+598|Tentantel |GRASS/STEEL      |  74|  94| 131|  20|  54| 116|Kurzschluss |Charmebolzen|Solarkraft  |Küstenschale (dark grass only)
+599|Klikk     |STEEL            |  40|  55|  70|  30|  45|  60|Vorwarnung  |Überbrückung|Munterkeit  |Foepasbeere (common)
+600|Kliklak   |STEEL            |  60|  80|  95|  50|  70|  85|Vorwarnung  |Überbrückung|Munterkeit  |Finsterstein (common), Meisterball (dark grass only)
+601|Klikdiklak|STEEL            |  60| 100| 115|  90|  70|  85|Vorwarnung  |Überbrückung|Munterkeit  |Top-Genesung (100%)
+602|Zapplardin|ELECTRIC         |  35|  55|  40|  60|  45|  40|Angsthase   |Schnarchnase|Wolke Sieben|Feuerheiler (common), Schukebeere (rare)
+603|Zapplalek |ELECTRIC         |  65|  85|  70|  40|  75|  70|Angsthase   |Schnarchnase|Wolke Sieben|KP-Plus (common), Machtband (dark grass only)
+604|Zapplarang|ELECTRIC         |  85| 115|  80|  50| 105|  80|Angsthase   |Schnarchnase|Wolke Sieben|Wiesentafel (common), Äther (rare), Rote Flöte (dark grass only)
+605|Pygraulon |PSYCHIC          |  55|  55|  55|  30|  85|  55|Starthilfe  | -          |Neutraltorso|Aquamodul (dark grass only)
+606|Megalon   |PSYCHIC          |  75|  75|  75|  40| 125|  95|Starthilfe  | -          |Neutraltorso|Hyperball (common), Alte Krone (rare)
+607|Lichtel   |GHOST/FIRE       |  50|  30|  55|  20|  65|  55|Saumselig   | -          |Schneemantel|Safariball (rare), Seegesang (dark grass only)
+608|Laternecto|GHOST/FIRE       |  60|  40|  60|  55|  95|  60|Saumselig   | -          |Schneemantel|Top-Schutz (common), Alter Heller (rare), Energiekraut (dark grass only)
+609|Skelabra  |GHOST/FIRE       |  60|  55|  90|  80| 145|  90|Saumselig   | -          |Schneemantel|
+610|Milza     |DRAGON           |  46|  87|  60|  57|  30|  40|Völlerei    | -          |Facettenauge|Magobeere (rare)
+611|Sharfax   |DRAGON           |  66| 117|  70|  67|  40|  50|Völlerei    | -          |Facettenauge|Rauchball (100%)
+612|Maxax     |DRAGON           |  76| 147|  90|  97|  60|  70|Völlerei    | -          |Facettenauge|Frosttafel (rare), Wasserstein (dark grass only)
+613|Petznief  |ICE              |  55|  70|  40|  40|  60|  40|Erleuchtung |Variabilität|Temposchub  |Lucky Punch (dark grass only)
+614|Siberio   |ICE              |  95| 110|  80|  50|  70|  80|Erleuchtung |Variabilität|Temposchub  |Up-Grade (rare)
+615|Frigometri|ICE              |  70|  50|  30| 105|  95| 135|Feuchtigkeit| -          |Mitnahme    |Rosenrauch (dark grass only)
+616|Schnuthelm|BUG              |  50|  40|  85|  25|  40|  65|Magieschild |Niesel      |Vorwarnung  |
+617|Hydragil  |BUG              |  80|  70|  40| 145| 100|  60|Magieschild |Niesel      |Vorwarnung  |Beleber (common)
+618|Flunschlik|GROUND/ELECTRIC  | 109|  66|  84|  32|  81|  99|Glückspilz  | -          |Frühwecker  |Wundersaat (100%)
+619|Lin-Fu    |FIGHTING         |  45|  85|  50|  65|  55|  50|Temposchub  |Lärmschutz  |Hagelalarm  |
+620|Wie-Shu   |FIGHTING         |  65| 125|  60| 105|  95|  60|Temposchub  |Lärmschutz  |Hagelalarm  |Flottstaub (common), Netzball (dark grass only)
+621|Shardrago |DRAGON           |  77| 120|  90|  48|  60|  90|Filter      | -          |Feuchtigkeit|Premierball (rare)
+622|Golbit    |GROUND/GHOST     |  59|  74|  50|  35|  35|  50|Immunität   |Felsenfest  |Völlerei    |Kiroyabeere (common)
+623|Golgantes |GROUND/GHOST     |  89| 124|  80|  55|  55|  80|Immunität   |Felsenfest  |Völlerei    |Rosa Schal (rare)
+624|Gladiantri|DARK/STEEL       |  45|  85|  70|  60|  40|  40|Wassertempo |Eishaut     |Regengenuss |Espritfeder (common), Rote Flöte (rare)
+625|Caesurio  |DARK/STEEL       |  65| 125| 100|  70|  60|  70|Wassertempo |Eishaut     |Regengenuss |
+626|Bisofank  |NORMAL           |  95| 110|  95|  55|  40|  95|Eisenfaust  | -          |Magnetfalle |Steintafel (dark grass only)
+627|Geronimatz|NORMAL/FLYING    |  70|  83|  50|  60|  37|  50|Übereifer   |Chlorophyll |Robustheit  |
+628|Washakwil |NORMAL/FLYING    | 100| 123|  75|  80|  57|  75|Übereifer   |Chlorophyll |Robustheit  |
+629|Skallyk   |DARK/FLYING      |  70|  55|  75|  60|  45|  65|Steinhaupt  | -          |Mitnahme    |Tsitrubeere (rare)
+630|Grypheldis|DARK/FLYING      | 110|  65| 105|  80|  55|  95|Steinhaupt  | -          |Mitnahme    |Unlichtjuwel (dark grass only)
+631|Furnifraß |FIRE             |  85|  97|  66|  65| 105|  66|Sporenwirt  | -          |Hydration   |
+632|Fermicula |BUG/STEEL        |  58| 109| 112| 109|  48|  48|Fußangel    | -          |Prognose    |
+633|Kapuno    |DARK/DRAGON      |  52|  65|  50|  38|  45|  50|Facettenauge|Großbrand   |Sturmsog    |Beulenhelm (dark grass only)
+634|Duodino   |DARK/DRAGON      |  72|  85|  70|  58|  65|  70|Facettenauge|Großbrand   |Sturmsog    |Metallstaub (common), Eisjuwel (dark grass only)
+635|Trikephalo|DARK/DRAGON      |  92| 105|  90|  98| 125|  90|Facettenauge|Großbrand   |Sturmsog    |Rote Karte (common), Metallmantel (rare)
+636|Ignivor   |BUG/FIRE         |  55|  85|  55|  60|  50|  55|Tempomacher | -          |Charmebolzen|Ovaler Stein (common)
+637|Ramoth    |BUG/FIRE         |  85|  60|  65| 100| 135| 105|Tempomacher | -          |Charmebolzen|Tauchball (100%)
+638|Kobalium  |STEEL/FIGHTING   |  91|  90| 129| 108|  90|  72|Innere Kraft| -          |Giftdorn    |Tahaybeere (rare), Glücksrauch (dark grass only)
+639|Terrakium |ROCK/FIGHTING    |  91| 129|  90| 108|  72|  90|Wolke Sieben|Edelmut     |Niesel      |Saimbeere (common), Glattbrocken (rare), Machtgurt (dark grass only)
+640|Viridium  |GRASS/FIGHTING   |  91|  90|  72| 108|  90| 129|Überbrückung|Hitzeschutz |Unkenntnis  |Sprudel (common), Labrusbeere (rare), X-Angriff (dark grass only)
+641|Boreos    |FLYING           |  79| 115|  70| 111| 125|  80|Wolke Sieben| -          |Rauflust    |
+642|Voltolos  |ELECTRIC/FLYING  |  79| 115|  70| 111| 125|  80|Synchro     | -          |Sporenwirt  |Silberstaub (common), Perle (rare)
+643|Reshiram  |DRAGON/FIRE      | 100| 120| 100|  90| 150| 120|Hagelalarm  | -          |Tempomacher |X-Tempo (common), Wasserstein (rare), Leichtstein (dark grass only)
+644|Zekrom    |DRAGON/ELECTRIC  | 100| 150| 120|  90| 120| 100|Adlerauge   |Rauflust    |Sturzbach   |Zink (common), AP-Plus (rare)
+645|Demeteros |GROUND/FLYING    |  89| 125|  90| 101| 115|  80|Expidermis  | -          |Frühwecker  |
+646|Kyurem    |DRAGON/ICE       | 125| 130|  90|  95| 130|  90|Solarkraft  |Superschütze|Entlastung  |
+647|Keldeo    |WATER/FIGHTING   |  91|  72|  90| 108| 129|  90|Erzwinger   | -          |Sandsturm   |Wilbirbeere (rare), Rauchball (dark grass only)
+648|Meloetta  |NORMAL/PSYCHIC   | 100|  77|  77|  90| 128| 128|Immunität   |Trockenheit |Vorwarnung  |Expertengurt (100%)
+649|Genesect  |BUG/STEEL        |  71| 120|  95|  99| 120|  95|Superschütze|Pflanzengabe|Finalschlag |Latchibeere (dark grass only)
+
+--Removing Trade Evolutions--
+Made Quaputzi evolve into Quaxo by leveling up holding King-Stein
+Made Kadabra evolve into Simsala at level 37
+Made Maschock evolve into Machomei at level 37
+Made Georok evolve into Geowaz at level 37
+Made Flegmon evolve into Laschoking using a Wasserstein
+Made Alpollo evolve into Gengar at level 37
+Made Onix evolve into Stahlos by leveling up holding Metallmantel
+Made Rizeros evolve into Rihornior by leveling up holding Schützer
+Made Seemon evolve into Seedraking by leveling up holding Drachenhaut
+Made Sichlor evolve into Scherox by leveling up holding Metallmantel
+Made Elektek evolve into Elevoltek by leveling up holding Stromisierer
+Made Magmar evolve into Magbrant by leveling up holding Magmaisierer
+Made Porygon evolve into Porygon2 by leveling up holding Up-Grade
+Made Porygon2 evolve into Porygon-Z by leveling up holding Dubiosdisc
+Made Barschwa evolve into Milotic by leveling up holding Schönschuppe
+Made Zwirrklop evolve into Zwirrfinst by leveling up holding Düsterumhang
+Made Perlu evolve into Aalabyss by leveling up holding Abysszahn
+Made Perlu evolve into Saganabyss by leveling up holding Abyssplatte
+Made Sedimantur evolve into Brockoloss at level 37
+Made Strepoli evolve into Meistagrif at level 37
+Made Laukaps evolve into Cavalanzas by leveling up with Schnuthelm in the party
+Made Schnuthelm evolve into Hydragil by leveling up with Laukaps in the party
+
+--Random 2-Evolution Starters--
+Set starter 1 to Wonneira
+Set starter 2 to Milza
+Set starter 3 to Kaumalat
+
+Move Data: Unchanged.
+
+Pokemon Movesets: Unchanged.
+
+--Trainers Pokemon--
+#1 (Teenager Edmund) - Voltilamm Lv7
+#2 (Göre Mali) - Waumboll Lv7
+#3 (Schulkind Fritzchen) - Shuppet Lv13
+#4 (Schulkind Leni) - Lampi Lv13
+#5 (Tennis-Ass Steffi) - Makabaja Lv25
+#6 (Footballer Bruce) - Camaub Lv24, Kleinstein Lv24
+#7 (Teenager Julian) - Lilminip Lv7, Lilminip Lv7, Seeper Lv7
+#8 (Göre Inka) - Vulpix Lv8, Tanhel Lv8
+#9 (Servierer Gianluca) - Kiesling Lv11
+#10 (Serviererin Dorota) - Zapplardin Lv10, Paras Lv10
+#11 (Leiter Maik) - Farbeagle Lv12, Mobai Lv14
+#12 (Leiter Benny) - Rattfratz Lv12, Kindwurm Lv14
+#13 (Leiter Colin) - Pikachu Lv12, Flemmli Lv14
+#14 (Erzieherin Meinhardis) - Habitak Lv10, Yorkleff Lv10
+#15 (Vorschülerin Jadwiga) - Evoli Lv10
+#16 (Vorschüler Finn) - Owei Lv10
+#17 (Vorschüler Amadeus) - Plinfa Lv10
+#18 (Zwillinge Eva&Ute) - Toxiped Lv10, Kaumalat Lv10
+#19 (\[PK]\[MN]-Züchter Massimo) - Stolloss Lv32, Lohgock Lv32, Caesurio Lv32
+#20 (\[PK]\[MN]-Züchter Odile) - Zubat Lv9, Kapuno Lv9, Monozyto Lv9
+#21 (Leiterin Aloe) - Tauboga Lv18, Alpollo Lv20
+#22 (Leiter Artie) - Skunkapuh Lv21, Liliep Lv21, Roserade Lv23
+#23 (Leiterin Kamilla) - Golbat Lv25, Knarksel Lv25, Damhirplex Lv27
+#24 (Leiter Turner) - Blanas Lv29, Tyracroc Lv29, Frosdedje Lv31
+#25 (Leiterin Géraldine) - Smettbo Lv33, Bojelin Lv33, Pantimos Lv35
+#26 (\[PK]\[MN] Ranger Matthieu) - Geronimatz Lv18
+#27 (\[PK]\[MN] Ranger Ilaria) - Bronzel Lv18
+#28 (\[PK]\[MN] Ranger Khanwali) - Piepi Lv18
+#29 (\[PK]\[MN] Ranger Ivanka) - Endivie Lv18
+#30 (Schulkind Antal) - Kapuno Lv17
+#31 (Schulkind Sinéad) - Zigzachs Lv16, Tanhel Lv16
+#32 (Zwillinge Vivi&Bibi) - Hippopotas Lv16, Sodamak Lv16
+#33 (Teenager Logan) - Riolu Lv16, Magnetilo Lv16
+#34 (Göre Jo) - Praktibalk Lv15, Myrapla Lv15, Botogel Lv15
+#35 (Arbeiter Scott) - Dratini Lv18, Charmian Lv18
+#36 (Arbeiter Fibio) - Snubbull Lv19
+#37 (Arbeiter Zeljko) - Frizelbliz Lv19
+#38 (Arbeiter Dejan) - Swaroness Lv35
+#39 (Backpacker Alvar) - Grillmak Lv19
+#40 (Backpackerin Svenja) - Felilou Lv18
+#41 (Angler Marlon) - Roserade Lv18, Quappo Lv18
+#42 (Angler Balint) - Maracamba Lv16, Tangela Lv16, Krebutack Lv16, Shardrago Lv16
+#43 (Tennis-Ass Mary-Joe) - Zwirrfinst Lv40, Washakwil Lv40
+#44 (Backpacker Balazs) - Kukmarda Lv23
+#45 (Backpackerin Karo) - Kussilla Lv23
+#46 (Musiker Felix) - Flegmon Lv22, Piepi Lv22
+#47 (Tänzer Andro) - Schmerbe Lv22, Knacklion Lv22
+#48 (Kasper Guglielmo) - Papinella Lv22, Skunkapuh Lv22
+#49 (Künstler Ignaz) - Echnatoll Lv23
+#50 (Bäckerin Else) - Kanivanha Lv21, Owei Lv21, Natu Lv21
+#51 (Psycho Umberto) - Guardevoir Lv24
+#52 (Psycho Montserrat) - Shnebedeck Lv23, Lichtel Lv23
+#53 (\[PK]\[MN]-Trainer Cheren) - Milza Lv5
+#54 (\[PK]\[MN]-Trainer Cheren) - Kaumalat Lv5
+#55 (\[PK]\[MN]-Trainer Cheren) - Wonneira Lv5
+#56 (\[PK]\[MN]-Trainer Cheren) - Milza Lv14, Knofensa Lv12
+#57 (\[PK]\[MN]-Trainer Cheren) - Kaumalat Lv14, Wingull Lv12
+#58 (\[PK]\[MN]-Trainer Cheren) - Wonneira Lv14, Felilou Lv12
+#59 (\[PK]\[MN]-Trainer Bell) - Kaumalat Lv5
+#60 (\[PK]\[MN]-Trainer Bell) - Wonneira Lv5
+#61 (\[PK]\[MN]-Trainer Bell) - Milza Lv5
+#62 (Team Plasma Rüpel) - Gehweiher Lv12
+#63 (Team Plasma Rüpel) - Gehweiher Lv12
+#64 (\[PK]\[MN]-Trainer N) - Picochilla Lv7
+#65 (\[PK]\[MN]-Trainer N) - Hoppspross Lv13, Plinfa Lv13, Remoraid Lv13
+#66 (Schnösel Arnd) - Schiggy Lv25
+#67 (Schnösel Stelian) - Flampion Lv24, Serpifeu Lv24
+#68 (Lady Arantxa) - Duflor Lv24, Tangela Lv24
+#69 (Lady Colette) - Tohaido Lv25
+#70 (Pilot Patrick) - Ganovil Lv32, Aerodactyl Lv32
+#71 (Pilot Darius) - Chelterrar Lv33
+#72 (Arbeiter Tyson) - Seemops Lv24, Abra Lv24
+#73 (Arbeiter Mladen) - Enekoro Lv25
+#74 (Arbeiter Isaak) - Voltobal Lv24, Flampion Lv24
+#75 (Arbeiter Quirin) - Schalellos Lv23, Schallquap Lv23, Endivie Lv23
+#76 (Arbeiter Kuno) - Serpifeu Lv24, Flemmli Lv24
+#77 (Arbeiter Sami) - Lombrero Lv24, Rettan Lv24
+#78 (Arbeiter Zdravko) - Kecleon Lv64, Glaziola Lv64
+#79 (Arbeiter ) - Zubat Lv10
+#80 (Team Plasma ) - Zapplardin Lv10
+#81 (Team Plasma Rüpel) - Knospi Lv23, Plaudagei Lv23
+#82 (Basketballer Jay-Jay) - Skallyk Lv25
+#83 (Basketballer John) - Bisaflor Lv40, Metang Lv40
+#84 (Schulkind Albin) - Dusselgurr Lv12, Tannza Lv12
+#85 (Teenager Erwin) - Rattfratz Lv7
+#86 (Schulkind Ernst) - Bidiza Lv17
+#87 (Schulkind Linda) - Schwalbini Lv15, Hoppspross Lv15, Tarnpignon Lv15
+#88 (Forscherin Cindy) - Schlurp Lv17
+#89 (Team Plasma N) - Sandan Lv22, Knofensa Lv22, Hunduster Lv22, Impoleon Lv22
+#90 (\[PK]\[MN]-Trainer Cheren) - Relicanth Lv24, Goldini Lv24, Pandir Lv24, Sharfax Lv26
+#91 (\[PK]\[MN]-Trainer Cheren) - Pelipper Lv24, Krebscorps Lv24, Laternecto Lv24, Knarksel Lv26
+#92 (\[PK]\[MN]-Trainer Cheren) - Baldorfish Lv24, Petznief Lv24, Folikon Lv24, Chaneira Lv26
+#93 (Angestellte Elfi) - Folikon Lv19
+#94 (Angestellte Piera) - Tarnpignon Lv18, Hoothoot Lv18
+#95 (Angestellte Ildiko) - Botogel Lv29
+#96 (Angestellte Enikö) - Owei Lv25
+#97 (Servierer Joao) - Ganovil Lv36, Smogon Lv36
+#98 (Serviererin Kinga) - Unratütox Lv36, Maracamba Lv36
+#99 (Ass-Trainer Carmen) - Ohrdoch Lv40, Pantimos Lv40
+#100 (Ass-Trainer Angélique) - Strawickl Lv29, Unratütox Lv29, Glaziola Lv29
+#101 (Ass-Trainer Ava) - Rokkaiman Lv30, Giflor Lv30
+#102 (Ass-Trainer Dea) - Mobai Lv35, Firnontor Lv35, Furnifraß Lv35
+#103 (Ass-Trainer Liam) - Skallyk Lv39, Snobilikat Lv39, Omot Lv39
+#104 (Ass-Trainer Naoto) - Starmie Lv30, Folikon Lv30
+#105 (Ass-Trainer Rainier) - Schwalboss Lv31
+#106 (Ass-Trainer Arnar) - Schwalboss Lv36, Saganabyss Lv36
+#107 (Lady Abigail) - Rabigator Lv36
+#108 (Schnösel Anselm) - Lanturn Lv36
+#109 (Schwarzgurt Eduard) - Tohaido Lv40
+#110 (Schwarzgurt Ismael) - Krebutack Lv36
+#111 (Schwarzgurt Jayden) - Tarnpignon Lv16
+#112 (Forscher Wilhelm) - Mantirps Lv27
+#113 (Forscher Milos) - Kanivanha Lv19
+#114 (Forscher Gregor) - Wablu Lv20
+#115 (Forscher Cameron) - Kleinstein Lv29
+#116 (Forscherin Friederike) - Floink Lv20
+#117 (Forscherin Tina) - Dodu Lv29
+#118 (Psycho Kyle) - Schnuthelm Lv31, Hydropi Lv31
+#119 (Psycho Markus) - Duflor Lv32
+#120 (Psycho Erin) - Botogel Lv30, Ottaro Lv30, Papungha Lv30
+#121 (Psycho Brooke) - Vulpix Lv31, Palimpalim Lv31
+#122 (Arbeiter Gerrit) - Pachirisu Lv33, Plaudagei Lv33, Meditalis Lv33
+#123 (Arbeiter Sean) - Skorgla Lv34, Meditalis Lv34
+#124 (Arbeiter Shane) - Tohaido Lv35
+#125 (Arbeiter Cooper) - Lampi Lv32, Ignivor Lv32
+#126 (Arbeiter ) - Farbeagle Lv10
+#127 (Arbeiter Ethan) - Hunduster Lv32, Chelast Lv32
+#128 (Arbeiter Adam) - Yanma Lv33
+#129 (Fußballer Mesut) - Kaumalat Lv25
+#130 (Fußballer Mehmet) - Panpyro Lv41
+#131 (Leiter Sandro) - Ultrigaria Lv37, Hydragil Lv37, Golking Lv39
+#132 (Leiterin Lilia) - Illumise Lv41, Shnurgarst Lv41, Sodachita Lv43
+#133 (Leiter Lysander) - Strepoli Lv41, Rameidon Lv41, Branawarz Lv43
+#134 (Raufbold Dylan) - Blanas Lv37
+#135 (Raufbold Harry) - Schlurp Lv36, Symvolara Lv36
+#136 (Raufbold Fridolin) - Georok Lv63, Matrifol Lv63, Kleoparda Lv63
+#137 (Hausmeister Rasmus) - Dratini Lv20, Piccolente Lv20
+#138 (Pokéfan Ioannis) - Kliklak Lv30, Vibrava Lv30
+#139 (Pokéfan Juliane) - Elekid Lv31
+#140 (Teenager Niels) - Zwirrlicht Lv24, Staravia Lv24
+#141 (Teenager Olaf) - Tuska Lv24, Gelatini Lv24
+#142 (Teenager Dietrich) - Rotomurf Lv30, Iksbat Lv30
+#143 (Teenager Bogdan) - Dragonir Lv29, Plinfa Lv29, Fermicula Lv29
+#144 (Teenager Matthew) - Riolu Lv14, Ledyba Lv14
+#145 (Teenager Hamish) - Feurigel Lv13, Glumanda Lv13, Floink Lv13
+#146 (Teenager Leo) - Nidoran♀ Lv63, Kecleon Lv63, Keifel Lv63
+#147 (Teenager Nico) - Hunduster Lv63, Fletiamo Lv63, Ninjask Lv63
+#148 (Angler Vito) - Vipitis Lv34, Traunmagil Lv34
+#149 (Angler Magnus) - Amonitas Lv62, Damhirplex Lv62, Drifzepeli Lv62, Piondragi Lv62
+#150 (Doktor Ondrej) - Lorblatt Lv29
+#151 (Doktor Theodor) - Shnebedeck Lv34, Fermicula Lv34
+#152 (Pflegerin Helga) - Kastadur Lv31, Machomei Lv31
+#153 (Backpacker Igor) - Wadribie Lv19
+#154 (Backpacker Enzo) - Welsar Lv31
+#155 (Backpackerin Ruth) - Felilou Lv31
+#156 (Backpackerin Manon) - Wingull Lv19
+#157 (Rabauken Bob&Rob) - Flegmon Lv37, Pandir Lv37
+#158 (Kämpferin Chiara) - Guardevoir Lv39, Rokkaiman Lv39
+#159 (Kämpferin Shannon) - Nockchan Lv36
+#160 (Kämpferin Lee) - Lampi Lv16
+#161 (Schirmdame Astrid) - Remoraid Lv24, Vegimak Lv24, Schnuthelm Lv24, Endivie Lv24
+#162 (Schirmdame Conchita) - Seeper Lv26, Hippopotas Lv26
+#163 (Schirmdame Elke) - Grillmak Lv34, Traumato Lv34
+#164 (Schirmdame Ljudmila) - Rasaff Lv35
+#165 (Angestellter Alessio) - Rettan Lv19
+#166 (Angestellter Johannes) - Cerapendra Lv17, Girafarig Lv17, Tauros Lv17
+#167 (Angestellter Ewald) - Shnebedeck Lv20
+#168 (Angestellter Takao) - Kapuno Lv27, Kussilla Lv27, Strepoli Lv27
+#169 (Angestellter Bennet) - Parasek Lv64, Ambidiffel Lv64
+#170 (Angestellter Greg) - Vegimak Lv19, Kanivanha Lv19, Botogel Lv19
+#171 (Angestellter Panagiotis) - Lunastein Lv65, Brockoloss Lv65
+#172 (Anhänger Al&Kay) - Flegmon Lv31, Knofensa Lv31
+#173 (Anhänger Luis&Gill) - Gelatwino Lv31, Maxax Lv31
+#174 (Anhänger Phil&Ron) - Sandamer Lv31, Venuflibis Lv31
+#175 (Anhänger Niki&Leti) - Fleknoil Lv31, Paras Lv31
+#176 (Anhänger Shana&Raya) - Praktibalk Lv31, Magnetilo Lv31
+#177 (Footballer Tiago) - Granbull Lv40, Chaneira Lv40
+#178 (Veteran Spyridon) - Luxtra Lv39, Cerapendra Lv39, Geowaz Lv40
+#179 (Veteranin Klara) - Armaldo Lv39, Skorgla Lv39, Impoleon Lv40
+#180 (Rowdy Artjom) - Hippopotas Lv36, Geronimatz Lv36
+#181 (Rowdy Egidius) - Flegmon Lv37
+#182 (\[PK]\[MN] Ranger Rui) - Camaub Lv27, Emolga Lv27
+#183 (\[PK]\[MN] Ranger Floyd) - Plinfa Lv31, Kleinstein Lv31
+#184 (\[PK]\[MN] Ranger Armin) - Golbit Lv34, Bidifas Lv34, Quaxo Lv34
+#185 (\[PK]\[MN] Ranger Vojtek) - Kappalores Lv64, Kukmarda Lv64, Kangama Lv64
+#186 (\[PK]\[MN] Ranger Merwe) - Zapplalek Lv27, Bluzuk Lv27
+#187 (\[PK]\[MN] Ranger Rosario) - Mantirps Lv30, Golbat Lv30, Lin-Fu Lv30
+#188 (\[PK]\[MN] Ranger Ismene) - Panzaeron Lv36
+#189 (\[PK]\[MN] Ranger Sigrun) - Rotom Lv64, Gallopa Lv64, Kingler Lv64
+#190 (Göre Heike) - Liebiskus Lv30, Ditto Lv30
+#191 (Baseballer Perry) - Tannza Lv23, Vulpix Lv23, Rihorn Lv23
+#192 (Baseballer Ryan) - Muschas Lv40, Voltula Lv40
+#193 (Wanderer Wieland) - Knarksel Lv38, Hypnomorba Lv38
+#194 (Wanderer Urban) - Luxio Lv26, Moorabbel Lv26
+#195 (Wanderer Melvin) - Liebiskus Lv34, Zwottronin Lv34
+#196 (Kasper Filippo) - Rettan Lv20, Waumboll Lv20
+#197 (Kasper ) - Habitak Lv10
+#198 (Kasper Arnulf) - Habitak Lv20, Pionskora Lv20
+#199 (Kasper Giacobbe) - Kaumalat Lv20, Shuppet Lv20
+#200 (Kasper Thore) - Natu Lv21
+#201 (Arbeiter Kieran) - Efoserp Lv28, Schalellos Lv28
+#202 (Arbeiter Tjaard) - Feurigel Lv28, Kabuto Lv28
+#203 (Arbeiter Hinnerk) - Krabby Lv29
+#204 (Zwillinge ) - Knospi Lv10, Flurmel Lv10
+#205 (Ass-Trainer Sunhild) - Lumineon Lv65, Mampfaxo Lv65, Miltank Lv65
+#206 (Ass-Trainer Zach) - Skorgro Lv66, Magneton Lv66
+#207 (Göre Ricarda) - Muschas Lv64, Pliprin Lv64
+#208 (Schnösel Ugo) - Lin-Fu Lv64, Zwottronin Lv64
+#209 (Lady Inken) - Bronzel Lv63, Dodu Lv63, Nebulak Lv63
+#210 (Dame Henriette) - Kryppuk Lv64, Kliklak Lv64
+#211 (Gentleman Reese) - Flampion Lv63, Plusle Lv63, Kronjuwild Lv63
+#212 (Kämpferin Satsuki) - Forstellka Lv37
+#213 (Kämpferin Elena) - Schmerbe Lv36, Woingenau Lv36
+#214 (Kämpferin Solveig) - Terribark Lv36, Efoserp Lv36
+#215 (Schwarzgurt Elliot) - Schalellos Lv35, Tentacha Lv35, Zytomega Lv35
+#216 (Schwarzgurt Jannis) - Hunduster Lv37
+#217 (Schwarzgurt Brandon) - Nidorina Lv36, Dodu Lv36
+#218 (Team Plasma N) - Knuddeluff Lv28, Seemops Lv28, Muschas Lv28, Pionskora Lv28
+#219 (\[PK]\[MN]-Trainer ) - Nidoran♂ Lv10
+#220 (Team Plasma ) - Zubat Lv10
+#221 (Team Plasma Rüpel) - Knarksel Lv34, Teddiursa Lv34, Haspiror Lv34
+#222 (Team Plasma Rüpel) - Navitaub Lv35, Schlurp Lv35
+#223 (Team Plasma Rüpel) - Porenta Lv36
+#224 (Team Plasma Rüpel) - Glutexo Lv35, Voltobal Lv35
+#225 (Team Plasma Rüpel) - Grillchita Lv36
+#226 (Team Plasma Rüpel) - Bidifas Lv34, Tauboga Lv34, Schluppuck Lv34
+#227 (Team Plasma Rüpel) - Snubbull Lv35, Aalabyss Lv35
+#228 (Top Vier Anissa) - Rameidon Lv48, Porygon2 Lv48, Yanmega Lv48, Rizeros Lv50
+#229 (Top Vier Eugen) - Megalon Lv48, Dodri Lv48, Serpiroyal Lv48, Luxtra Lv50
+#230 (Top Vier Astor) - Chelterrar Lv48, Chaneira Lv48, Donphan Lv48, Lektrobal Lv50
+#231 (Top Vier Kattlea) - Impergator Lv48, Mamolida Lv48, Chaneira Lv48, Banette Lv50
+#232 (Team Plasma G-Cis) - Firnontor Lv52, Pinsir Lv52, Sleimok Lv52, Lahmus Lv52, Tentoxa Lv52, Boreos Lv54
+#233 (Psycho Quint) - Seeper Lv22, Pantimimi Lv22
+#234 (Psycho Morgan) - Remoraid Lv23, Laukaps Lv23
+#235 (Psycho Kora) - Sheinux Lv24
+#236 (Backpacker Matthias) - Schilterus Lv23
+#237 (Backpacker Rudolf) - Fleknoil Lv23
+#238 (Backpackerin Anette) - Folikon Lv23
+#239 (Backpackerin Käte) - Voltenso Lv23
+#240 (Forscher Genadi) - Ottaro Lv29
+#241 (Arbeiter Blake) - Fletiamo Lv34, Frigometri Lv34
+#242 (Wanderer Helge) - Bluzuk Lv33, Kabuto Lv33, Nidorina Lv33
+#243 (Wanderer Pepe) - Ariados Lv34, Magby Lv34
+#244 (Ass-Trainer Okka) - Zoroark Lv45, Xatu Lv45
+#245 (Ass-Trainer Bettina) - Vipitis Lv44, Blubella Lv44, Sleimok Lv44
+#246 (Ass-Trainer Elert) - Granbull Lv45, Mamolida Lv45
+#247 (Ass-Trainer Marcel) - Kronjuwild Lv44, Giflor Lv44, Zebritz Lv44
+#248 (Schwarzgurt Ewan) - Apoquallyp Lv43, Luxio Lv43, Guardevoir Lv43
+#249 (Doktor Winfried) - Chelcarain Lv43, Sumpex Lv43
+#250 (Veteran Jost) - Stahlos Lv45, Zebritz Lv46
+#251 (Veteranin Ilona) - Aquana Lv44, Elektek Lv44, Smogmog Lv45
+#252 (Schwarzgurt Arkadi) - Schalellos Lv34, Stollrak Lv34, Rameidon Lv34
+#253 (Kämpferin Evelin) - Kukmarda Lv35, Kapilz Lv35
+#254 (Kämpferin Xiao Zhu) - Panpyro Lv35, Phione Lv35
+#255 (Wanderer Randalf) - Rollum Lv33, Tyracroc Lv33
+#256 (Wanderer Bernward) - Jungglut Lv34
+#257 (Forscher Xavier) - Krabby Lv27
+#258 (Forscherin Edna) - Sterndu Lv27
+#259 (Veteran Friedl) - Machomei Lv62, Rizeros Lv62, Altaria Lv62, Yanmega Lv62, Magbrant Lv62, Magnezone Lv63
+#260 (Veteranin Madison) - Kapilz Lv64, Lepumentas Lv64, Elevoltek Lv64, Sleimok Lv65
+#261 (Ass-Trainer Irmgard) - Georok Lv64, Skaraborn Lv64, Emolga Lv64
+#262 (Ass-Trainer Reemt) - Lichtel Lv63, Togekiss Lv63, Snobilikat Lv63, Hutsassa Lv63
+#263 (Psycho Aldona) - Hippoterus Lv32
+#264 (Ass-Trainer Aline) - Bisaknosp Lv32, Lorblatt Lv32
+#265 (Ass-Trainer Phoebe) - Lithomith Lv41
+#266 (Ass-Trainer Harriet) - Schwalboss Lv41
+#267 (Ass-Trainer Scarlett) - Nidoran♀ Lv40, Siberio Lv40
+#268 (Ass-Trainer ) - Wadribie Lv10
+#269 (Ass-Trainer Kouji) - Kangama Lv33
+#270 (Ass-Trainer Norman) - Emolga Lv41
+#271 (Ass-Trainer Elmar) - Azumarill Lv40, Papinella Lv40
+#272 (Ass-Trainer Conor) - Knospi Lv39, Traunfugil Lv39, Entoron Lv39
+#273 (Ass-Trainer ) - Kirlia Lv10
+#274 (Veteran Karel) - Ninjask Lv42
+#275 (Veteranin Feodora) - Bibor Lv40, Lunastein Lv41
+#276 (Team Plasma Rüpel) - Magnayen Lv23, Pionskora Lv23
+#277 (Team Plasma ) - Nidoran♂ Lv10
+#278 (Team Plasma Rüpel) - Schalellos Lv24
+#279 (Team Plasma Rüpel) - Sonnfel Lv18, Golbit Lv18
+#280 (Ass-Trainer ) - Lilminip Lv10
+#281 (Ass-Trainer Hernán) - Kicklee Lv27
+#282 (Angestellter ) - Quiekel Lv10
+#283 (Servierer ) - Marill Lv10
+#284 (Schnösel Douglas) - Piepi Lv24
+#285 (Göre Georgia) - Dusselgurr Lv25
+#286 (Lady ) - Nincada Lv10
+#287 (\[PK]\[MN]-Trainer Cheren) - Mauzi Lv8, Milza Lv8
+#288 (\[PK]\[MN]-Trainer Cheren) - Wattzapf Lv8, Kaumalat Lv8
+#289 (\[PK]\[MN]-Trainer Cheren) - Sesokitz Lv8, Wonneira Lv8
+#290 (Backpacker Aivars) - Shnebedeck Lv19
+#291 (Arbeiter Vyacheslav) - Larvitar Lv17, Lampi Lv17, Snubbull Lv17
+#292 (Schulkind Gudrun) - Nagelotz Lv12, Knilz Lv12
+#293 (Team Plasma Rüpel) - Flurmel Lv10
+#294 (Team Plasma Rüpel) - Zapplardin Lv12
+#295 (Team Plasma Rüpel) - Ledyba Lv16
+#296 (Team Plasma Rüpel) - Kiesling Lv16
+#297 (Team Plasma Rüpel) - Ledyba Lv14, Rattfratz Lv14, Geckarbor Lv14
+#298 (Team Plasma Rüpel) - Piccolente Lv26, Glutexo Lv26, Hippopotas Lv26
+#299 (Team Plasma Rüpel) - Luxio Lv28
+#300 (Team Plasma Rüpel) - Flunkifer Lv27, Schwalbini Lv27
+#301 (Team Plasma Rüpel) - Elezeba Lv27, Duodino Lv27
+#302 (Team Plasma Rüpel) - Roselia Lv32, Laternecto Lv32, Pionskora Lv32
+#303 (Team Plasma Rüpel) - Metang Lv34
+#304 (Team Plasma Rüpel) - Corasonn Lv34
+#305 (Team Plasma Rüpel) - Woingenau Lv33, Grillmak Lv33
+#306 (Team Plasma Rüpel) - Gladiantri Lv34
+#307 (Team Plasma Rüpel) - Efoserp Lv34
+#308 (Team Plasma Rüpel) - Klingplim Lv10
+#309 (Team Plasma Rüpel) - Schnuthelm Lv16
+#310 (Team Plasma Rüpel) - Strawickl Lv27, Schlukwech Lv27
+#311 (Team Plasma Rüpel) - Blubella Lv28
+#312 (Team Plasma Rüpel) - Voltula Lv33, Draschel Lv33
+#313 (Team Plasma Rüpel) - Kapuno Lv33, Vipitis Lv33
+#314 (Tennis-Ass Serena) - Sesokitz Lv67, Amoroso Lv67
+#315 (Tennis-Ass Steffi) - Glurak Lv33
+#316 (Tennis-Ass Steffi) - Rihornior Lv41
+#317 (Tennis-Ass Steffi) - Mollimorba Lv67, Lohgock Lv67
+#318 (Tennis-Ass Mary-Joe) - Fermicula Lv67, Yanmega Lv67
+#319 (Baseballer Marco) - Larvitar Lv67, Blitza Lv67
+#320 (Baseballer Perry) - Tentacha Lv31, Mollimorba Lv31, Larvitar Lv31
+#321 (Baseballer Perry) - Golgantes Lv39, Blitza Lv39, Groink Lv39
+#322 (Baseballer Perry) - Nidoqueen Lv66, Irokex Lv66, Hydragil Lv66
+#323 (Baseballer Ryan) - Jugong Lv67, Lepumentas Lv67
+#324 (Fußballer Lothar) - Deponitox Lv67, Dressella Lv67
+#325 (Fußballer Mesut) - Tragosso Lv33
+#326 (Fußballer Mesut) - Amoroso Lv41
+#327 (Fußballer Mesut) - Jiutesto Lv67, Tangela Lv67
+#328 (Fußballer Mehmet) - Bidiza Lv66, Welsar Lv66, Magcargo Lv66
+#329 (Footballer Ansgar) - Giflor Lv68
+#330 (Footballer Bruce) - Natu Lv32, Ledian Lv32
+#331 (Footballer Bruce) - Kramurx Lv40, Kleoparda Lv40
+#332 (Footballer Bruce) - Maskeregen Lv66, Panzaeron Lv66, Lanturn Lv66
+#333 (Footballer Tiago) - Somnivora Lv66, Rizeros Lv66, Gallopa Lv66
+#334 (Basketballer Erich) - Ohrdoch Lv67, Frosdedje Lv67
+#335 (Basketballer Jay-Jay) - Tentantel Lv33
+#336 (Basketballer Jay-Jay) - Frigometri Lv41
+#337 (Basketballer Jay-Jay) - Spoink Lv67, Swaroness Lv67
+#338 (Basketballer John) - Grillchita Lv67, Hutsassa Lv67
+#339 (Anhänger Al&Kay) - Bisaflor Lv39, Chelterrar Lv39
+#340 (Anhänger Al&Kay) - Qurtel Lv65, Ibitak Lv65
+#341 (Anhänger Luis&Gill) - Maracamba Lv39, Schlukwech Lv39
+#342 (Anhänger Luis&Gill) - Tropius Lv65, Caesurio Lv65
+#343 (Anhänger Phil&Ron) - Magneton Lv39, Emolga Lv39
+#344 (Anhänger Phil&Ron) - Hariyama Lv65, Cerapendra Lv65
+#345 (Anhänger Zac&Jen) - Pupitar Lv65, Miltank Lv65
+#346 (Anhänger Les&Sal) - Voltula Lv65, Pinsir Lv65
+#347 (Anhänger Niki&Leti) - Vulnona Lv39, Kicklee Lv39
+#348 (Anhänger Niki&Leti) - Phione Lv65, Swaroness Lv65
+#349 (Anhänger Shana&Raya) - Dodri Lv39, Lektrobal Lv39
+#350 (Anhänger Shana&Raya) - Tentantel Lv65, Rossana Lv65
+#351 (Anhänger Lúa&Lía) - Bojelin Lv65, Hariyama Lv65
+#352 (Anhänger Kimber&Agi) - Pixi Lv65, Hypno Lv65
+#353 (Anhänger Tia&Phae) - Rexblisar Lv65, Porygon2 Lv65
+#354 (Göre Rosemarie) - Zapplalek Lv63, Folikon Lv63, Tauboga Lv63
+#355 (Schulkind Holger) - Firnontor Lv63, Sedimantur Lv63, Flapteryx Lv63
+#356 (Schulkind Skye) - Snobilikat Lv63, Traumato Lv63, Luxio Lv63
+#357 (Ass-Trainer Lucinda) - Jugong Lv65, Furnifraß Lv65, Fermicula Lv65
+#358 (Ass-Trainer Pavel) - Wailord Lv65, Amoroso Lv65, Brockoloss Lv65
+#359 (Veteran Tiziano) - Hydragil Lv64, Irokex Lv64, Mamolida Lv64, Dragoran Lv65
+#360 (Veteranin Lucille) - Kapilz Lv64, Porygon Lv64, Serpiroyal Lv64, Heiteira Lv65
+#361 (\[PK]\[MN]-Züchter Frieder) - Knacklion Lv60, Samurzel Lv60, Griffel Lv60, Ganovil Lv60, Hoppspross Lv60, Phanpy Lv60
+#362 (\[PK]\[MN]-Züchter Nina) - Flurmel Lv60, Karnimani Lv60, Burmy Lv60, Riolu Lv60, Schaloko Lv60, Puppance Lv60
+#363 (Servierer Emre) - Skallyk Lv63, Tarnpignon Lv63, Castellith Lv63
+#364 (Serviererin Nanab) - Larvitar Lv64, Kabutops Lv64
+#365 (Forscher Heiner) - Nebulak Lv64, Roserade Lv64
+#366 (Forscherin Nadeshda) - Grillmak Lv64, Miltank Lv64
+#367 (Lady Sophia) - Enekoro Lv64
+#368 (Schnösel Alfred) - Mebrana Lv64
+#369 (Dame Emilia) - Perlu Lv64, Plaudagei Lv64
+#370 (Gentleman Hide) - Nachtara Lv65
+#371 (Schwarzgurt Jeff) - Ditto Lv64, Omot Lv64, Hundemon Lv64
+#372 (Kämpferin Yukina) - Duodino Lv66
+#373 (Pokéfan Wolfram) - Rihorn Lv64, Impergator Lv64
+#374 (Pokéfan Daphne) - Toxiped Lv61, Fluffeluff Lv61, Sheinux Lv61, Lichtel Lv61, Wadribie Lv61
+#375 (Pilot Wendelin) - Felilou Lv63, Morlord Lv63, Blitza Lv63
+#376 (Arbeiter Knut) - Rokkaiman Lv64, Sengo Lv64
+#377 (Bäckerin Annemarie) - Skorgla Lv64, Tropius Lv64
+#378 (Erzieherin Lieselotte) - Sandan Lv64, Lanturn Lv64
+#379 (Angestellter Léon) - Gewaldro Lv62, Strepoli Lv62, Luxio Lv62, Kokowei Lv62, Siberio Lv62
+#380 (Angestellte Aimée) - Waumboll Lv63, Plusle Lv63, Kapoera Lv63
+#381 (Hausmeister Henryk) - Amonitas Lv64, Kramshef Lv64
+#382 (Backpackerin Nilüfer) - Gastrodon Lv65
+#383 (Backpacker Hüseyin) - Ninjask Lv65
+#384 (Doktor Frank) - Dragonir Lv65
+#385 (Pflegerin Gesine) - Tauboss Lv65
+#386 (Psycho Loic) - Jugong Lv64, Rihornior Lv64, Pottrott Lv64
+#387 (Psycho Apollonia) - Lapras Lv65, Deponitox Lv65
+#388 (Eisenbahner Jaime) - Staralili Lv64, Parasek Lv64
+#389 (Schwimmer Maxwell) - Golking Lv32, Ohrdoch Lv32, Sniebel Lv32, Rossana Lv32
+#390 (Schwimmerin Susi) - Absol Lv35
+#391 (Tänzer Davide) - Frigometri Lv64, Ohrdoch Lv64
+#392 (Musiker Vadim) - Moterpel Lv64, Vipitis Lv64
+#393 (Kasper Ruslan) - Porenta Lv64, Pottrott Lv64
+#394 (Künstler Erasmus) - Quiekel Lv65
+#395 (Polizist Geoffrey) - Impoleon Lv65, Hundemon Lv65
+#396 (Zofe Annalena) - Zirpeise Lv64, Hutsassa Lv64
+#397 (Schirmdame Angi) - Zwirrklop Lv65
+#398 (Wanderer Burkard) - Sleima Lv63, Elekid Lv63, Folipurba Lv63
+#399 (Vorschülerin Clarissa) - Goldini Lv64
+#400 (Vorschüler Timmi) - Jurob Lv64
+#401 (Vorschülerin Tabea) - Pudox Lv26
+#402 (Vorschüler Michi) - Pliprin Lv26
+#403 (\[PK]\[MN]-Trainer Cheren) - Tannza Lv20, Sandamer Lv20, Knilz Lv20, Sharfax Lv22
+#404 (\[PK]\[MN]-Trainer Cheren) - Rettan Lv20, Matrifol Lv20, Pikachu Lv20, Knarksel Lv22
+#405 (\[PK]\[MN]-Trainer Cheren) - Nagelotz Lv20, Zwirrklop Lv20, Hydropi Lv20, Chaneira Lv22
+#406 (Metromeister Hin) - Nagelotz Lv10
+#407 (Champ Lauro) - Tengulist Lv75, Vipitis Lv75, Toxiquak Lv75, Roserade Lv75, Rabigator Lv75, Togekiss Lv77
+#408 (Biker Lesley) - Hypnomorba Lv22, Hippopotas Lv22
+#409 (Biker Antje) - Enton Lv22, Tentantel Lv22
+#410 (Ass-Trainer Wilhelmine) - Efoserp Lv68, Honweisel Lv68, Machomei Lv68
+#411 (Ass-Trainer Wesley) - Omot Lv68, Ursaring Lv68, Grillchita Lv68
+#412 (Polizist Daniel) - Volbeat Lv24
+#413 (Schwimmer Yevgeny) - Magby Lv34, Blitza Lv34
+#414 (Schwarzgurt Wolfgang) - Frosdedje Lv65, Granbull Lv65
+#415 (Schwarzgurt Armand) - Camerupt Lv64, Shnurgarst Lv64, Echnatoll Lv64
+#416 (Künstler Akira) - Dragonir Lv65
+#417 (Forscherin Joelle) - Felilou Lv64, Roserade Lv64
+#418 (Forscherin Chun Lu) - Terribark Lv63, Klikdiklak Lv63, Sonnflora Lv63
+#419 (Forscher Charley) - Quabbel Lv63, Donphan Lv63, Girafarig Lv63
+#420 (Forscher Henry) - Blubella Lv64, Kangama Lv64
+#421 (Forscher Idris) - Caesurio Lv35
+#422 (Psycho Selina) - Frizelbliz Lv64, Bissbark Lv64, Snobilikat Lv64
+#423 (Psycho Enrique) - Tangoloss Lv65, Ohrdoch Lv65
+#424 (Psycho Bastian) - Muschas Lv63, Dodri Lv63, Banette Lv63, Ambidiffel Lv63
+#425 (Gentleman Alexis) - Teddiursa Lv64, Knarksel Lv64
+#426 (Dame Gisela) - Waumpel Lv64, Pachirisu Lv64
+#427 (Schulkind Niclas) - Fluffeluff Lv63, Burmy Lv63, Zirpeise Lv63
+#428 (Schulkind Semra) - Ottaro Lv64, Arbok Lv64
+#429 (Pokéfan Kilian) - Rotomurf Lv62, Tragosso Lv62, Digda Lv62, Tauboga Lv62
+#430 (Teenager Tarek) - Zubat Lv63, Azurill Lv63, Alpollo Lv63
+#431 (Angler Karl) - Petznief Lv62, Paras Lv62, Bummelz Lv62, Stalobor Lv62
+#432 (Angler Hamilkar) - Girafarig Lv34, Machomei Lv34
+#433 (Angler Bertrand) - Camaub Lv63, Lorblatt Lv63, Starmie Lv63
+#434 (Angler Jacques) - Samurzel Lv60, Hornliu Lv60, Fluffeluff Lv60, Wiesor Lv60, Panekon Lv60, Wiesor Lv60
+#435 (Angler Hassan) - Sonnkern Lv63, Puppance Lv63, Tauboss Lv63
+#436 (Angler Konstantin) - Tragosso Lv64, Schlurplek Lv64
+#437 (Backpackerin Tanja) - Petznief Lv65
+#438 (Backpackerin Ruxandra) - Kadabra Lv23
+#439 (Backpackerin Claire) - Ultrigaria Lv35
+#440 (Backpacker Jon) - Endivie Lv65
+#441 (Backpacker Geronimo) - Lumineon Lv35
+#442 (Backpacker Otis) - Krabby Lv23
+#443 (Backpacker William) - Bluzuk Lv23
+#444 (Kämpferin Thekla) - Schwalbini Lv64, Sniebel Lv64, Tauros Lv64
+#445 (Kämpferin Sylvia) - Zurrokex Lv35, Reptain Lv35
+#446 (Schirmdame Elisabeta) - Knacklion Lv63, Kaumalat Lv63, Morlord Lv63
+#447 (Schwimmerin Anne) - Schnuthelm Lv34, Machollo Lv34
+#448 (Anhänger Line&Fey) - Ferkokel Lv65, Dummisel Lv65
+#449 (Zwillinge Emy&Lin) - Palimpalim Lv64, Dragonir Lv64
+#450 (Veteran Hayley) - Grillchita Lv35, Tropius Lv35, Karadonis Lv36
+#451 (\[PK]\[MN]-Züchter Percy) - Makuhita Lv63, Kokuna Lv63, Floink Lv63
+#452 (\[PK]\[MN]-Züchter Carlotta) - Dratini Lv61, Felilou Lv61, Frizelbliz Lv61, Finneon Lv61, Bronzel Lv61
+#453 (\[PK]\[MN] Ranger Jutta) - Heiteira Lv64, Smogmog Lv64, Chaneira Lv64
+#454 (\[PK]\[MN] Ranger Gwendolyn) - Roserade Lv65, Saganabyss Lv65
+#455 (\[PK]\[MN] Ranger Hiro) - Bronzong Lv64, Bollterus Lv64, Gelatroppo Lv64
+#456 (\[PK]\[MN] Ranger Mick) - Knogga Lv65, Grypheldis Lv65
+#457 (Göre Svantje) - Myrapla Lv63, Mobai Lv63, Monozyto Lv63
+#458 (Wanderer Taylor) - Flemmli Lv63, Seejong Lv63, Hundemon Lv63
+#459 (Wanderer Leigh) - Piondragi Lv63, Digdri Lv63, Papinella Lv63
+#460 (Wanderer Orlando) - Gelatroppo Lv34, Branawarz Lv34
+#461 (Angestellte Andrea) - Damhirplex Lv40
+#462 (Angestellte Cara) - Elfun Lv40
+#463 (Ass-Trainer Jekaterina) - Heiteira Lv61, Bollterus Lv61
+#464 (Ass-Trainer Joe) - Meistagrif Lv62
+#465 (Lady Iphigenie) - Barschuft Lv34, Papungha Lv34
+#466 (Schnösel Thomas) - Psiana Lv35
+#467 (Schwarzgurt Yu) - Tropius Lv56
+#468 (Forscher Dwain) - Impoleon Lv50
+#469 (Forscherin Swetlana) - Austos Lv50
+#470 (Angestellter Alejandro) - Bronzong Lv40
+#471 (Angestellter Ottmar) - Welsar Lv40
+#472 (Gentleman Herbert) - Sodachita Lv40
+#473 (Schulkind Manfred) - Schlapor Lv45
+#474 (Schulkind Sybille) - Meditalis Lv44, Jungglut Lv44
+#475 (Raufbold Selim) - Elektek Lv30
+#476 (Teenager Berno) - Registeel Lv30
+#477 (Backpackerin Anke) - Ponita Lv30
+#478 (Backpackerin Nanette) - Zapdos Lv30
+#479 (Backpacker Fernando) - Donphan Lv30
+#480 (Backpacker Shoya) - Austos Lv30
+#481 (Kämpferin Mira) - Arceus Lv56
+#482 (Veteranin Kajsa) - Barschuft Lv67
+#483 (Veteran Gerd) - Kronjuwild Lv67
+#484 (Göre Frieda) - Regirock Lv30
+#485 (Wanderer Elias) - Magnezone Lv40
+#486 (\[PK]\[MN] Ranger Gordana) - Voluminas Lv61
+#487 (\[PK]\[MN] Ranger Arnold) - Flambirex Lv61
+#488 (Dame Hildegard) - Knakrack Lv40
+#489 (Erzieherin Moya) - Siberio Lv40
+#490 (Schulkind Goro) - Vulnona Lv45
+#491 (\[PK]\[MN]-Trainer Bell) - Minun Lv26, Zwirrlicht Lv26, Grillchita Lv26, Knarksel Lv28
+#492 (\[PK]\[MN]-Trainer Bell) - Jungglut Lv26, Grillmak Lv26, Chelterrar Lv26, Chaneira Lv28
+#493 (\[PK]\[MN]-Trainer Bell) - Ledian Lv26, Glibunkel Lv26, Rabigator Lv26, Sharfax Lv28
+#494 (\[PK]\[MN]-Trainer Bell) - Rexblisar Lv38, Lapras Lv38, Schlapor Lv38, Knakrack Lv40
+#495 (\[PK]\[MN]-Trainer Bell) - Elektek Lv38, Golking Lv38, Pantimos Lv38, Heiteira Lv40
+#496 (\[PK]\[MN]-Trainer Bell) - Xatu Lv38, Blitza Lv38, Lektrobal Lv38, Maxax Lv40
+#497 (Team Plasma ) - Wingull Lv10
+#498 (\[PK]\[MN]-Trainer Bell) - Klingplim Lv6, Kaumalat Lv7
+#499 (\[PK]\[MN]-Trainer Bell) - Ledyba Lv6, Wonneira Lv7
+#500 (\[PK]\[MN]-Trainer Bell) - Sandan Lv6, Milza Lv7
+#501 (Vorschülerin Gretchen) - Puppance Lv13, Habitak Lv13
+#502 (Vorschüler Mäxchen) - Praktibalk Lv14
+#503 (Kasper Rumborak) - Shnurgarst Lv30, Serpiroyal Lv30
+#504 (Kasper Lorenz) - Hoppspross Lv29, Sleima Lv29, Mebrana Lv29
+#505 (Schirmdame Shirley) - Flampion Lv18, Lichtel Lv18
+#506 (Bleifuß Charles) - Octillery Lv27, Evoli Lv27, Tangoloss Lv27
+#507 (\[PK]\[MN]-Trainer Bell) - Geronimatz Lv18, Goldini Lv18, Golbit Lv18, Knarksel Lv20
+#508 (\[PK]\[MN]-Trainer Bell) - Duflor Lv18, Sesokitz Lv18, Serpifeu Lv18, Chaneira Lv20
+#509 (\[PK]\[MN]-Trainer Bell) - Minun Lv18, Machollo Lv18, Lichtel Lv18, Sharfax Lv20
+#510 (\[PK]\[MN]-Trainer ) - Waumboll Lv10
+#511 (\[PK]\[MN]-Trainer ) - Schwalbini Lv10
+#512 (\[PK]\[MN]-Trainer ) - Schneckmag Lv10
+#513 (Ass-Trainer Ophelia) - Kronjuwild Lv39, Yanmega Lv39, Voltula Lv39
+#514 (Ass-Trainer Laurent) - Absol Lv39, Swaroness Lv39, Krawumms Lv39
+#515 (Teenager Chester) - Baldorfish Lv10
+#516 (Göre Denise) - Elektek Lv10
+#517 (Göre Denise) - Skuntank Lv10
+#518 (Ass-Trainer Audrey) - Parasek Lv35, Togetic Lv35, Strepoli Lv35
+#519 (Ass-Trainer Fred) - Sesokitz Lv35, Moorabbel Lv35, Schillok Lv35
+#520 (von Zaster Drake) - Quapsel Lv60
+#521 (Ass-Trainer ) - Wingull Lv10
+#522 (Ass-Trainer ) - Lilminip Lv10
+#523 (von Zaster Trish) - Sleimok Lv64, Washakwil Lv64, Groink Lv64, Armaldo Lv64, Aeropteryx Lv64
+#524 (von Zaster Eulalia) - Finneon Lv62, Dressella Lv62, Tauros Lv62
+#525 (von Zaster Clifford) - Rabigator Lv63, Fermicula Lv63, Kronjuwild Lv63, Impergator Lv63
+#526 (Forscher Flavio) - Lilminip Lv34, Duodino Lv34
+#527 (Rowdy ) - Isso Lv10
+#528 (Backpacker Leif) - Swaroness Lv65, Bollterus Lv65, Magneton Lv65
+#529 (Schulkind Amon) - Honweisel Lv65, Vulnona Lv65, Lektrobal Lv65
+#530 (Erzieherin Helene) - Zwirrfinst Lv65, Skuntank Lv65, Entoron Lv65
+#531 (\[PK]\[MN] Ranger Annike) - Traunfugil Lv35, Groink Lv35
+#532 (\[PK]\[MN] Ranger Girolamo) - Rexblisar Lv35, Noktuska Lv35
+#533 (Angler Egidio) - Magnetilo Lv34, Makabaja Lv34
+#534 (Ass-Trainer ) - Waumboll Lv10
+#535 (Wanderer Tomke) - Folikon Lv25
+#536 (Vorschülerin Meret) - Pummeluff Lv24
+#537 (Tänzer Primo) - Dratini Lv25
+#538 (Serviererin Marisol) - Digdri Lv25
+#539 (\[PK]\[MN]-Trainer Cheren) - Sichlor Lv33, Moorabbel Lv33, Lumineon Lv33, Sharfax Lv35
+#540 (\[PK]\[MN]-Trainer Cheren) - Aalabyss Lv33, Lumineon Lv33, Meganie Lv33, Knarksel Lv35
+#541 (\[PK]\[MN]-Trainer Cheren) - Sandamer Lv33, Deponitox Lv33, Tauros Lv33, Chaneira Lv35
+#542 (GAME FREAK Morimoto) - Azumarill Lv75, Lapras Lv75, Noktuska Lv75, Dodri Lv75, Baldorfish Lv75, Ninjask Lv77
+#543 (Zofe Nicole) - Noctuh Lv65
+#544 (Rowdy Duncan) - Tangoloss Lv37
+#545 (Rowdy Oliver) - Schallquap Lv35, Milza Lv35, Tauboga Lv35
+#546 (Pflegerin Kathleen) - Puppance Lv15
+#547 (von Zaster Ludovike) - Skunkapuh Lv61, Siberio Lv61
+#548 (von Zaster Hieronymus) - Sleimok Lv65, Relicanth Lv65, Meistagrif Lv65, Kabutops Lv65, Siberio Lv65, Bojelin Lv65
+#549 (\[PK]\[MN] Ranger Auguste) - Somniam Lv24
+#550 (\[PK]\[MN] Ranger Dirk) - Schalellos Lv23, Klingplim Lv23
+#551 (Bäckerin Marleen) - Zubat Lv64, Panferno Lv64
+#552 (Team Plasma Rüpel) - Makabaja Lv17, Abra Lv17
+#553 (Team Plasma Rüpel) - Waumboll Lv18
+#554 (Team Plasma Rüpel) - Riolu Lv17, Zapplardin Lv17
+#555 (Team Plasma Rüpel) - Elezeba Lv18
+#556 (Team Plasma Rüpel) - Flurmel Lv17, Quabbel Lv17
+#557 (Team Plasma Rüpel) - Zapplalek Lv20
+#558 (\[PK]\[MN]-Trainer ) - Wingull Lv10
+#559 (\[PK]\[MN]-Trainer ) - Sheinux Lv10
+#560 (\[PK]\[MN]-Trainer ) - Kirlia Lv10
+#561 (\[PK]\[MN]-Trainer ) - Gehweiher Lv10
+#562 (Veteran ) - Marill Lv10
+#563 (Top Vier Anissa) - Ibitak Lv71, Nockchan Lv71, Altaria Lv71, Skuntank Lv71, Noktuska Lv71, Mamutel Lv73
+#564 (Top Vier Eugen) - Karippas Lv71, Geradaks Lv71, Tropius Lv71, Tengulist Lv71, Amoroso Lv71, Zwirrfinst Lv73
+#565 (Top Vier Astor) - Zebritz Lv71, Panpyro Lv71, Klikdiklak Lv71, Tentantel Lv71, Somnivora Lv71, Traunmagil Lv73
+#566 (Top Vier Kattlea) - Tentoxa Lv71, Tauros Lv71, Morbitesse Lv71, Piondragi Lv71, Glaziola Lv71, Brutalanda Lv73
+#567 (\[PK]\[MN]-Trainer Cynthia) - Karadonis Lv75, Bissbark Lv75, Kabutops Lv75, Kronjuwild Lv75, Flamara Lv75, Regirock Lv77
+#568 (Schwimmer Alexei) - Magnayen Lv64, Pandir Lv64
+#569 (Schwimmer Swjatoslaw) - Anorith Lv63, Somniam Lv63, Folipurba Lv63
+#570 (Schwimmer Fjodor) - Formeo Lv64, Magnezone Lv64
+#571 (Schwimmerin Gesche) - Lichtel Lv63, Elekid Lv63, Machomei Lv63
+#572 (Schwimmerin Josefine) - Phanpy Lv64, Rasaff Lv64
+#573 (Schwimmerin Berenice) - Parasek Lv65
+#574 (Göre Göntje) - Makuhita Lv63, Lumineon Lv63, Jugong Lv63
+#575 (Teenager Gustel) - Azurill Lv61, Zubat Lv61, Ganovil Lv61, Plusle Lv61, Lektrobal Lv61
+#576 (Teenager Okko) - Ponita Lv63, Marill Lv63, Ibitak Lv63
+#577 (Backpackerin Famke) - Tragosso Lv65
+#578 (Backpacker Tobit) - Efoserp Lv65
+#579 (Schulkind Rosi) - Eneco Lv60, Fiffyen Lv60, Gladiantri Lv60, Seejong Lv60, Habitak Lv60, Meditie Lv60
+#580 (Forscherin Franziska) - Dressella Lv62, Sheinux Lv62, Phanpy Lv62, Somnivora Lv62
+#581 (Göre Gabriele) - Meditie Lv63, Sonnkern Lv63, Plaudagei Lv63
+#582 (\[PK]\[MN] Ranger Gönke) - Damhirplex Lv34, Elektek Lv34, Rameidon Lv34
+#583 (\[PK]\[MN] Ranger Henning) - Mebrana Lv35, Enekoro Lv35
+#584 (Angler Krischan) - Jugong Lv34, Mamolida Lv34
+#585 (Schirmdame Naomi) - Tragosso Lv34, Spoink Lv34
+#586 (Team Plasma N) - Letarking Lv52, Apoquallyp Lv50, Hundemon Lv50, Galagladi Lv50, Bisaflor Lv50, Glaziola Lv50
+#587 (Team Plasma N) - Groudon Lv52, Blitza Lv50, Voltolos Lv50, Yanmega Lv50, Jugong Lv50, Ursaring Lv50
+#588 (\[PK]\[MN]-Trainer Cheren) - Chillabell Lv43, Sengo Lv43, Papungha Lv43, Maxax Lv45
+#589 (\[PK]\[MN]-Trainer Cheren) - Gengar Lv43, Metang Lv43, Hutsassa Lv43, Knakrack Lv45
+#590 (\[PK]\[MN]-Trainer Cheren) - Golking Lv43, Voltula Lv43, Iksbat Lv43, Heiteira Lv45
+#591 (\[PK]\[MN]-Trainer Cheren) - Fasasnob Lv65, Gengar Lv65, Gallopa Lv65, Tropius Lv65, Bollterus Lv65, Maxax Lv67
+#592 (\[PK]\[MN]-Trainer Cheren) - Schlukwech Lv65, Kingler Lv65, Tangela Lv65, Elevoltek Lv65, Magnezone Lv65, Knakrack Lv67
+#593 (\[PK]\[MN]-Trainer Cheren) - Lorblatt Lv65, Siberio Lv65, Pantimos Lv65, Jugong Lv65, Ramoth Lv65, Heiteira Lv67
+#594 (\[PK]\[MN]-Trainer Bell) - Sarzenia Lv63, Glurak Lv63, Apoquallyp Lv63, Deponitox Lv63, Deponitox Lv63, Knakrack Lv65
+#595 (\[PK]\[MN]-Trainer Bell) - Stahlos Lv63, Tohaido Lv63, Groink Lv63, Lanturn Lv63, Porygon-Z Lv63, Heiteira Lv65
+#596 (\[PK]\[MN]-Trainer Bell) - Lepumentas Lv63, Geowaz Lv63, Bissbark Lv63, Scherox Lv63, Lepumentas Lv63, Maxax Lv65
+#597 (Team Plasma Rüpel) - Giflor Lv62, Palimpalim Lv62, Galagladi Lv62
+#598 (Team Plasma Rüpel) - Stolloss Lv64
+#599 (Team Plasma Rüpel) - Draschel Lv63, Barschuft Lv63
+#600 (Tänzer Paco) - Gladiantri Lv21
+#601 (Tänzer Raymond) - Hippopotas Lv21
+#602 (Tänzer Edmondo) - Jurob Lv21
+#603 (Bleifuß Charles) - Zirpeise Lv27, Bojelin Lv27, Honweisel Lv27
+#604 (Ass-Trainer Ophelia) - Geronimatz Lv39, Muschas Lv39, Tauboga Lv39
+#605 (Ass-Trainer Laurent) - Rollum Lv39, Jurob Lv39, Hubelupf Lv39
+#606 (Ass-Trainer Till) - Kronjuwild Lv32, Papungha Lv32, Azumarill Lv32
+#607 (Ass-Trainer Till) - Echnatoll Lv32, Magcargo Lv32, Ninjask Lv32
+#608 (Ass-Trainer Naho) - Swaroness Lv65, Arkani Lv65, Voltula Lv65
+#609 (Ass-Trainer Naho) - Fermicula Lv65, Sarzenia Lv65, Voluminas Lv65
+#610 (Team Plasma Rüpel) - Fermicula Lv24
+#611 (Team Plasma Rüpel) - Myrapla Lv26, Sesokitz Lv26, Voltobal Lv26
+#612 (Team Plasma Rüpel) - Bisofank Lv34
+#613 (Doktor Sigmund) - Kikugi Lv23
+#614 (Metromeister Her) - Voltilamm Lv10
+#615 (Raufbold Chuck) - Jiutesto Lv65, Heiteira Lv65, Furnifraß Lv65
+
+--Static Pokemon--
+Vegimak => Flampion
+Grillmak => Jirachi
+Sodamak => Regigigas
+Karpador => Boreos
+Zorua => Kapilz
+Ignivor => Lichtel
+Flampivian => Knofensa
+Flampivian(2) => Kirlia
+Flampivian(3) => Giflor
+Flampivian(4) => Roselia
+Flampivian(5) => Chillabell
+Somnivora => Flambirex
+Zoroark => Shardrago
+Ramoth => Lucario
+Victini => Kokowei
+Reshiram => Barschwa
+Zekrom => Sarzenia
+Kobalium => Schlurp
+Terrakium => Ditto
+Viridium => Tannza
+Demeteros => Venuflibis
+Kyurem => Mewtu
+Koknodon => Knuddeluff
+Schilterus => Ledian
+Amonitas => Tauboss
+Kabuto => Tentacha
+Aerodactyl => Endivie
+Anorith => Metang
+Liliep => Efoserp
+Galapaflos => Admurai
+Flapteryx => Kramurx
+
+--Wild Pokemon--
+Set #1 - Orion City Surfing (rate=3) - Omot Lvs 5-15, Granbull Lvs 5-15, Bojelin Lvs 5-15, Nidoking Lvs 5-15, Knogga Lvs 5-15
+Set #2 - Orion City Surfing Spots (rate=1) - Chaneira Lvs 5-20, Toxiquak Lvs 5-20, Sodachita Lvs 5-20, Cerapendra Lvs 5-20, Zebritz Lvs 5-20
+Set #3 - Orion City Fishing (rate=50) - Schluppuck Lvs 35-55, Morlord Lvs 35-55, Snubbull Lvs 35-55, Milza Lvs 35-55, Charmian Lvs 35-55
+Set #4 - Orion City Fishing Spots (rate=1) - Krebscorps Lvs 35-60, Furnifraß Lvs 35-60, Laschoking Lvs 35-70, Gastrodon Lvs 45-70, Fasasnob Lvs 45-70
+Set #5 - Marea City Surfing (rate=3) - Machollo Lvs 10-25, Luxio Lvs 10-25, Schiggy Lvs 10-25, Tuska Lvs 10-25, Nebulak Lvs 10-25
+Set #6 - Marea City Surfing Spots (rate=1) - Lepumentas Lvs 10-30, Tropius Lvs 10-30, Omot Lvs 10-30, Kabutops Lvs 10-30, Magneton Lvs 10-30
+Set #7 - Marea City Fishing (rate=50) - Zorua Lvs 35-55, Jurob Lvs 35-55, Knilz Lvs 35-55, Grillmak Lvs 35-55, Pandir Lvs 35-55
+Set #8 - Marea City Fishing Spots (rate=1) - Krabby Lvs 35-60, Schluppuck Lvs 35-60, Wielie Lvs 35-70, Skaraborn Lvs 45-70, Quappo Lvs 45-70
+Set #9 - Nevaio City Grass/Cave (rate=8) - Pupitar Lv30, Tuska Lv30, Gelatroppo Lv31, Seemops Lv31, Morlord Lv31, Brockoloss Lv32, Magcargo Lv32, Finneon Lv32, Kramurx Lv33, Flemmli Lv33, Sedimantur Lv33, Schalellos Lv33
+Set #10 - Nevaio City Surfing (rate=3) - Kinoso Lvs 15-35, Tohaido Lvs 15-35, Sniebel Lvs 15-35, Rameidon Lvs 15-35, Rasaff Lvs 15-35
+Set #11 - Nevaio City Surfing Spots (rate=1) - Zytomega Lvs 15-40, Kramshef Lvs 15-40, Baldorfish Lvs 15-40, Fasasnob Lvs 15-40, Jiutesto Lvs 15-40
+Set #12 - Nevaio City Fishing (rate=50) - Lichtel Lvs 35-55, Morbitesse Lvs 35-55, Mollimorba Lvs 35-55, Floink Lvs 35-55, Nincada Lvs 35-55
+Set #13 - Nevaio City Fishing Spots (rate=1) - Habitak Lvs 35-60, Sniebel Lvs 35-60, Sandamer Lvs 35-70, Smogmog Lvs 45-70, Fletiamo Lvs 45-70
+Set #14 - Traumbrache Grass/Cave (rate=8) - Marill Lv8, Habitak Lv8, Lichtel Lv9, Snubbull Lv9, Fleknoil Lv8, Pummeluff Lv10, Farbeagle Lv10, Dratini Lv10, Makuhita Lv11, Snubbull Lv11, Waumboll Lv11, Voltilamm Lv11
+Set #15 - Traumbrache Doubles Grass (rate=8) - Reptain Lv47, Saganabyss Lv47, Illumise Lv48, Rettan Lv48, Parasek Lv49, Pupitar Lv49, Koknodon Lv48, Kabutops Lv48, Pupitar Lv50, Ambidiffel Lv50, Digdri Lv50, Noktuska Lv50
+Set #16 - Traumbrache Shaking Spots (rate=1) - Megalon Lv8, Geradaks Lv8, Kingler Lv9, Castellith Lv9, Kappalores Lv10, Noktuska Lv11, Burmadame Lv11, Echnatoll Lv11, Pelipper Lv11, Panferno Lv11, Woingenau Lv11, Mamutel Lv11
+Set #17 - Traumbrache Doubles Grass (rate=8) - Magcargo Lv47, Fukano Lv47, Klingplim Lv48, Ariados Lv48, Tauboga Lv48, Piccolente Lv49, Volbeat Lv49, Dummisel Lv49, Skorgla Lv50, Haspiror Lv50, Ultrigaria Lv50, Corasonn Lv50
+Set #18 - Ewigenwald Grass/Cave (rate=8) - Laukaps Lv12, Dusselgurr Lv12, Seeper Lv13, Zubat Lv13, Muschas Lv13, Kiesling Lv14, Plinfa Lv14, Duodino Lv12, Grillmak Lv15, Golking Lv15, Shuppet Lv15, Absol Lv15
+Set #19 - Ewigenwald Doubles Grass (rate=8) - Schallquap Lv14, Rattfratz Lv14, Gehweiher Lv15, Riolu Lv15, Pygraulon Lv15, Waumboll Lv16, Klikk Lv16, Kecleon Lv14, Knospi Lv17, Schlukwech Lv17, Mollimorba Lv17, Sandamer Lv17
+Set #20 - Ewigenwald Shaking Spots (rate=1) - Togetic Lv12, Chillabell Lv12, Deponitox Lv13, Mamolida Lv13, Vipitis Lv14, Gastrodon Lv15, Tropius Lv15, Igelavar Lv15, Camerupt Lv15, Roserade Lv15, Ambidiffel Lv15, Stahlos Lv15
+Set #21 - Ewigenwald Grass/Cave (rate=8) - Lichtel Lv14, Floink Lv14, Pummeluff Lv15, Serpifeu Lv15, Ditto Lv15, Taubsi Lv15, Digda Lv16, Knospi Lv16, Schallquap Lv16, Lithomith Lv16, Sandan Lv17, Machollo Lv17
+Set #22 - Ewigenwald Doubles Grass (rate=8) - Sheinux Lv22, Geronimatz Lv22, Krebscorps Lv23, Krakeelo Lv23, Navitaub Lv23, Tuska Lv23, Traumato Lv24, Onix Lv24, Sandan Lv24, Alpollo Lv24, Bummelz Lv25, Parasek Lv25
+Set #23 - Ewigenwald Shaking Spots (rate=1) - Echnatoll Lv14, Duodino Lv15, Gladiantri Lv15, Somniam Lv15, Knilz Lv15, Kukmarda Lv17, Bidifas Lv17, Vipitis Lv17, Tohaido Lv17, Amoroso Lv17, Mantax Lv17, Chillabell Lv17
+Set #24 - Ewigenwald Surfing (rate=3) - Damhirplex Lvs 5-20, Mamolida Lvs 5-20, Fermicula Lvs 5-20, Brockoloss Lvs 5-20, Frigometri Lvs 5-20
+Set #25 - Ewigenwald Surfing Spots (rate=1) - Qurtel Lvs 5-20, Pinsir Lvs 5-20, Absol Lvs 5-20, Tropius Lvs 5-20, Kapilz Lvs 5-20
+Set #26 - Ewigenwald Fishing (rate=50) - Flemmli Lvs 35-55, Dressella Lvs 35-55, Remoraid Lvs 35-55, Magnetilo Lvs 35-55, Strawickl Lvs 35-55
+Set #27 - Ewigenwald Fishing Spots (rate=1) - Wattzapf Lvs 35-60, Grillchita Lvs 35-60, Mamolida Lvs 35-70, Magcargo Lvs 45-70, Kangama Lvs 45-70
+Set #28 - Wüstenresort Grass/Cave (rate=3) - Gehweiher Lv19, Shuppet Lv19, Strawickl Lv20, Myrapla Lv20, Somnivora Lv20, Schilterus Lv20, Lichtel Lv21, Tanhel Lv20, Glumanda Lv22, Fleknoil Lv22, Sheinux Lv22, Krabby Lv22
+Set #29 - Wüstenresort Grass/Cave (rate=3) - Quapsel Lv19, Pantimimi Lv19, Golbit Lv20, Picochilla Lv20, Mantax Lv20, Starmie Lv20, Lilminip Lv21, Bluzuk Lv20, Klikk Lv22, Shuppet Lv22, Kastadur Lv22, Menki Lv22
+Set #30 - Alter Palast Grass/Cave (rate=3) - Mollimorba Lv19, Seemops Lv19, Schwalbini Lv20, Bummelz Lv20, Waumboll Lv21, Spoink Lv21, Voltilamm Lv21, Kastadur Lv21, Krebscorps Lv22, Kussilla Lv22, Karnimani Lv22, Somniam Lv22
+Set #31 - Alter Palast Grass/Cave (rate=3) - Nebulak Lv19, Phanpy Lv19, Meditie Lv20, Camaub Lv20, Karnimani Lv21, Mauzi Lv21, Karnimani Lv21, Menki Lv21, Bronzel Lv22, Hydropi Lv22, Elezeba Lv22, Panflam Lv22
+Set #32 - Alter Palast Grass/Cave (rate=3) - Terribark Lv34, Snibunna Lv34, Natu Lv35, Ampharos Lv35, Endivie Lv36, Aerodactyl Lv36, Spoink Lv36, Mantax Lv36, Evoli Lv37, Smogmog Lv37, Bibor Lv37, Zwirrfinst Lv37
+Set #33 - Alter Palast Grass/Cave (rate=3) - Flunkifer Lv34, Miltank Lv34, Sleima Lv35, Deponitox Lv35, Lin-Fu Lv36, Skelabra Lv36, Lin-Fu Lv36, Klikdiklak Lv36, Galapaflos Lv37, Gallopa Lv37, Skunkapuh Lv37, Hariyama Lv37
+Set #34 - Alter Palast Grass/Cave (rate=3) - Voltobal Lv34, Sichlor Lv34, Zobiris Lv35, Impergator Lv35, Magnetilo Lv36, Chillabell Lv36, Lin-Fu Lv36, Zytomega Lv36, Lampi Lv37, Karippas Lv37, Liebiskus Lv37, Pixi Lv37
+Set #35 - Alter Palast Grass/Cave (rate=3) - Enton Lv34, Granbull Lv34, Smettbo Lv35, Bojelin Lv35, Pygraulon Lv36, Absol Lv36, Smogon Lv36, Rizeros Lv36, Fukano Lv37, Xatu Lv37, Zorua Lv37, Mamolida Lv37
+Set #36 - Alter Palast Grass/Cave (rate=3) - Nidorino Lv47, Pupitar Lv47, Staraptor Lv48, Maskeregen Lv48, Rokkaiman Lv48, Lahmus Lv49, Chelterrar Lv49, Pandir Lv49, Tragosso Lv49, Dressella Lv50, Traumato Lv50, Maracamba Lv50
+Set #37 - Alter Palast Grass/Cave (rate=3) - Chelast Lv47, Karadonis Lv47, Yanmega Lv48, Fukano Lv48, Nidorino Lv48, Seemon Lv49, Porygon2 Lv49, Magnayen Lv49, Porenta Lv49, Bisaflor Lv50, Smettbo Lv50, Flamara Lv50
+Set #38 - Alter Palast Grass/Cave (rate=3) - Lampi Lv47, Symvolara Lv47, Yanmega Lv48, Duodino Lv48, Folikon Lv48, Tangela Lv49, Giflor Lv49, Enekoro Lv49, Nasgnet Lv49, Wielie Lv50, Smogon Lv50, Wailord Lv50
+Set #39 - Alter Palast Grass/Cave (rate=3) - Hubelupf Lv47, Krebutack Lv47, Traunfugil Lv48, Galapaflos Lv48, Porenta Lv48, Magmar Lv49, Lektrobal Lv49, Geradaks Lv49, Anorith Lv49, Chillabell Lv50, Schilterus Lv50, Pixi Lv50
+Set #40 - Alter Palast Grass/Cave (rate=3) - Piepi Lv47, Frosdedje Lv47, Hydragil Lv48, Ledian Lv48, Zobiris Lv48, Knuddeluff Lv49, Starmie Lv49, Ignivor Lv49, Teddiursa Lv49, Glaziola Lv50, Myrapla Lv50, Folipurba Lv50
+Set #41 - Alter Palast Grass/Cave (rate=3) - Tentacha Lv47, Irokex Lv47, Washakwil Lv48, Fukano Lv48, Schlurp Lv48, Toxiquak Lv49, Ursaring Lv49, Papinella Lv49, Lampi Lv49, Nachtara Lv50, Enekoro Lv50, Camerupt Lv50
+Set #42 - Alter Palast Grass/Cave (rate=3) - Geronimatz Lv47, Palimpalim Lv47, Voltula Lv48, Metang Lv48, Navitaub Lv48, Relicanth Lv49, Magneton Lv49, Rattikarl Lv49, Quabbel Lv49, Skuntank Lv50, Botogel Lv50, Pottrott Lv50
+Set #43 - Alter Palast Grass/Cave (rate=3) - Bibor Lv47, Saganabyss Lv47, Guardevoir Lv48, Pudox Lv48, Navitaub Lv48, Traunmagil Lv49, Tentoxa Lv49, Elekid Lv49, Anorith Lv49, Geowaz Lv50, Hippopotas Lv50, Skuntank Lv50
+Set #44 - Alter Palast Grass/Cave (rate=3) - Hunduster Lv47, Dodri Lv47, Tangela Lv48, Jungglut Lv48, Magby Lv48, Magnayen Lv49, Elfun Lv49, Nidorina Lv49, Tentacha Lv49, Kryppuk Lv50, Skunkapuh Lv50, Girafarig Lv50
+Set #45 - Alter Palast Grass/Cave (rate=3) - Zobiris Lv47, Blubella Lv47, Noktuska Lv48, Pachirisu Lv48, Laternecto Lv48, Togetic Lv49, Lanturn Lv49, Navitaub Lv49, Pandir Lv49, Apoquallyp Lv50, Nasgnet Lv50, Hydragil Lv50
+Set #46 - Alter Palast Grass/Cave (rate=3) - Liebiskus Lv47, Plusle Lv47, Tauboss Lv48, Glutexo Lv48, Papinella Lv48, Armaldo Lv49, Sonnfel Lv49, Togetic Lv49, Bibor Lv49, Gengar Lv50, Onix Lv50, Roserade Lv50
+Set #47 - Alter Palast Grass/Cave (rate=3) - Liebiskus Lv47, Duodino Lv47, Rabigator Lv48, Bibor Lv48, Anorith Lv48, Krawumms Lv49, Honweisel Lv49, Galapaflos Lv49, Blanas Lv49, Kleoparda Lv50, Laternecto Lv50, Bronzong Lv50
+Set #48 - Alter Palast Grass/Cave (rate=3) - Tentacha Lv47, Cavalanzas Lv47, Nockchan Lv48, Dummisel Lv48, Enekoro Lv48, Staraptor Lv49, Absol Lv49, Laternecto Lv49, Lombrero Lv49, Machomei Lv50, Folikon Lv50, Porygon2 Lv50
+Set #49 - Alter Palast Grass/Cave (rate=3) - Tauboga Lv47, Aalabyss Lv47, Washakwil Lv48, Papinella Lv48, Myrapla Lv48, Magnayen Lv49, Psiana Lv49, Duflor Lv49, Terribark Lv49, Smogmog Lv50, Mantirps Lv50, Rabigator Lv50
+Set #50 - Alter Palast Grass/Cave (rate=3) - Folikon Lv47, Frosdedje Lv47, Hutsassa Lv48, Nidorino Lv48, Krakeelo Lv48, Dummisel Lv49, Octillery Lv49, Folikon Lv49, Natu Lv49, Maracamba Lv50, Ignivor Lv50, Maracamba Lv50
+Set #51 - Alter Palast Grass/Cave (rate=3) - Turtok Lv47, Lumineon Lv47, Maracamba Lv48, Bojelin Lv48, Meganie Lv49, Golking Lv49, Panferno Lv50, Zebritz Lv50, Impoleon Lv50, Toxiquak Lv50, Blitza Lv50, Lapras Lv50
+Set #52 - Alter Palast Grass/Cave (rate=3) - Kangama Lv47, Rasaff Lv47, Amoroso Lv48, Tentantel Lv48, Aquana Lv49, Elevoltek Lv49, Forstellka Lv50, Zytomega Lv50, Porygon-Z Lv50, Irokex Lv50, Nachtara Lv50, Relaxo Lv50
+Set #53 - Alter Palast Grass/Cave (rate=3) - Hunduster Lv47, Arbok Lv47, Lanturn Lv48, Rattikarl Lv48, Tragosso Lv48, Golbat Lv49, Castellith Lv49, Onix Lv49, Tuska Lv49, Furnifraß Lv50, Pygraulon Lv50, Aerodactyl Lv50
+Set #54 - Alter Palast Grass/Cave (rate=3) - Onix Lv34, Vulnona Lv34, Liebiskus Lv35, Entoron Lv35, Krabby Lv36, Voluminas Lv36, Schilterus Lv36, Kapilz Lv36, Sesokitz Lv37, Sonnfel Lv37, Spoink Lv37, Kinoso Lv37
+Set #55 - Alter Palast Grass/Cave (rate=3) - Quaputzi Lv34, Hariyama Lv34, Skunkapuh Lv35, Branawarz Lv35, Magnetilo Lv36, Klikdiklak Lv36, Pandir Lv36, Ampharos Lv36, Zirpeise Lv37, Siberio Lv37, Enton Lv37, Branawarz Lv37
+Set #56 - Alter Palast Grass/Cave (rate=3) - Bamelin Lv34, Frosdedje Lv34, Enton Lv35, Blitza Lv35, Owei Lv36, Snobilikat Lv36, Rihorn Lv36, Impergator Lv36, Rollum Lv37, Rabigator Lv37, Krabby Lv37, Luxtra Lv37
+Set #57 - Alter Palast Grass/Cave (rate=3) - Quabbel Lv34, Guardevoir Lv34, Pudox Lv35, Pantimos Lv35, Griffel Lv36, Sonnfel Lv36, Goldini Lv36, Libelldra Lv36, Evoli Lv37, Caesurio Lv37, Tragosso Lv37, Sonnfel Lv37
+Set #58 - Alter Palast Grass/Cave (rate=3) - Smettbo Lv34, Yanmega Lv34, Sodamak Lv35, Skaraborn Lv35, Hunduster Lv36, Shardrago Lv36, Pionskora Lv36, Kecleon Lv36, Luxio Lv37, Traunfugil Lv37, Griffel Lv37, Aalabyss Lv37
+Set #59 - Alter Palast Grass/Cave (rate=3) - Seeper Lv19, Rotomurf Lv19, Vulpix Lv20, Rotomurf Lv20, Nidoran♂ Lv21, Dratini Lv21, Nincada Lv21, Mollimorba Lv21, Flemmli Lv22, Picochilla Lv22, Tannza Lv22, Elezeba Lv22
+Set #60 - Alter Palast Grass/Cave (rate=3) - Ninjatom Lv19, Golbit Lv19, Schluppuck Lv20, Fleknoil Lv20, Yorkleff Lv21, Voltobal Lv21, Goldini Lv21, Kastadur Lv21, Yorkleff Lv22, Kanivanha Lv22, Piccolente Lv22, Schluppuck Lv22
+Set #61 - Tiefkühlcontainer Grass/Cave (rate=8) - Roselia Lv21, Rettan Lv20, Glutexo Lv22, Petznief Lv21, Krebscorps Lv20, Strawickl Lv21, Mobai Lv22, Glumanda Lv22, Volbeat Lv23, Bronzel Lv23, Mebrana Lv23, Kikugi Lv23
+Set #62 - Tiefkühlcontainer Doubles Grass (rate=8) - Togetic Lv25, Owei Lv24, Porenta Lv26, Endivie Lv25, Schluppuck Lv24, Schneppke Lv25, Spoink Lv26, Hunduster Lv26, Enekoro Lv27, Lampi Lv27, Skallyk Lv27, Shnebedeck Lv27
+Set #63 - Tiefkühlcontainer Shaking Spots (rate=1) - Hypno Lv20, Knogga Lv20, Kleoparda Lv21, Metang Lv21, Girafarig Lv22, Gastrodon Lv23, Strepoli Lv23, Welsar Lv23, Somnivora Lv23, Hippoterus Lv23, Cavalanzas Lv23, Shardrago Lv23
+Set #64 - Elektrolithhöhle Grass/Cave (rate=3) - Kindwurm Lv24, Vulpix Lv25, Puppance Lv25, Pliprin Lv24, Snubbull Lv24, Hippopotas Lv25, Wablu Lv26, Schluppuck Lv26, Tuska Lv27, Elezeba Lv27, Larvitar Lv27, Knospi Lv27
+Set #65 - Elektrolithhöhle Shaking Spots (rate=1) - Unratütox Lv24, Tauboga Lv24, Schnuthelm Lv25, Glibunkel Lv25, Tanhel Lv26, Griffel Lv26, Flampion Lv27, Magnetilo Lv27, Piepi Lv27, Larvitar Lv27, Haspiror Lv27, Feurigel Lv27
+Set #66 - Elektrolithhöhle Grass/Cave (rate=3) - Botogel Lv24, Tarnpignon Lv25, Enton Lv25, Zobiris Lv24, Enton Lv25, Tannza Lv26, Krabby Lv26, Stollunior Lv26, Knacklion Lv27, Bamelin Lv27, Seemops Lv27, Schneckmag Lv27
+Set #67 - Elektrolithhöhle Shaking Spots (rate=1) - Krabby Lv24, Bronzel Lv24, Skunkapuh Lv25, Chelast Lv25, Abra Lv26, Zurrokex Lv26, Vibrava Lv27, Abra Lv27, Pygraulon Lv27, Finneon Lv27, Strawickl Lv27, Vulpix Lv27
+Set #68 - Elektrolithhöhle Grass/Cave (rate=3) - Bamelin Lv24, Knospi Lv25, Teddiursa Lv25, Plaudagei Lv24, Nidoran♀ Lv26, Sesokitz Lv27, Zwirrlicht Lv26, Knacklion Lv26, Marill Lv27, Elezeba Lv27, Dratini Lv27, Praktibalk Lv27
+Set #69 - Elektrolithhöhle Shaking Spots (rate=1) - Vulpix Lv24, Icognito Lv24, Sleima Lv25, Piccolente Lv25, Vulpix Lv26, Machollo Lv26, Vulpix Lv27, Karnimani Lv27, Milza Lv27, Larvitar Lv27, Pygraulon Lv27, Nebulak Lv27
+Set #70 - Wendelberg Grass/Cave (rate=3) - Reptain Lv28, Mitodos Lv28, Schlurp Lv29, Pachirisu Lv30, Duodino Lv30, Grillmak Lv28, Zapplalek Lv30, Elezeba Lv29, Knogga Lv31, Shnebedeck Lv30, Seemon Lv31, Mollimorba Lv31
+Set #71 - Wendelberg Shaking Spots (rate=1) - Pantimimi Lv28, Elekid Lv28, Kapuno Lv29, Sandan Lv29, Laukaps Lv30, Pikachu Lv30, Fukano Lv31, Amonitas Lv31, Flampion Lv31, Amonitas Lv31, Schiggy Lv31, Remoraid Lv31
+Set #72 - Wendelberg Grass/Cave (rate=3) - Nasgnet Lv28, Kadabra Lv28, Pachirisu Lv29, Snobilikat Lv30, Meditalis Lv30, Teddiursa Lv28, Fletiamo Lv30, Icognito Lv29, Anorith Lv31, Smogon Lv30, Kabutops Lv31, Fleknoil Lv31
+Set #73 - Wendelberg Shaking Spots (rate=1) - Pikachu Lv28, Goldini Lv28, Pantimimi Lv29, Serpifeu Lv29, Strawickl Lv30, Zorua Lv30, Bluzuk Lv31, Floink Lv31, Sandan Lv31, Kaumalat Lv31, Flemmli Lv31, Koknodon Lv31
+Set #74 - Wendelberg Grass/Cave (rate=3) - Corasonn Lv28, Ultrigaria Lv28, Bidifas Lv29, Ohrdoch Lv30, Emolga Lv30, Chelast Lv28, Rollum Lv30, Unratütox Lv29, Jungglut Lv31, Jurob Lv30, Ninjask Lv31, Gelatini Lv31
+Set #75 - Wendelberg Shaking Spots (rate=1) - Makabaja Lv28, Navitaub Lv28, Ignivor Lv29, Wablu Lv29, Jurob Lv30, Vulpix Lv30, Finneon Lv31, Laukaps Lv31, Teddiursa Lv31, Elekid Lv31, Hunduster Lv31, Praktibalk Lv31
+Set #76 - Wendelberg Grass/Cave (rate=3) - Pudox Lv28, Lorblatt Lv28, Schillok Lv29, Kadabra Lv30, Minun Lv30, Pantimimi Lv28, Griffel Lv30, Paras Lv29, Zapplalek Lv31, Jurob Lv30, Quappo Lv31, Staravia Lv31
+Set #77 - Wendelberg Shaking Spots (rate=1) - Geronimatz Lv28, Picochilla Lv28, Fleknoil Lv29, Pionskora Lv29, Sandan Lv30, Vegimak Lv30, Praktibalk Lv31, Evoli Lv31, Kussilla Lv31, Bisasam Lv31, Staravia Lv31, Magnetilo Lv31
+Set #78 - Drachenstiege Grass/Cave (rate=8) - Kabuto Lv30, Plinfa Lv31, Perlu Lv30, Bisasam Lv32, Jurob Lv31, Unratütox Lv32, Galapaflos Lv32, Wie-Shu Lv31, Schalellos Lv33, Raichu Lv32, Zobiris Lv33, Ursaring Lv33
+Set #79 - Drachenstiege Shaking Spots (rate=1) - Muntier Lv30, Seemon Lv30, Skorgla Lv31, Honweisel Lv31, Dressella Lv32, Strepoli Lv33, Schlukwech Lv33, Rattikarl Lv33, Kukmarda Lv33, Vipitis Lv33, Muntier Lv33, Toxiquak Lv33
+Set #80 - Drachenstiege Grass/Cave (rate=8) - Rotomurf Lv31, Rokkaiman Lv30, Liebiskus Lv30, Chelast Lv32, Quabbel Lv31, Tauboga Lv32, Voltobal Lv32, Bojelin Lv31, Zorua Lv33, Giflor Lv32, Smogon Lv33, Gastrodon Lv33
+Set #81 - Drachenstiege Doubles Grass (rate=8) - Mitodos Lv35, Laschoking Lv34, Sterndu Lv34, Skuntank Lv36, Zorua Lv35, Icognito Lv36, Navitaub Lv36, Kinoso Lv35, Milza Lv37, Wailord Lv36, Teddiursa Lv37, Symvolara Lv37
+Set #82 - Drachenstiege Shaking Spots (rate=1) - Voltula Lv30, Sarzenia Lv30, Omot Lv31, Pelipper Lv31, Raichu Lv32, Chillabell Lv33, Jugong Lv33, Hariyama Lv33, Alpollo Lv33, Rotom Lv33, Togetic Lv33, Aerodactyl Lv33
+Set #83 - Drachenstiege Surfing (rate=3) - Jiutesto Lvs 15-35, Skorgla Lvs 15-35, Wailord Lvs 15-35, Kramshef Lvs 15-35, Swaroness Lvs 15-35
+Set #84 - Drachenstiege Surfing Spots (rate=1) - Ohrdoch Lvs 15-40, Pixi Lvs 15-40, Granbull Lvs 15-40, Sichlor Lvs 15-40, Keifel Lvs 15-40
+Set #85 - Drachenstiege Fishing (rate=50) - Camaub Lvs 35-55, Staraptor Lvs 35-55, Makabaja Lvs 35-55, Wiesenior Lvs 35-55, Jungglut Lvs 35-55
+Set #86 - Drachenstiege Fishing Spots (rate=1) - Piepi Lvs 35-60, Frigometri Lvs 35-60, Duodino Lvs 35-70, Corasonn Lvs 45-70, Voltolos Lvs 50-70
+Set #87 - Drachenstiege Grass/Cave (rate=3) - Menki Lv30, Navitaub Lv33, Sodamak Lv31, Gastrodon Lv30, Liebiskus Lv32, Piondragi Lv31, Remoraid Lv32, Gastrodon Lv32, Zwirrlicht Lv33, Sengo Lv33, Skunkapuh Lv33, Fermicula Lv33
+Set #88 - Drachenstiege Grass/Cave (rate=3) - Flegmon Lv30, Kussilla Lv30, Schallquap Lv31, Owei Lv31, Pantimimi Lv32, Teddiursa Lv32, Tannza Lv32, Snubbull Lv32, Zorua Lv33, Riolu Lv33, Liebiskus Lv33, Gelatini Lv33
+Set #89 - Siegesstraße Grass/Cave (rate=8) - Elekid Lv38, Castellith Lv37, Mitodos Lv40, Omot Lv38, Stollunior Lv38, Brockoloss Lv39, Gladiantri Lv40, Efoserp Lv40, Rotomurf Lv37, Octillery Lv40, Zorua Lv39, Voltenso Lv40
+Set #90 - Siegesstraße Grass/Cave (rate=6) - Noktuska Lv37, Papinella Lv39, Ambidiffel Lv38, Menki Lv38, Klingplim Lv37, Gladiantri Lv39, Donphan Lv39, Kleinstein Lv38, Echnatoll Lv40, Tragosso Lv39, Irokex Lv40, Menki Lv40
+Set #91 - Siegesstraße Shaking Spots (rate=1) - Kokowei Lv37, Morbitesse Lv37, Blubella Lv38, Schlapor Lv38, Drifzepeli Lv39, Donphan Lv39, Smogmog Lv40, Luxtra Lv40, Lucario Lv40, Sodachita Lv40, Phione Lv40, Zoroark Lv40
+Set #92 - Siegesstraße Surfing (rate=3) - Vulnona Lvs 20-45, Furnifraß Lvs 20-45, Palimpalim Lvs 20-45, Tropius Lvs 20-45, Skaraborn Lvs 20-45
+Set #93 - Siegesstraße Surfing Spots (rate=1) - Krawumms Lvs 20-50, Wiesenior Lvs 20-50, Nidoking Lvs 20-50, Irokex Lvs 20-50, Gastrodon Lvs 20-50
+Set #94 - Siegesstraße Fishing (rate=50) - Ganovil Lvs 35-55, Kapoera Lvs 35-55, Haspiror Lvs 35-55, Hydropi Lvs 35-55, Glumanda Lvs 35-55
+Set #95 - Siegesstraße Fishing Spots (rate=1) - Ignivor Lvs 35-60, Chillabell Lvs 35-60, Pliprin Lvs 35-70, Kronjuwild Lvs 45-70, Flampivian Lvs 45-70
+Set #96 - Siegesstraße Grass/Cave (rate=3) - Kronjuwild Lv37, Rattikarl Lv37, Lucario Lv38, Magnayen Lv39, Flemmli Lv37, Sleima Lv39, Furnifraß Lv39, Staravia Lv38, Entoron Lv40, Kussilla Lv39, Bissbark Lv40, Kussilla Lv40
+Set #97 - Siegesstraße Shaking Spots (rate=1) - Phione Lv37, Morbitesse Lv37, Frosdedje Lv38, Karippas Lv38, Folipurba Lv39, Donphan Lv39, Armaldo Lv40, Voltenso Lv40, Barschuft Lv40, Wie-Shu Lv40, Apoquallyp Lv40, Lapras Lv40
+Set #98 - Siegesstraße Grass/Cave (rate=3) - Seemon Lv37, Pachirisu Lv37, Zwirrfinst Lv38, Azumarill Lv39, Flemmli Lv37, Icognito Lv39, Kronjuwild Lv39, Nebulak Lv38, Kappalores Lv40, Larvitar Lv39, Absol Lv40, Wattzapf Lv40
+Set #99 - Siegesstraße Shaking Spots (rate=1) - Yanmega Lv37, Rizeros Lv37, Meistagrif Lv38, Washakwil Lv38, Tohaido Lv39, Frigometri Lv39, Psiana Lv40, Shardrago Lv40, Geowaz Lv40, Matrifol Lv40, Voluminas Lv40, Wie-Shu Lv40
+Set #100 - Siegesstraße Grass/Cave (rate=3) - Bissbark Lv39, Mogelbaum Lv39, Rasaff Lv40, Laternecto Lv41, Endivie Lv39, Zirpeise Lv41, Vegichita Lv41, Vulpix Lv40, Meganie Lv42, Shnebedeck Lv42, Bronzong Lv42, Panflam Lv42
+Set #101 - Siegesstraße Shaking Spots (rate=1) - Sengo Lv39, Maracamba Lv39, Lohgock Lv40, Tentantel Lv40, Tengulist Lv41, Welsar Lv41, Lektrobal Lv42, Giflor Lv42, Golgantes Lv42, Cerapendra Lv42, Togekiss Lv42, Starmie Lv42
+Set #102 - Siegesstraße Grass/Cave (rate=3) - Keifel Lv37, Pudox Lv37, Ursaring Lv38, Griffel Lv39, Makabaja Lv37, Natu Lv39, Skorgro Lv39, Tannza Lv38, Elfun Lv40, Hippopotas Lv39, Tropius Lv40, Stollunior Lv40
+Set #103 - Siegesstraße Shaking Spots (rate=1) - Welsar Lv37, Jiutesto Lv37, Admurai Lv38, Octillery Lv38, Gelatwino Lv39, Schlapor Lv39, Irokex Lv40, Lektrobal Lv40, Tropius Lv40, Glaziola Lv40, Karippas Lv40, Brockoloss Lv40
+Set #104 - Siegesstraße Grass/Cave (rate=6) - Zoroark Lv37, Metang Lv39, Rizeros Lv38, Bisasam Lv38, Knacklion Lv37, Gladiantri Lv39, Matrifol Lv39, Vulpix Lv38, Schlurplek Lv40, Goldini Lv39, Granbull Lv40, Nidoran♂ Lv40
+Set #105 - Siegesstraße Shaking Spots (rate=1) - Hydragil Lv37, Barschuft Lv37, Jiutesto Lv38, Deponitox Lv38, Zoroark Lv39, Ampharos Lv39, Tauboss Lv40, Pantimos Lv40, Mamolida Lv40, Meganie Lv40, Ramoth Lv40, Glaziola Lv40
+Set #106 - Siegesstraße Surfing (rate=3) - Raichu Lvs 20-45, Gastrodon Lvs 20-45, Krebutack Lvs 20-45, Wielie Lvs 20-45, Noctuh Lvs 20-45
+Set #107 - Siegesstraße Surfing Spots (rate=1) - Lahmus Lvs 20-50, Schwalboss Lvs 20-50, Schwalboss Lvs 20-50, Aalabyss Lvs 20-50, Pixi Lvs 20-50
+Set #108 - Siegesstraße Fishing (rate=50) - Felilou Lvs 35-55, Formeo Lvs 35-55, Hypnomorba Lvs 35-55, Glumanda Lvs 35-55, Floink Lvs 35-55
+Set #109 - Siegesstraße Fishing Spots (rate=1) - Wailmer Lvs 35-60, Vipitis Lvs 35-60, Rokkaiman Lvs 35-70, Groink Lvs 45-70, Turtok Lvs 45-70
+Set #110 - Siegesstraße Grass/Cave (rate=3) - Rameidon Lv37, Wailmer Lv37, Snobilikat Lv38, Sedimantur Lv39, Glumanda Lv37, Rihorn Lv39, Magneton Lv39, Somniam Lv38, Krebutack Lv40, Chelast Lv39, Grillchita Lv40, Jurob Lv40
+Set #111 - Siegesstraße Shaking Spots (rate=1) - Pantimos Lv37, Bollterus Lv37, Flambirex Lv38, Lapras Lv38, Stahlos Lv39, Castellith Lv39, Stahlos Lv40, Amoroso Lv40, Frigometri Lv40, Heiteira Lv40, Morbitesse Lv40, Nachtara Lv40
+Set #112 - Siegesstraße Grass/Cave (rate=3) - Krawumms Lv37, Sonnflora Lv37, Jiutesto Lv38, Duflor Lv39, Sodamak Lv37, Flunkifer Lv39, Simsala Lv39, Zorua Lv38, Bojelin Lv40, Fleknoil Lv39, Sarzenia Lv40, Floink Lv40
+Set #113 - Siegesstraße Shaking Spots (rate=1) - Stolloss Lv37, Noktuska Lv37, Nidoking Lv38, Firnontor Lv38, Milotic Lv39, Fermicula Lv39, Scherox Lv40, Armaldo Lv40, Dodri Lv40, Serpiroyal Lv40, Vipitis Lv40, Morbitesse Lv40
+Set #114 - Siegesstraße Grass/Cave (rate=3) - Siberio Lv37, Mitodos Lv37, Flampivian Lv38, Gelatroppo Lv39, Kussilla Lv37, Fukano Lv39, Sengo Lv39, Hippopotas Lv38, Mamolida Lv40, Tragosso Lv39, Keifel Lv40, Nebulak Lv40
+Set #115 - Siegesstraße Shaking Spots (rate=1) - Geowaz Lv37, Bollterus Lv37, Stalobor Lv38, Fasasnob Lv38, Giflor Lv39, Piondragi Lv39, Grypheldis Lv40, Nachtara Lv40, Shardrago Lv40, Flunschlik Lv40, Smogmog Lv40, Voltenso Lv40
+Set #116 - Siegesstraße Grass/Cave (rate=3) - Stalobor Lv39, Anorith Lv39, Bojelin Lv40, Flunkifer Lv41, Seeper Lv39, Krabby Lv41, Irokex Lv41, Knilz Lv40, Zoroark Lv42, Wattzapf Lv41, Roserade Lv42, Kanivanha Lv42
+Set #117 - Siegesstraße Shaking Spots (rate=1) - Glaziola Lv39, Stolloss Lv39, Magneton Lv40, Vegichita Lv40, Kappalores Lv41, Hypno Lv41, Mamolida Lv42, Raichu Lv42, Sodachita Lv42, Tauros Lv42, Tropius Lv42, Guardevoir Lv42
+Set #118 - Siegesstraße Grass/Cave (rate=3) - Kangama Lv39, Zobiris Lv39, Caesurio Lv40, Elekid Lv41, Grillmak Lv39, Skunkapuh Lv41, Chillabell Lv41, Myrapla Lv40, Skelabra Lv42, Seemops Lv41, Impergator Lv42, Skunkapuh Lv42
+Set #119 - Siegesstraße Shaking Spots (rate=1) - Scherox Lv39, Barschuft Lv39, Panzaeron Lv40, Saganabyss Lv40, Sengo Lv41, Xatu Lv41, Pantimos Lv42, Tohaido Lv42, Kramshef Lv42, Aquana Lv42, Glurak Lv42, Geowaz Lv42
+Set #120 - Siegesstraße Grass/Cave (rate=3) - Vegichita Lv39, Quaputzi Lv39, Guardevoir Lv40, Zobiris Lv41, Krebscorps Lv39, Mantirps Lv41, Tengulist Lv41, Evoli Lv40, Starmie Lv42, Strawickl Lv41, Lektrobal Lv42, Zorua Lv42
+Set #121 - Siegesstraße Shaking Spots (rate=1) - Irokex Lv39, Echnatoll Lv39, Wielie Lv40, Bojelin Lv40, Vegichita Lv41, Miltank Lv41, Porygon2 Lv42, Zapplarang Lv42, Guardevoir Lv42, Kramshef Lv42, Kangama Lv42, Tohaido Lv42
+Set #122 - Siegesstraße Grass/Cave (rate=3) - Cavalanzas Lv39, Navitaub Lv39, Echnatoll Lv40, Dragonir Lv41, Bamelin Lv39, Geronimatz Lv41, Chillabell Lv41, Staravia Lv40, Wailord Lv42, Chelast Lv41, Chillabell Lv42, Quabbel Lv42
+Set #123 - Siegesstraße Shaking Spots (rate=1) - Damhirplex Lv39, Entoron Lv39, Tornupto Lv40, Geowaz Lv40, Zebritz Lv41, Meistagrif Lv41, Noktuska Lv42, Meistagrif Lv42, Zebritz Lv42, Serpiroyal Lv42, Seedraking Lv42, Golgantes Lv42
+Set #124 - Siegesstraße Grass/Cave (rate=3) - Honweisel Lv39, Ferkokel Lv39, Bojelin Lv40, Pupitar Lv41, Plinfa Lv39, Lin-Fu Lv41, Mamutel Lv41, Endivie Lv40, Somnivora Lv42, Floink Lv41, Vegichita Lv42, Shnebedeck Lv42
+Set #125 - Siegesstraße Shaking Spots (rate=1) - Gallopa Lv39, Kappalores Lv39, Frosdedje Lv40, Miltank Lv40, Phione Lv41, Fermicula Lv41, Relaxo Lv42, Miltank Lv42, Kryppuk Lv42, Firnontor Lv42, Bronzong Lv42, Hydragil Lv42
+Set #126 - Kammer der Prüfung Grass/Cave (rate=3) - Geowaz Lv39, Sonnflora Lv39, Honweisel Lv40, Rokkaiman Lv41, Milza Lv39, Flampion Lv41, Starmie Lv41, Krebscorps Lv40, Tengulist Lv42, Vegimak Lv41, Machomei Lv42, Riolu Lv42
+Set #127 - Kammer der Prüfung Shaking Spots (rate=1) - Meganie Lv39, Milotic Lv39, Phione Lv40, Rabigator Lv40, Wielie Lv41, Lahmus Lv41, Maracamba Lv42, Flambirex Lv42, Bisofank Lv42, Kramshef Lv42, Aalabyss Lv42, Sleimok Lv42
+Set #128 - Riesengrotte Grass/Cave (rate=8) - Moorabbel Lv47, Stollrak Lv47, Tentantel Lv48, Kingler Lv48, Jugong Lv48, Zapplarang Lv49, Flunschlik Lv48, Moterpel Lv50, Pantimos Lv49, Camerupt Lv50, Qurtel Lv49, Shardrago Lv50
+Set #129 - Riesengrotte Doubles Grass (rate=8) - Illumise Lv57, Moterpel Lv57, Kicklee Lv58, Volbeat Lv58, Kliklak Lv58, Forstellka Lv59, Firnontor Lv58, Tropius Lv60, Sandamer Lv59, Barschuft Lv60, Geradaks Lv59, Barschuft Lv60
+Set #130 - Riesengrotte Shaking Spots (rate=1) - Bidifas Lv47, Fasasnob Lv47, Ninjask Lv48, Plaudagei Lv48, Girafarig Lv49, Burmadame Lv50, Groink Lv50, Plusle Lv50, Rizeros Lv50, Nachtara Lv50, Rihornior Lv50, Zytomega Lv50
+Set #131 - Riesengrotte Grass/Cave (rate=3) - Ninjask Lv47, Golking Lv47, Burmadame Lv48, Snubbull Lv48, Schwalboss Lv50, Tohaido Lv50, Magnayen Lv49, Kangama Lv48, Sarzenia Lv49, Bisofank Lv50, Pliprin Lv49, Cavalanzas Lv50
+Set #132 - Riesengrotte Shaking Spots (rate=1) - Welsar Lv47, Meganie Lv47, Bissbark Lv48, Ramoth Lv48, Walraisa Lv49, Megalon Lv49, Flunschlik Lv50, Simsala Lv50, Kronjuwild Lv50, Zoroark Lv50, Brockoloss Lv50, Tornupto Lv50
+Set #133 - Riesengrotte Surfing (rate=3) - Nidoking Lvs 25-55, Klikk Lvs 25-55, Kliklak Lvs 25-55, Golbat Lvs 25-55, Geradaks Lvs 25-55
+Set #134 - Riesengrotte Surfing Spots (rate=1) - Klikk Lvs 25-60, Honweisel Lvs 25-60, Simsala Lvs 35-70, Kryppuk Lvs 35-70, Muntier Lvs 35-70
+Set #135 - Riesengrotte Fishing (rate=50) - Tanhel Lvs 35-55, Skuntank Lvs 35-55, Georok Lvs 35-55, Lithomith Lvs 35-55, Remoraid Lvs 35-55
+Set #136 - Riesengrotte Fishing Spots (rate=1) - Ponita Lvs 35-60, Ferkokel Lvs 35-60, Ponita Lvs 35-70, Mamolida Lvs 45-70, Raichu Lvs 45-70
+Set #137 - Riesengrotte Grass/Cave (rate=8) - Knofensa Lv52, Krebutack Lv52, Koknodon Lv54, Flegmon Lv53, Tengulist Lv55, Hypno Lv55, Ninjatom Lv55, Flapteryx Lv53, Wielie Lv54, Volbeat Lv55, Bojelin Lv54, Ultrigaria Lv55
+Set #138 - Riesengrotte Doubles Grass (rate=8) - Serpifeu Lv62, Deponitox Lv62, Evoli Lv64, Wablu Lv63, Gastrodon Lv65, Seemon Lv65, Fleknoil Lv65, Golbat Lv63, Maracamba Lv64, Onix Lv65, Bollterus Lv64, Omot Lv65
+Set #139 - Riesengrotte Shaking Spots (rate=1) - Pelipper Lv52, Granbull Lv52, Bidifas Lv53, Flapteryx Lv53, Absol Lv54, Dodri Lv55, Kukmarda Lv55, Lavados Lv55, Wie-Shu Lv55, Cresselia Lv55, Megalon Lv55, Kobalium Lv55
+Set #140 - Riesengrotte Grass/Cave (rate=3) - Geradaks Lv57, Mamolida Lv57, Pachirisu Lv58, Amonitas Lv58, Kecleon Lv60, Kronjuwild Lv60, Smettbo Lv59, Skuntank Lv58, Forstellka Lv59, Sleimok Lv60, Magmar Lv59, Toxiquak Lv60
+Set #141 - Riesengrotte Shaking Spots (rate=1) - Brockoloss Lv57, Somnivora Lv57, Folipurba Lv58, Tauboss Lv58, Bollterus Lv59, Apoquallyp Lv59, Hariyama Lv60, Skuntank Lv60, Damhirplex Lv60, Caesurio Lv60, Folipurba Lv60, Kramshef Lv60
+Set #142 - Riesengrotte Surfing (rate=3) - Skaraborn Lvs 25-55, Serpifeu Lvs 25-55, Xatu Lvs 25-55, Kapilz Lvs 25-55, Palimpalim Lvs 25-55
+Set #143 - Riesengrotte Surfing Spots (rate=1) - Traumato Lvs 25-60, Dodri Lvs 25-60, Sleimok Lvs 35-70, Phione Lvs 35-70, Rotom Lvs 35-70
+Set #144 - Riesengrotte Fishing (rate=50) - Tanhel Lvs 35-55, Morbitesse Lvs 35-55, Maschock Lvs 35-55, Seemops Lvs 35-55, Zorua Lvs 35-55
+Set #145 - Riesengrotte Fishing Spots (rate=1) - Dragonir Lvs 35-60, Morbitesse Lvs 35-60, Galapaflos Lvs 45-70, Zytomega Lvs 45-70, Jiutesto Lvs 45-70
+Set #146 - P2-Labor Grass/Cave (rate=8) - Sandamer Lv28, Koknodon Lv28, Stollrak Lv29, Rokkaiman Lv29, Strawickl Lv29, Rotomurf Lv29, Kinoso Lv30, Kadabra Lv30, Klikk Lv31, Magnetilo Lv31, Ferkokel Lv31, Koknodon Lv31
+Set #147 - P2-Labor Shaking Spots (rate=1) - Castellith Lv28, Rattikarl Lv28, Absol Lv29, Draschel Lv29, Chaneira Lv30, Kramurx Lv30, Kronjuwild Lv31, Alpollo Lv31, Nockchan Lv31, Pinsir Lv31, Igelavar Lv31, Blubella Lv31
+Set #148 - P2-Labor Surfing (rate=5) - Shnebedeck Lvs 5-15, Strawickl Lvs 5-15, Pionskora Lvs 5-15, Piccolente Lvs 5-15, Schilterus Lvs 5-15
+Set #149 - P2-Labor Surfing Spots (rate=1) - Nidoking Lvs 5-20, Gallopa Lvs 5-20, Sichlor Lvs 5-20, Mantax Lvs 5-20, Hypno Lvs 5-20
+Set #150 - P2-Labor Fishing (rate=80) - Gladiantri Lvs 35-55, Serpifeu Lvs 35-55, Yorkleff Lvs 35-55, Gladiantri Lvs 35-55, Krebscorps Lvs 35-55
+Set #151 - P2-Labor Fishing Spots (rate=1) - Furnifraß Lvs 35-60, Chaneira Lvs 35-60, Dodri Lvs 35-70, Selfe Lvs 45-70, Skorgro Lvs 45-70
+Set #152 - Bucht von Ondula Surfing (rate=5) - Nagelotz Lvs 25-55, Shnebedeck Lvs 25-55, Ponita Lvs 25-55, Hypnomorba Lvs 25-55, Damhirplex Lvs 25-55
+Set #153 - Bucht von Ondula Surfing Spots (rate=1) - Mampfaxo Lvs 25-60, Nasgnet Lvs 25-60, Siberio Lvs 35-70, Relaxo Lvs 35-70, Cerapendra Lvs 35-70
+Set #154 - Bucht von Ondula Fishing (rate=80) - Bisasam Lvs 35-55, Schiggy Lvs 35-55, Serpifeu Lvs 35-55, Glumanda Lvs 35-55, Zurrokex Lvs 35-55
+Set #155 - Bucht von Ondula Fishing Spots (rate=1) - Kapuno Lvs 35-60, Lithomith Lvs 35-60, Ursaring Lvs 35-70, Tangoloss Lvs 45-70, Zytomega Lvs 45-70
+Set #156 - Marea-Zugbrücke Shaking Spots (rate=1) - Gelatini Lv22, Grillmak Lv22, Unratütox Lv23, Owei Lv23, Magnetilo Lv24, Magnetilo Lv24, Larvitar Lv25, Gelatini Lv25, Zorua Lv25, Mobai Lv25, Kirlia Lv25, Floink Lv25
+Set #157 - Dorfbrücke Grass/Cave (rate=8) - Shnurgarst Lv47, Onix Lv47, Formeo Lv48, Venuflibis Lv48, Ignivor Lv48, Flunkifer Lv50, Hypno Lv49, Moorabbel Lv49, Absol Lv50, Gengar Lv50, Octillery Lv50, Cerapendra Lv50
+Set #158 - Dorfbrücke Doubles Grass (rate=8) - Milotic Lv57, Ferkokel Lv57, Zytomega Lv58, Sandamer Lv58, Schlurplek Lv58, Branawarz Lv60, Magbrant Lv59, Pachirisu Lv59, Grillchita Lv60, Noktuska Lv60, Vipitis Lv60, Golking Lv60
+Set #159 - Dorfbrücke Shaking Spots (rate=1) - Gastrodon Lv47, Burmadame Lv47, Kadabra Lv48, Muntier Lv48, Krebutack Lv49, Giflor Lv50, Kingler Lv50, Meditalis Lv50, Absol Lv50, Geradaks Lv50, Mogelbaum Lv50, Shardrago Lv50
+Set #160 - Dorfbrücke Surfing (rate=3) - Welsar Lvs 25-55, Noktuska Lvs 25-55, Vipitis Lvs 25-55, Omot Lvs 25-55, Kapilz Lvs 25-55
+Set #161 - Dorfbrücke Surfing Spots (rate=1) - Frosdedje Lvs 25-60, Karippas Lvs 25-60, Frigometri Lvs 35-70, Elevoltek Lvs 35-70, Fermicula Lvs 35-70
+Set #162 - Dorfbrücke Fishing (rate=50) - Zwirrlicht Lvs 35-55, Maskeregen Lvs 35-55, Stollunior Lvs 35-55, Vulpix Lvs 35-55, Klikk Lvs 35-55
+Set #163 - Dorfbrücke Fishing Spots (rate=1) - Sandan Lvs 35-60, Krebutack Lvs 35-60, Burmadame Lvs 35-70, Machomei Lvs 45-70, Sodachita Lvs 45-70
+Set #164 - Wunderbrücke Shaking Spots (rate=1) - Damhirplex Lv47, Wailord Lv47, Pottrott Lv48, Siberio Lv48, Kleoparda Lv49, Stalobor Lv49, Skelabra Lv50, Pelipper Lv50, Panzaeron Lv50, Tengulist Lv50, Schlapor Lv50, Ohrdoch Lv50
+Set #165 - Route 1 Grass/Cave (rate=8) - Isso Lv2, Lilminip Lv2, Webarak Lv3, Toxiped Lv3, Toxiped Lv4, Tannza Lv4, Zapplardin Lv4, Sheinux Lv4, Dusselgurr Lv4, Habitak Lv4, Bidiza Lv4, Dratini Lv4
+Set #166 - Route 1 Doubles Grass (rate=8) - Kecleon Lv32, Flunkifer Lv32, Zwottronin Lv33, Glutexo Lv33, Sesokitz Lv32, Enekoro Lv33, Parasek Lv34, Schlurp Lv34, Lampi Lv34, Moorabbel Lv34, Tropius Lv35, Voltobal Lv35
+Set #167 - Route 1 Shaking Spots (rate=1) - Saganabyss Lv2, Absol Lv2, Tentantel Lv3, Maschock Lv3, Ohrdoch Lv4, Shardrago Lv4, Kapilz Lv4, Camerupt Lv4, Duodino Lv4, Bisaknosp Lv4, Karadonis Lv4, Geradaks Lv4
+Set #168 - Route 1 Surfing (rate=3) - Krebutack Lvs 5-15, Apoquallyp Lvs 5-15, Palimpalim Lvs 5-15, Cerapendra Lvs 5-15, Raichu Lvs 5-15
+Set #169 - Route 1 Surfing Spots (rate=1) - Honweisel Lvs 5-20, Ninjask Lvs 5-20, Jiutesto Lvs 5-20, Magneton Lvs 5-20, Duodino Lvs 5-20
+Set #170 - Route 1 Fishing (rate=50) - Magneton Lvs 35-55, Caesurio Lvs 35-55, Groink Lvs 35-55, Rabauz Lvs 35-55, Loturzel Lvs 35-55
+Set #171 - Route 1 Fishing Spots (rate=1) - Samurzel Lvs 35-60, Sengo Lvs 35-60, Voltenso Lvs 35-70, Matrifol Lvs 45-70, Admurai Lvs 45-70
+Set #172 - Route 2 Grass/Cave (rate=8) - Staralili Lv4, Webarak Lv4, Marill Lv5, Toxiped Lv5, Makabaja Lv4, Ganovil Lv5, Bummelz Lv6, Klingplim Lv6, Lichtel Lv7, Snubbull Lv7, Zapplardin Lv7, Hoothoot Lv7
+Set #173 - Route 2 Shaking Spots (rate=1) - Kliklak Lv4, Burmadame Lv4, Bidifas Lv5, Rattikarl Lv5, Schlukwech Lv6, Banette Lv7, Plaudagei Lv7, Knarksel Lv7, Igelavar Lv7, Aalabyss Lv7, Hariyama Lv7, Plusle Lv7
+Set #174 - Route 3 Grass/Cave (rate=8) - Zigzachs Lv8, Ninjatom Lv8, Gelatini Lv8, Rattfratz Lv9, Seemops Lv9, Ninjatom Lv9, Machollo Lv9, Lichtel Lv10, Bisasam Lv10, Schmerbe Lv11, Lilminip Lv11, Schmerbe Lv11
+Set #175 - Route 3 Doubles Grass (rate=8) - Makuhita Lv10, Ditto Lv10, Kleinstein Lv10, Wingull Lv11, Nagelotz Lv11, Kindwurm Lv11, Lilminip Lv11, Zigzachs Lv12, Vulpix Lv12, Bummelz Lv13, Petznief Lv13, Habitak Lv13
+Set #176 - Route 3 Shaking Spots (rate=1) - Pixi Lv8, Karadonis Lv8, Krebutack Lv9, Rizeros Lv9, Pixi Lv10, Bisaknosp Lv11, Camerupt Lv11, Geowaz Lv11, Xatu Lv11, Kukmarda Lv11, Keifel Lv11, Dodri Lv11
+Set #177 - Route 3 Surfing (rate=3) - Schlapor Lvs 5-15, Siberio Lvs 5-15, Rexblisar Lvs 5-15, Kapilz Lvs 5-15, Staraptor Lvs 5-15
+Set #178 - Route 3 Surfing Spots (rate=1) - Zebritz Lvs 5-20, Armaldo Lvs 5-20, Hundemon Lvs 5-20, Ambidiffel Lvs 5-20, Sniebel Lvs 5-20
+Set #179 - Route 3 Fishing (rate=50) - Owei Lvs 35-55, Tohaido Lvs 35-55, Zorua Lvs 35-55, Bluzuk Lvs 35-55, Shnebedeck Lvs 35-55
+Set #180 - Route 3 Fishing Spots (rate=1) - Zurrokex Lvs 35-60, Frosdedje Lvs 35-60, Kabutops Lvs 35-70, Bollterus Lvs 45-70, Siberio Lvs 45-70
+Set #181 - Grundwassersenke Grass/Cave (rate=3) - Voltilamm Lv10, Sodamak Lv10, Eneco Lv11, Geckarbor Lv11, Knofensa Lv11, Hubelupf Lv11, Knospi Lv12, Shuppet Lv12, Schluppuck Lv13, Grillmak Lv13, Paras Lv13, Vulpix Lv13
+Set #182 - Grundwassersenke Shaking Spots (rate=1) - Icognito Lv10, Goldini Lv10, Bisasam Lv11, Quabbel Lv11, Traumato Lv12, Bronzel Lv12, Petznief Lv13, Lithomith Lv13, Liebiskus Lv13, Karnimani Lv13, Puppance Lv13, Strawickl Lv13
+Set #183 - Grundwassersenke Surfing (rate=3) - Chillabell Lvs 5-15, Ampharos Lvs 5-15, Kukmarda Lvs 5-15, Donphan Lvs 5-15, Traunfugil Lvs 5-15
+Set #184 - Grundwassersenke Surfing Spots (rate=1) - Siberio Lvs 5-20, Burmadame Lvs 5-20, Pantimos Lvs 5-20, Zebritz Lvs 5-20, Voltenso Lvs 5-20
+Set #185 - Grundwassersenke Fishing (rate=50) - Flampion Lvs 35-55, Barschuft Lvs 35-55, Sedimantur Lvs 35-55, Traumato Lvs 35-55, Nebulak Lvs 35-55
+Set #186 - Grundwassersenke Fishing Spots (rate=1) - Duodino Lvs 35-60, Dodri Lvs 35-60, Kramurx Lvs 35-60, Krawumms Lvs 35-60, Mantax Lvs 35-60
+Set #187 - Grundwassersenke Grass/Cave (rate=3) - Dusselgurr Lv10, Camaub Lv10, Dusselgurr Lv11, Geckarbor Lv11, Zapplardin Lv11, Finneon Lv11, Habitak Lv12, Owei Lv12, Dusselgurr Lv13, Quabbel Lv13, Tarnpignon Lv13, Ditto Lv13
+Set #188 - Grundwassersenke Shaking Spots (rate=1) - Hunduster Lv10, Schiggy Lv10, Flemmli Lv11, Gelatini Lv11, Snubbull Lv12, Botogel Lv12, Botogel Lv13, Wattzapf Lv13, Milza Lv13, Rokkaiman Lv13, Dratini Lv13, Quabbel Lv13
+Set #189 - Grundwassersenke Surfing (rate=3) - Ferkokel Lvs 5-15, Sarzenia Lvs 5-15, Grillchita Lvs 5-15, Tengulist Lvs 5-15, Golgantes Lvs 5-15
+Set #190 - Grundwassersenke Surfing Spots (rate=1) - Hypno Lvs 5-20, Wielie Lvs 5-20, Palimpalim Lvs 5-20, Tentantel Lvs 5-20, Duodino Lvs 5-20
+Set #191 - Grundwassersenke Fishing (rate=50) - Grillmak Lvs 35-55, Geradaks Lvs 35-55, Geronimatz Lvs 35-55, Vulpix Lvs 35-55, Ganovil Lvs 35-55
+Set #192 - Grundwassersenke Fishing Spots (rate=1) - Ferkokel Lvs 35-60, Cerapendra Lvs 35-60, Igelavar Lvs 35-60, Kokowei Lvs 35-60, Impoleon Lvs 35-60
+Set #193 - Route 4 Grass/Cave (rate=3) - Kanivanha Lv15, Lithomith Lv15, Nidoran♀ Lv16, Shuppet Lv16, Karnimani Lv16, Smogon Lv17, Flemmli Lv17, Makabaja Lv17, Ganovil Lv18, Mauzi Lv18, Knospi Lv18, Flemmli Lv18
+Set #194 - Route 4 Surfing (rate=3) - Luxio Lvs 5-15, Owei Lvs 5-15, Haspiror Lvs 5-15, Nebulak Lvs 5-15, Strawickl Lvs 5-15
+Set #195 - Route 4 Surfing Spots (rate=1) - Kapoera Lvs 5-20, Grillchita Lvs 5-20, Kecleon Lvs 5-20, Donphan Lvs 5-20, Honweisel Lvs 5-20
+Set #196 - Route 4 Fishing (rate=50) - Koknodon Lvs 35-55, Piepi Lvs 35-55, Bamelin Lvs 35-55, Sodamak Lvs 35-55, Kleinstein Lvs 35-55
+Set #197 - Route 4 Fishing Spots (rate=1) - Sodachita Lvs 35-60, Blanas Lvs 35-60, Absol Lvs 35-70, Krawumms Lvs 45-70, Shardrago Lvs 45-70
+Set #198 - Route 5 Grass/Cave (rate=8) - Machollo Lv19, Monozyto Lv19, Serpifeu Lv19, Tentacha Lv21, Kapoera Lv20, Sniebel Lv22, Puppance Lv20, Zwirrlicht Lv20, Evoli Lv21, Waumboll Lv21, Jurob Lv22, Nebulak Lv22
+Set #199 - Route 5 Doubles Grass (rate=8) - Klikk Lv22, Myrapla Lv22, Sandan Lv22, Snubbull Lv24, Bisaknosp Lv23, Laschoking Lv25, Natu Lv23, Dusselgurr Lv23, Seemops Lv24, Ottaro Lv24, Finneon Lv25, Abra Lv25
+Set #200 - Route 5 Shaking Spots (rate=1) - Fasasnob Lv19, Rotom Lv19, Stollrak Lv20, Sandamer Lv20, Knuddeluff Lv21, Togetic Lv22, Jugong Lv22, Castellith Lv22, Rexblisar Lv22, Elfun Lv22, Lanturn Lv22, Draschel Lv22
+Set #201 - Route 6 Grass/Cave (rate=8) - Kanivanha Lv22, Petznief Lv22, Lombrero Lv23, Digda Lv23, Lombrero Lv23, Corasonn Lv23, Serpifeu Lv24, Serpifeu Lv24, Traumato Lv25, Laukaps Lv25, Elekid Lv25, Myrapla Lv25
+Set #202 - Route 6 Doubles Grass (rate=8) - Staravia Lv26, Klingplim Lv26, Ledian Lv27, Endivie Lv27, Evoli Lv27, Ignivor Lv27, Hippopotas Lv28, Machollo Lv28, Sleima Lv29, Pummeluff Lv29, Pionskora Lv29, Sodamak Lv29
+Set #203 - Route 6 Shaking Spots (rate=1) - Kecleon Lv22, Tropius Lv23, Meditalis Lv23, Lunastein Lv25, Tangela Lv24, Blubella Lv25, Reptain Lv25, Barschuft Lv25, Kabutops Lv25, Ibitak Lv25, Kangama Lv25, Dressella Lv25
+Set #204 - Route 6 Surfing (rate=3) - Ursaring Lvs 10-25, Hundemon Lvs 10-25, Sonnflora Lvs 10-25, Pinsir Lvs 10-25, Qurtel Lvs 10-25
+Set #205 - Route 6 Surfing Spots (rate=1) - Arbok Lvs 10-30, Zwirrklop Lvs 10-30, Karippas Lvs 10-30, Ampharos Lvs 10-30, Formeo Lvs 10-30
+Set #206 - Route 6 Fishing (rate=50) - Panflam Lvs 35-55, Toxiquak Lvs 35-55, Zirpeise Lvs 35-55, Strawickl Lvs 35-55, Lilminip Lvs 35-55
+Set #207 - Route 6 Fishing Spots (rate=1) - Alpollo Lvs 35-60, Forstellka Lvs 35-60, Mitodos Lvs 35-70, Hippoterus Lvs 45-70, Tropius Lvs 45-70
+Set #208 - Panaero-Höhle Grass/Cave (rate=3) - Plaudagei Lv28, Vegimak Lv28, Pupitar Lv29, Riolu Lv30, Navitaub Lv30, Koknodon Lv30, Pachirisu Lv30, Tentacha Lv31, Mogelbaum Lv31, Owei Lv31, Minun Lv31, Golbit Lv31
+Set #209 - Panaero-Höhle Shaking Spots (rate=1) - Schiggy Lv28, Gelatini Lv28, Lampi Lv29, Kastadur Lv29, Kabuto Lv30, Schneppke Lv30, Hubelupf Lv31, Anorith Lv31, Ottaro Lv31, Goldini Lv31, Haspiror Lv31, Nebulak Lv31
+Set #210 - Panaero-Höhle Grass/Cave (rate=3) - Nasgnet Lv28, Monozyto Lv28, Ultrigaria Lv29, Evoli Lv30, Geradaks Lv30, Perlu Lv30, Formeo Lv30, Sesokitz Lv31, Knuddeluff Lv31, Tannza Lv31, Illumise Lv31, Quapsel Lv31
+Set #211 - Panaero-Höhle Shaking Spots (rate=1) - Praktibalk Lv28, Petznief Lv28, Pikachu Lv29, Tauboga Lv29, Lampi Lv30, Krebscorps Lv30, Snubbull Lv31, Traumato Lv31, Tuska Lv31, Spoink Lv31, Vibrava Lv31, Panflam Lv31
+Set #212 - Kammer der Weisung Grass/Cave (rate=3) - Pachirisu Lv28, Voltobal Lv28, Pachirisu Lv29, Quapsel Lv30, Pandir Lv30, Monozyto Lv30, Panpyro Lv30, Blanas Lv31, Bibor Lv31, Tauboga Lv31, Plusle Lv31, Glumanda Lv31
+Set #213 - Kammer der Weisung Shaking Spots (rate=1) - Spoink Lv28, Piepi Lv28, Perlu Lv29, Galapaflos Lv29, Quabbel Lv30, Kanivanha Lv30, Navitaub Lv31, Kaumalat Lv31, Gelatini Lv31, Larvitar Lv31, Rokkaiman Lv31, Jurob Lv31
+Set #214 - Route 7 Grass/Cave (rate=15) - Yanma Lv26, Panflam Lv26, Meditalis Lv27, Gengar Lv27, Hypnomorba Lv28, Kangama Lv29, Ponita Lv28, Praktibalk Lv27, Efoserp Lv29, Makabaja Lv29, Strepoli Lv29, Flegmon Lv29
+Set #215 - Route 7 Doubles Grass (rate=15) - Galapaflos Lv30, Petznief Lv30, Formeo Lv31, Sichlor Lv31, Icognito Lv32, Saganabyss Lv33, Camerupt Lv32, Ditto Lv31, Ponita Lv33, Kaumalat Lv33, Duodino Lv33, Mollimorba Lv33
+Set #216 - Route 7 Shaking Spots (rate=1) - Schwalboss Lv26, Apoquallyp Lv26, Fletiamo Lv27, Pliprin Lv27, Ninjask Lv28, Plusle Lv29, Efoserp Lv29, Muntier Lv29, Chelcarain Lv29, Yanmega Lv29, Ponita Lv29, Nidoking Lv29
+Set #217 - Turm des Himmels Grass/Cave (rate=3) - Wingull Lv26, Seemops Lv26, Gehweiher Lv27, Farbeagle Lv27, Seeper Lv28, Knospi Lv28, Zwirrlicht Lv28, Nidoran♂ Lv28, Knacklion Lv29, Larvitar Lv29, Nagelotz Lv29, Klingplim Lv29
+Set #218 - Turm des Himmels Grass/Cave (rate=3) - Farbeagle Lv26, Nidoran♀ Lv26, Quapsel Lv27, Schwalbini Lv27, Larvitar Lv28, Navitaub Lv26, Vulpix Lv28, Nagelotz Lv28, Lichtel Lv29, Camaub Lv27, Kindwurm Lv29, Liebiskus Lv28
+Set #219 - Turm des Himmels Grass/Cave (rate=3) - Rattfratz Lv26, Klingplim Lv27, Puppance Lv26, Anorith Lv26, Schluppuck Lv28, Krabby Lv27, Felilou Lv28, Vibrava Lv28, Rattfratz Lv29, Schnuthelm Lv29, Kapuno Lv29, Abra Lv29
+Set #220 - Turm des Himmels Grass/Cave (rate=3) - Kiesling Lv26, Floink Lv26, Knilz Lv27, Unratütox Lv27, Yorkleff Lv28, Nidorina Lv28, Tarnpignon Lv28, Laukaps Lv28, Nincada Lv29, Myrapla Lv29, Digda Lv29, Wattzapf Lv29
+Set #221 - Route 8 Grass/Cave (rate=8) - Reptain Lv30, Milza Lv30, Bidifas Lv31, Feurigel Lv31, Tropius Lv31, Saganabyss Lv32, Rokkaiman Lv32, Petznief Lv32, Quaputzi Lv33, Feurigel Lv33, Zurrokex Lv33, Glibunkel Lv33
+Set #222 - Route 8 Surfing (rate=3) - Cavalanzas Lvs 15-35, Pixi Lvs 15-35, Kapilz Lvs 15-35, Phione Lvs 15-35, Washakwil Lvs 15-35
+Set #223 - Route 8 Surfing Spots (rate=1) - Piondragi Lvs 15-40, Vegichita Lvs 15-40, Schlukwech Lvs 15-40, Tauboss Lvs 15-40, Luxtra Lvs 15-40
+Set #224 - Route 8 Fishing (rate=50) - Flegmon Lvs 35-55, Sleimok Lvs 35-55, Plinfa Lvs 35-55, Schluppuck Lvs 35-55, Piccolente Lvs 35-55
+Set #225 - Route 8 Fishing Spots (rate=1) - Nidoran♀ Lvs 35-60, Seemon Lvs 35-60, Snibunna Lvs 35-70, Baldorfish Lvs 45-70, Tentantel Lvs 45-70
+Set #226 - Moor von Nevaio Grass/Cave (rate=8) - Schilterus Lv30, Klikk Lv30, Pudox Lv31, Myrapla Lv31, Ursaring Lv31, Quaxo Lv32, Mitodos Lv32, Plinfa Lv32, Pliprin Lv33, Mobai Lv33, Hypnomorba Lv33, Knospi Lv33
+Set #227 - Moor von Nevaio Surfing (rate=3) - Relicanth Lvs 15-35, Kappalores Lvs 15-35, Kingler Lvs 15-35, Castellith Lvs 15-35, Schlurplek Lvs 15-35
+Set #228 - Moor von Nevaio Surfing Spots (rate=1) - Tangela Lvs 15-40, Papungha Lvs 15-40, Rizeros Lvs 15-40, Qurtel Lvs 15-40, Absol Lvs 15-40
+Set #229 - Moor von Nevaio Fishing (rate=50) - Knospi Lvs 35-55, Guardevoir Lvs 35-55, Karnimani Lvs 35-55, Seemops Lvs 35-55, Kleinstein Lvs 35-55
+Set #230 - Moor von Nevaio Fishing Spots (rate=1) - Schallquap Lvs 35-60, Miltank Lvs 35-60, Bollterus Lvs 35-70, Omot Lvs 45-70, Karippas Lvs 45-70
+Set #231 - Route 9 Grass/Cave (rate=8) - Lin-Fu Lv31, Machollo Lv32, Wailord Lv31, Armaldo Lv33, Quabbel Lv31, Chelcarain Lv33, Flampion Lv32, Luxio Lv32, Pygraulon Lv33, Hubelupf Lv33, Amonitas Lv34, Parasek Lv34
+Set #232 - Route 9 Doubles Grass (rate=8) - Schlurp Lv36, Pantimimi Lv37, Porygon2 Lv36, Emolga Lv38, Shnebedeck Lv36, Schlukwech Lv38, Shnebedeck Lv37, Folikon Lv37, Haspiror Lv38, Pandir Lv38, Nidorina Lv39, Togetic Lv39
+Set #233 - Route 9 Shaking Spots (rate=1) - Aalabyss Lv31, Pixi Lv31, Tyracroc Lv32, Fasasnob Lv32, Hutsassa Lv33, Efoserp Lv34, Moorabbel Lv34, Baldorfish Lv34, Traunfugil Lv34, Blitza Lv34, Chaneira Lv34, Chelterrar Lv34
+Set #234 - Höhle der Schulung Grass/Cave (rate=3) - Nasgnet Lv48, Riolu Lv47, Digdri Lv47, Galapaflos Lv49, Galapaflos Lv49, Tyracroc Lv49, Knarksel Lv49, Haspiror Lv50, Enekoro Lv49, Flunkifer Lv50, Anorith Lv49, Nasgnet Lv49
+Set #235 - Höhle der Schulung Shaking Spots (rate=1) - Kappalores Lv47, Morbitesse Lv47, Mantax Lv48, Porygon2 Lv48, Glaziola Lv49, Zytomega Lv49, Kapilz Lv50, Bronzong Lv50, Kryppuk Lv50, Blitza Lv50, Swaroness Lv50, Siberio Lv50
+Set #236 - Höhle der Schulung Grass/Cave (rate=3) - Magcargo Lv48, Schluppuck Lv47, Schlurp Lv47, Wailmer Lv49, Rihorn Lv49, Nasgnet Lv49, Woingenau Lv49, Tauboga Lv50, Digdri Lv49, Felilou Lv50, Digdri Lv49, Floink Lv49
+Set #237 - Höhle der Schulung Shaking Spots (rate=1) - Porygon-Z Lv47, Blubella Lv47, Hippoterus Lv48, Tauros Lv48, Voluminas Lv49, Quappo Lv49, Toxiquak Lv50, Sodachita Lv50, Panzaeron Lv50, Hariyama Lv50, Walraisa Lv50, Maxax Lv50
+Set #238 - Höhle der Schulung Grass/Cave (rate=3) - Burmadame Lv48, Piepi Lv47, Zwottronin Lv47, Ariados Lv49, Elekid Lv49, Anorith Lv49, Igelavar Lv49, Picochilla Lv50, Anorith Lv49, Ninjatom Lv50, Fukano Lv49, Mollimorba Lv49
+Set #239 - Höhle der Schulung Shaking Spots (rate=1) - Ambidiffel Lv47, Nidoqueen Lv47, Absol Lv48, Chelterrar Lv48, Swaroness Lv49, Piondragi Lv49, Wie-Shu Lv50, Drifzepeli Lv50, Brockoloss Lv50, Furnifraß Lv50, Walraisa Lv50, Serpiroyal Lv50
+Set #240 - Höhle der Schulung Surfing (rate=3) - Formeo Lvs 25-55, Ursaring Lvs 25-55, Quappo Lvs 25-55, Dodri Lvs 25-55, Rexblisar Lvs 25-55
+Set #241 - Höhle der Schulung Surfing Spots (rate=1) - Aalabyss Lvs 25-70, Cavalanzas Lvs 25-70, Baldorfish Lvs 25-70, Kappalores Lvs 25-70, Sniebel Lvs 25-70
+Set #242 - Höhle der Schulung Fishing (rate=50) - Serpifeu Lvs 35-55, Kleoparda Lvs 35-55, Rokkaiman Lvs 35-55, Magnetilo Lvs 35-55, Zwirrlicht Lvs 35-55
+Set #243 - Höhle der Schulung Fishing Spots (rate=1) - Koknodon Lvs 35-60, Ninjask Lvs 35-60, Pachirisu Lvs 35-70, Kangama Lvs 45-70, Aerodactyl Lvs 45-70
+Set #244 - Route 10 Grass/Cave (rate=8) - Chelcarain Lv33, Lombrero Lv34, Igelavar Lv34, Goldini Lv36, Laschoking Lv34, Chillabell Lv35, Mauzi Lv34, Noktuska Lv33, Karnimani Lv34, Octillery Lv36, Pikachu Lv35, Wie-Shu Lv36
+Set #245 - Route 10 Doubles Grass (rate=8) - Waaty Lv38, Zobiris Lv39, Hypnomorba Lv39, Lampi Lv41, Schlapor Lv39, Bollterus Lv40, Zwirrklop Lv39, Bisofank Lv38, Wielie Lv39, Baldorfish Lv41, Stalobor Lv40, Hutsassa Lv41
+Set #246 - Route 10 Shaking Spots (rate=1) - Kappalores Lv33, Keifel Lv33, Kicklee Lv34, Sharfax Lv34, Chelcarain Lv35, Flampivian Lv36, Voltula Lv36, Noktuska Lv36, Kicklee Lv36, Knuddeluff Lv36, Schlapor Lv36, Maracamba Lv36
+Set #247 - Route 10 Grass/Cave (rate=8) - Elekid Lv33, Hippopotas Lv34, Kadabra Lv34, Teddiursa Lv36, Kronjuwild Lv34, Fermicula Lv35, Pummeluff Lv33, Sonnfel Lv33, Krebscorps Lv34, Tropius Lv36, Karnimani Lv35, Piondragi Lv36
+Set #248 - Route 10 Doubles Grass (rate=8) - Laternecto Lv38, Hunduster Lv39, Laternecto Lv39, Fukano Lv41, Raichu Lv39, Krawumms Lv40, Zoroark Lv38, Zebritz Lv38, Snibunna Lv39, Miltank Lv41, Kecleon Lv40, Shardrago Lv41
+Set #249 - Route 10 Shaking Spots (rate=1) - Strepoli Lv33, Dressella Lv33, Kicklee Lv34, Firnontor Lv34, Knarksel Lv35, Jungglut Lv36, Ferkokel Lv36, Sandamer Lv36, Noktuska Lv36, Echnatoll Lv36, Vulnona Lv36, Wie-Shu Lv36
+Set #250 - Route 11 Grass/Cave (rate=8) - Elekid Lv48, Granbull Lv47, Kadabra Lv47, Magnayen Lv48, Skorgla Lv48, Hydragil Lv48, Kindwurm Lv49, Fukano Lv50, Magnayen Lv50, Phanpy Lv50, Sonnfel Lv50, Schlurp Lv50
+Set #251 - Route 11 Doubles Grass (rate=8) - Piondragi Lv58, Xatu Lv57, Barschuft Lv57, Karippas Lv58, Symvolara Lv58, Entoron Lv58, Karnimani Lv59, Amoroso Lv60, Fletiamo Lv60, Shardrago Lv60, Maschock Lv60, Ambidiffel Lv60
+Set #252 - Route 11 Shaking Spots (rate=1) - Omot Lv47, Reptain Lv47, Duodino Lv48, Igelavar Lv48, Dodri Lv49, Vipitis Lv50, Ohrdoch Lv50, Kryppuk Lv50, Magmar Lv50, Muntier Lv50, Shardrago Lv50, Muntier Lv50
+Set #253 - Route 11 Surfing (rate=3) - Shardrago Lvs 25-55, Abra Lvs 25-55, Geowaz Lvs 25-55, Ampharos Lvs 25-55, Ursaring Lvs 25-55
+Set #254 - Route 11 Surfing Spots (rate=1) - Strawickl Lvs 25-60, Tropius Lvs 25-60, Sengo Lvs 35-70, Stalobor Lvs 35-70, Kingler Lvs 35-70
+Set #255 - Route 11 Fishing (rate=50) - Tragosso Lvs 35-55, Gastrodon Lvs 35-55, Tragosso Lvs 35-55, Seeper Lvs 35-55, Somniam Lvs 35-55
+Set #256 - Route 11 Fishing Spots (rate=1) - Koknodon Lvs 35-60, Groink Lvs 35-60, Lorblatt Lvs 35-70, Kryppuk Lvs 45-70, Camerupt Lvs 45-70
+Set #257 - Route 12 Grass/Cave (rate=8) - Loturzel Lv47, Azurill Lv47, Klikdiklak Lv49, Pudox Lv48, Ponita Lv48, Rabauz Lv48, Stahlos Lv50, Bissbark Lv50, Quaputzi Lv48, Quaputzi Lv50, Wiesenior Lv48, Elekid Lv50
+Set #258 - Route 12 Doubles Grass (rate=8) - Bidiza Lv57, Zirpurze Lv57, Octillery Lv59, Elekid Lv58, Bidifas Lv58, Trasla Lv59, Pinsir Lv60, Keifel Lv60, Rasaff Lv59, Navitaub Lv60, Mebrana Lv59, Galapaflos Lv60
+Set #259 - Route 12 Shaking Spots (rate=1) - Digdri Lv47, Granbull Lv47, Kapoera Lv48, Raichu Lv48, Knuddeluff Lv49, Baldorfish Lv50, Guardevoir Lv50, Schlurp Lv50, Panzaeron Lv50, Papungha Lv50, Pantimos Lv50, Porygon Lv50
+Set #260 - Route 13 Grass/Cave (rate=8) - Zapplalek Lv47, Alpollo Lv47, Skaraborn Lv48, Apoquallyp Lv48, Lanturn Lv48, Aquana Lv49, Donphan Lv48, Kleoparda Lv50, Parasek Lv49, Sleimok Lv50, Venuflibis Lv49, Frosdedje Lv50
+Set #261 - Route 13 Doubles Grass (rate=8) - Muntier Lv57, Panpyro Lv57, Lahmus Lv58, Magnayen Lv58, Ohrdoch Lv58, Flambirex Lv59, Ambidiffel Lv58, Brockoloss Lv60, Kronjuwild Lv59, Nidoking Lv60, Porygon Lv59, Sonnflora Lv60
+Set #262 - Route 13 Shaking Spots (rate=1) - Kinoso Lv47, Blubella Lv47, Lumineon Lv48, Kappalores Lv48, Sniebel Lv49, Plaudagei Lv50, Moorabbel Lv50, Keifel Lv50, Echnatoll Lv50, Skelabra Lv50, Tangoloss Lv50, Piondragi Lv50
+Set #263 - Route 13 Surfing (rate=3) - Nagelotz Lvs 25-55, Liebiskus Lvs 25-55, Granbull Lvs 25-55, Panzaeron Lvs 25-55, Sharfax Lvs 25-55
+Set #264 - Route 13 Surfing Spots (rate=1) - Schiggy Lvs 25-60, Azumarill Lvs 25-60, Tauros Lvs 35-70, Flambirex Lvs 35-70, Swaroness Lvs 35-70
+Set #265 - Route 13 Fishing (rate=50) - Haspiror Lvs 35-55, Kirlia Lvs 35-55, Phanpy Lvs 35-55, Feurigel Lvs 35-55, Endivie Lvs 35-55
+Set #266 - Route 13 Fishing Spots (rate=1) - Tuska Lvs 35-60, Bronzel Lvs 35-60, Geowaz Lvs 35-70, Grypheldis Lvs 45-70, Flampivian Lvs 45-70
+Set #267 - Route 14 Grass/Cave (rate=8) - Admurai Lv47, Nagelotz Lv48, Simsala Lv48, Mitodos Lv49, Miltank Lv49, Magnezone Lv49, Saganabyss Lv49, Voluminas Lv48, Chaneira Lv50, Voltula Lv50, Keifel Lv50, Sarzenia Lv50
+Set #268 - Route 14 Doubles Grass (rate=8) - Symvolara Lv57, Togepi Lv58, Grillchita Lv58, Kokowei Lv59, Schlapor Lv59, Rihornior Lv59, Ampharos Lv59, Laschoking Lv58, Sleimok Lv60, Klikdiklak Lv60, Caesurio Lv60, Bojelin Lv60
+Set #269 - Route 14 Shaking Spots (rate=1) - Ferkokel Lv47, Golgantes Lv47, Pachirisu Lv48, Digdri Lv48, Kronjuwild Lv49, Reptain Lv50, Panzaeron Lv50, Fasasnob Lv50, Granbull Lv50, Zwottronin Lv50, Mogelbaum Lv50, Siberio Lv50
+Set #270 - Route 14 Surfing (rate=3) - Branawarz Lvs 25-55, Hydropi Lvs 25-55, Tangela Lvs 25-55, Groink Lvs 25-55, Absol Lvs 25-55
+Set #271 - Route 14 Surfing Spots (rate=1) - Skunkapuh Lvs 25-60, Lanturn Lvs 25-60, Snibunna Lvs 35-70, Nidoking Lvs 35-70, Noktuska Lvs 35-70
+Set #272 - Route 14 Fishing (rate=50) - Bluzuk Lvs 35-55, Laschoking Lvs 35-55, Glibunkel Lvs 35-55, Schnuthelm Lvs 35-55, Schmerbe Lvs 35-55
+Set #273 - Route 14 Fishing Spots (rate=1) - Enton Lvs 35-60, Lepumentas Lvs 35-60, Kapilz Lvs 35-70, Miltank Lvs 45-70, Matrifol Lvs 45-70
+Set #274 - Schrein der Ernte Grass/Cave (rate=8) - Pikachu Lv47, Kramurx Lv47, Digda Lv48, Omot Lv49, Kukmarda Lv48, Noktuska Lv48, Ponita Lv48, Zwirrklop Lv48, Echnatoll Lv50, Sandamer Lv50, Elfun Lv50, Zapplarang Lv50
+Set #275 - Schrein der Ernte Doubles Grass (rate=8) - Knilz Lv57, Sniebel Lv57, Kikugi Lv58, Digdri Lv59, Traunfugil Lv58, Chillabell Lv58, Flapteryx Lv58, Firnontor Lv58, Traunfugil Lv60, Skelabra Lv60, Schlapor Lv60, Gastrodon Lv60
+Set #276 - Schrein der Ernte Shaking Spots (rate=1) - Papungha Lv47, Cerapendra Lv47, Maskeregen Lv48, Kryppuk Lv48, Pantimos Lv49, Panpyro Lv50, Flambirex Lv50, Ursaring Lv50, Venuflibis Lv50, Drifzepeli Lv50, Stollrak Lv50, Bissbark Lv50
+Set #277 - Schrein der Ernte Surfing (rate=3) - Formeo Lvs 25-55, Schmerbe Lvs 25-55, Schwalboss Lvs 25-55, Tentantel Lvs 25-55, Sichlor Lvs 25-55
+Set #278 - Schrein der Ernte Surfing Spots (rate=1) - Tanhel Lvs 25-60, Toxiquak Lvs 25-60, Sandamer Lvs 35-70, Dressella Lvs 35-70, Barschuft Lvs 35-70
+Set #279 - Schrein der Ernte Fishing (rate=50) - Glibunkel Lvs 35-55, Machomei Lvs 35-55, Snubbull Lvs 35-55, Myrapla Lvs 35-55, Kleinstein Lvs 35-55
+Set #280 - Schrein der Ernte Fishing Spots (rate=1) - Tarnpignon Lvs 35-60, Dodri Lvs 35-60, Pixi Lvs 35-70, Sniebel Lvs 45-70, Fletiamo Lvs 45-70
+Set #281 - Route 15 Grass/Cave (rate=8) - Ponita Lv47, Chelcarain Lv48, Mampfaxo Lv47, Girafarig Lv49, Jiutesto Lv50, Morbitesse Lv48, Geradaks Lv48, Dodri Lv49, Kecleon Lv50, Kramurx Lv49, Pliprin Lv50, Maschock Lv49
+Set #282 - Route 15 Doubles Grass (rate=8) - Sengo Lv57, Aalabyss Lv58, Groink Lv57, Grillchita Lv59, Firnontor Lv60, Bisofank Lv58, Panpyro Lv58, Furnifraß Lv59, Formeo Lv60, Flapteryx Lv59, Keifel Lv60, Togetic Lv59
+Set #283 - Route 15 Shaking Spots (rate=1) - Pixi Lv47, Schlapor Lv47, Metang Lv48, Wiesenior Lv48, Ferkokel Lv49, Elfun Lv50, Sniebel Lv50, Golgantes Lv50, Wielie Lv50, Registeel Lv50, Zoroark Lv50, Kobalium Lv50
+Set #284 - Route 16 Grass/Cave (rate=8) - Puppance Lv19, Seemops Lv19, Nebulak Lv19, Kaumalat Lv21, Duodino Lv20, Raichu Lv22, Plinfa Lv20, Kleinstein Lv20, Abra Lv21, Yorkleff Lv21, Plinfa Lv22, Snubbull Lv22
+Set #285 - Route 16 Doubles Grass (rate=8) - Dodu Lv22, Charmian Lv22, Sandan Lv22, Quapsel Lv24, Bisofank Lv23, Papungha Lv25, Wablu Lv23, Klingplim Lv23, Charmian Lv24, Schneppke Lv24, Zapplardin Lv25, Praktibalk Lv25
+Set #286 - Route 16 Shaking Spots (rate=1) - Pelipper Lv19, Metang Lv19, Draschel Lv20, Phione Lv20, Chillabell Lv21, Camerupt Lv22, Parasek Lv22, Frosdedje Lv22, Golbat Lv22, Lorblatt Lv22, Absol Lv22, Phione Lv22
+Set #287 - Hain der Täuschung Grass/Cave (rate=8) - Somniam Lv19, Koknodon Lv20, Pummeluff Lv20, Rihorn Lv21, Staravia Lv21, Kiesling Lv20, Botogel Lv22, Paras Lv21, Kirlia Lv21, Fukano Lv22, Knospi Lv22, Pupitar Lv22
+Set #288 - Hain der Täuschung Doubles Grass (rate=8) - Seemops Lv22, Tauboga Lv23, Quapsel Lv23, Chelcarain Lv24, Unratütox Lv24, Taubsi Lv23, Galapaflos Lv25, Gehweiher Lv24, Gehweiher Lv24, Quaputzi Lv25, Schnuthelm Lv25, Liliep Lv25
+Set #289 - Hain der Täuschung Shaking Spots (rate=1) - Pliprin Lv19, Phione Lv20, Zwirrklop Lv20, Dratini Lv20, Hubelupf Lv20, Voltobal Lv20, Octillery Lv21, Brockoloss Lv22, Papungha Lv22, Maracamba Lv22, Damhirplex Lv22, Tentantel Lv22
+Set #290 - Hain der Täuschung Surfing (rate=3) - Ibitak Lvs 5-20, Jiutesto Lvs 5-20, Shardrago Lvs 5-20, Zytomega Lvs 5-20, Maskeregen Lvs 5-20
+Set #291 - Hain der Täuschung Surfing Spots (rate=1) - Schwalboss Lvs 5-20, Xatu Lvs 5-20, Wiesenior Lvs 5-20, Apoquallyp Lvs 5-20, Palimpalim Lvs 5-20
+Set #292 - Hain der Täuschung Fishing (rate=50) - Machollo Lvs 35-55, Kukmarda Lvs 35-55, Tauboga Lvs 35-55, Strawickl Lvs 35-55, Phanpy Lvs 35-55
+Set #293 - Hain der Täuschung Fishing Spots (rate=1) - Grillmak Lvs 35-60, Xatu Lvs 35-60, Schiggy Lvs 35-70, Larvitar Lvs 35-70, Sterndu Lvs 35-70
+Set #294 - Route 18 Grass/Cave (rate=8) - Galapaflos Lv28, Tentacha Lv30, Kleoparda Lv28, Botogel Lv31, Corasonn Lv29, Igelavar Lv30, Quabbel Lv30, Kukmarda Lv29, Elekid Lv31, Ohrdoch Lv31, Krabby Lv31, Echnatoll Lv31
+Set #295 - Route 18 Doubles Grass (rate=8) - Sleima Lv32, Lepumentas Lv34, Zapplalek Lv32, Simsala Lv35, Botogel Lv33, Nockchan Lv34, Traumato Lv34, Barschuft Lv33, Grillmak Lv35, Matrifol Lv35, Nasgnet Lv35, Giflor Lv35
+Set #296 - Route 18 Shaking Spots (rate=1) - Rossana Lv28, Dressella Lv28, Magcargo Lv29, Groink Lv29, Krawumms Lv30, Rossana Lv31, Kryppuk Lv31, Maskeregen Lv31, Ibitak Lv31, Brockoloss Lv31, Azumarill Lv31, Sengo Lv31
+Set #297 - Route 18 Surfing (rate=3) - Panflam Lvs 5-15, Ottaro Lvs 5-15, Lampi Lvs 5-15, Shnebedeck Lvs 5-15, Anorith Lvs 5-15
+Set #298 - Route 18 Surfing Spots (rate=1) - Krawumms Lvs 5-20, Rabigator Lvs 5-20, Pottrott Lvs 5-20, Zebritz Lvs 5-20, Hypno Lvs 5-20
+Set #299 - Route 18 Fishing (rate=50) - Lithomith Lvs 35-55, Goldini Lvs 35-55, Lilminip Lvs 35-55, Koknodon Lvs 35-55, Flemmli Lvs 35-55
+Set #300 - Route 18 Fishing Spots (rate=1) - Woingenau Lvs 35-60, Pantimos Lvs 35-60, Rossana Lvs 35-70, Kokowei Lvs 45-70, Quaxo Lvs 45-70
+Set #301 - Ondula Surfing (rate=3) - Gehweiher Lvs 25-55, Jurob Lvs 25-55, Lunastein Lvs 25-55, Duodino Lvs 25-55, Wiesenior Lvs 25-55
+Set #302 - Ondula Surfing Spots (rate=1) - Formeo Lvs 25-60, Fukano Lvs 25-60, Pottrott Lvs 35-70, Palimpalim Lvs 35-70, Absol Lvs 35-70
+Set #303 - Ondula Fishing (rate=50) - Endivie Lvs 35-55, Skunkapuh Lvs 35-55, Tragosso Lvs 35-55, Quapsel Lvs 35-55, Fukano Lvs 35-55
+Set #304 - Ondula Fishing Spots (rate=1) - Traumato Lvs 35-60, Kleinstein Lvs 35-60, Rameidon Lvs 35-70, Siberio Lvs 45-70, Schlapor Lvs 45-70
+Set #305 - Route 17 Surfing (rate=5) - Ottaro Lvs 5-15, Koknodon Lvs 5-15, Natu Lvs 5-15, Driftlon Lvs 5-15, Petznief Lvs 5-15
+Set #306 - Route 17 Surfing Spots (rate=1) - Tentoxa Lvs 5-20, Vulnona Lvs 5-20, Drifzepeli Lvs 5-20, Gallopa Lvs 5-20, Krawumms Lvs 5-20
+Set #307 - Route 17 Fishing (rate=80) - Stollunior Lvs 35-55, Elezeba Lvs 35-55, Knofensa Lvs 35-55, Griffel Lvs 35-55, Driftlon Lvs 35-55
+Set #308 - Route 17 Fishing Spots (rate=1) - Shnurgarst Lvs 35-60, Qurtel Lvs 35-60, Furnifraß Lvs 35-70, Blitza Lvs 45-70, Machomei Lvs 45-70
+
+TM Moves: Unchanged.
+
+--In-Game Trades--
+Trading Lilminip for Bauschi the Waumboll has become trading Kangama for Bauschi the Stalobor
+Trading Picochilla for Grimli the Barschuft has become trading Hypnomorba for Grimli the Rayquaza
+Trading Sedimantur for Flumau the Emolga has become trading Roserade for Flumau the Rabauz
+Trading Chillabell for Papsat the Mampfaxo has become trading Efoserp for Papsat the Dratini
+Trading Ditto for Rotoro the Rotom has become trading Aerodactyl for Rotoro the Krawumms
+
+------------------------------------------------------------------
+Randomization of Pokemon White (G) completed.
+Time elapsed: 4672ms
+RNG Calls: 10350
+------------------------------------------------------------------

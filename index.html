@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Randomizer Log Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero card">
+      <div>
+        <p class="eyebrow">Single-file log explorer</p>
+        <h1>Pokémon Randomizer Log Viewer</h1>
+        <p class="hero-copy">
+          Drop one randomizer <code>.log</code> file to browse Pokémon availability, held items,
+          and where to find item holders.
+        </p>
+      </div>
+      <div class="hero-badge">
+        <strong>1 file</strong>
+        <span>drag &amp; drop</span>
+      </div>
+    </header>
+
+    <section class="card upload-card">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload log file">
+        <input id="fileInput" type="file" accept=".log,text/plain" hidden />
+        <div class="dropzone-content">
+          <div class="drop-icon">📄</div>
+          <h2>Drop a log file here</h2>
+          <p>
+            or
+            <button id="browseButton" type="button" class="link-button">choose a file</button>
+          </p>
+          <p class="drop-hint">Only one log file is loaded at a time.</p>
+        </div>
+      </div>
+      <p id="statusMessage" class="status-message">No file loaded yet.</p>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="stats-grid">
+        <article class="card stat-card">
+          <span id="pokemonCount" class="stat-value">0</span>
+          <span class="stat-label">Pokémon parsed</span>
+        </article>
+        <article class="card stat-card">
+          <span id="itemCount" class="stat-value">0</span>
+          <span class="stat-label">Unique held items</span>
+        </article>
+        <article class="card stat-card">
+          <span id="locationCount" class="stat-value">0</span>
+          <span class="stat-label">Wild encounter sets</span>
+        </article>
+      </div>
+
+      <div class="controls-grid">
+        <section class="card control-card">
+          <label for="pokemonSearch">Select a Pokémon</label>
+          <input id="pokemonSearch" list="pokemonOptions" placeholder="e.g. Pikachu" autocomplete="off" />
+          <datalist id="pokemonOptions"></datalist>
+        </section>
+
+        <section class="card control-card">
+          <label for="itemSearch">Select an item</label>
+          <input id="itemSearch" list="itemOptions" placeholder="e.g. Meisterball" autocomplete="off" />
+          <datalist id="itemOptions"></datalist>
+        </section>
+      </div>
+
+      <div class="panels-grid">
+        <section id="pokemonPanel" class="card panel">
+          <div class="empty-panel">
+            <h2>Pokémon details</h2>
+            <p>Load a log file to inspect held items and encounter locations.</p>
+          </div>
+        </section>
+
+        <section id="itemPanel" class="card panel">
+          <div class="empty-panel">
+            <h2>Item details</h2>
+            <p>Select an item to see which Pokémon can hold it and where they appear.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
